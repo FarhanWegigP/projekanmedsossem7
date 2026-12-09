@@ -16,7 +16,7 @@ Pemeriksaan tiap lembar (tidak ada perbaikan otomatis):
 Status: ok / belum_lengkap (hanya sel label kosong) / gagal / belum_ada.
 PROMPT.md: hash dicatat; peringatan bila tidak ada atau berbeda antarmodel dalam satu tahap.
 Lembar yang lolos disalin ke llm/hasil/<tahap>/<model>/lembar_<sha12>.xlsx (arsip). Bila lembar tidak ada
-lagi di folder anotasi, arsip terbaru yang dipakai.
+lagi di folder anotasi, arsip terakhir yang tercatat di llm/riwayat_hasil.csv yang dipakai.
 
 Output (llm/):
   status_lembar.csv     - per tahap x model: status, baris terisi, hash prompt, masalah
@@ -129,7 +129,10 @@ def main():
             prompts[m] = sha256(pm) if pm.exists() else ""
             p, lokasi = folder / NAMA_LEMBAR, "folder_anotasi"
             if not p.exists():
-                arsip = sorted((HASIL / tahap / m).glob("lembar_*.xlsx"), key=lambda x: x.stat().st_mtime)
+                # arsip terakhir menurut riwayat_hasil.csv (waktu file tidak dapat dipercaya setelah git checkout)
+                tercatat = [ROOT / a for a in riw.loc[(riw["tahap"] == tahap) & (riw["model"] == m), "arsip"]
+                            if isinstance(a, str) and (ROOT / a).exists()]
+                arsip = tercatat or sorted((HASIL / tahap / m).glob("lembar_*.xlsx"), key=lambda x: x.stat().st_mtime)
                 if not arsip:
                     status.append({"tahap": tahap, "model": m, "status": "belum_ada", "baris_terisi": 0,
                                    "n_subset": len(subset), "masalah": f"{p} tidak ada"})

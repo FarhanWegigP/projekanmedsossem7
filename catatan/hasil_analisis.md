@@ -305,7 +305,12 @@ Sel χ² terbesar:
 
 **Bacaan bersama framing**, sesuai Bab III 3.6.1:
 - K11 bersentimen negatif (51,6%) walaupun framing yang menonjol adalah legalitas lisensi.
-- **Koreksi (5 Des, setelah membaca 12 tweet negatif K11 yang diambil acak):** kecaman di K11 mengarah ke dua pihak. Sebagian ditujukan ke Raymond Chin, sebagian ke pihak yang dianggap tidak paham lisensi. Jadi komunitas adalah tempat perdebatan, bukan kubu yang satu suara. Klaim sebelumnya ("negatifnya ditujukan ke maintainer, bukan ke Raymond Chin") keliru. Pembacaan ini dilakukan pada label lama; arah kesimpulannya tidak bergantung pada label, tetapi sampel acaknya belum diambil ulang dari label baru.
+- **Pembacaan sampel (diambil ulang 9 Des dari label baru):** 12 tweet negatif K11 diambil acak (seed 42) dari 133 tweet negatif K11.
+  - 6 tweet mengecam Raymond Chin atau tindakannya (cloning bukan fork, "timpa", memotong pendapatan maintainer, "slop fork").
+  - 4 tweet mengecam sesama peserta percakapan: 2 menyerang pengkritik dari sisi etika ("menghujat cuma karena ethics", "etis ga etis lu ga ada landasannya") dan 2 menyerang pembela Raymond Chin yang beralasan lisensi ("masalahnya bukan license", ejekan kepada pendukungnya).
+  - 2 tweet tidak memiliki sasaran yang jelas.
+  - Kesimpulan: komunitas adalah tempat perdebatan, bukan kubu yang satu suara. Ini sama dengan kesimpulan pembacaan 5 Des (label lama), tetapi rinciannya diperbarui: kecaman ke sesama peserta datang dari kedua pihak, bukan hanya ke pihak yang dianggap tidak paham lisensi.
+- **Cek klaim legalitas positif (9 Des, label baru):** dari 20 tweet acak (seed 42) di antara 91 tweet legalitas_lisensi + positif, 13 membela fork secara eksplisit dengan alasan GPL/lisensi/legalitas, 5 membela fork dengan alasan kebiasaan open source (fork itu wajar, contoh LibreOffice/MariaDB), dan 2 tidak membela fork. Klaim Bab IV "sebagian besar ... membela fork dengan alasan GPL-3.0" tetap tepat.
 
 ---
 
@@ -430,7 +435,7 @@ Lapis utama vs retweet (irisan top-10):
 5. **Versi model (diputuskan):** Claude Opus 5.5, GPT 6 Luna, Gemini 4 Hydrogen. Pelabelan tahap 1 dilakukan 5 Des 2026; tahap 2 dan 3 dilabeli ulang 9 Des 2026 (label yang dipakai sekarang).
 
 Keputusan lain: (1) username boleh ditampilkan, sehingga Bab III 3.3 diubah; (3) batas sel χ² diserahkan ke penulis, dan sel dibahas sebagai "yang terbesar" tanpa batas angka.
-6. File `lembar_anotasi_llm_gpt.xlsx` di folder `2_korpus\gpt` adalah lembar lama dan tidak dipakai dalam perhitungan. Yang dipakai adalah `lembar_anotasi_llm.xlsx`.
+6. File `lembar_anotasi_llm_gpt.xlsx` adalah lembar GPT lama dan tidak dipakai dalam perhitungan. File ini dipindahkan ke `2_korpus\gpt_ditolak` agar tidak terbaca oleh `kumpul_hasil_llm.py`; yang dipakai adalah `2_korpus\gpt\lembar_anotasi_llm.xlsx`.
 
 ## 7. Usulan isi keterbatasan (Bab IV/V)
 

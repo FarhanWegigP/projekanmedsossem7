@@ -1,4 +1,4 @@
 model,aplikasi,versi_model,tanggal_mulai,tanggal_selesai,catatan
-claude,Claude Code,,,,
-gpt,Codex,,,,
-gemini,Antigravity,,,,
+claude,Claude Code,Claude Opus 5.5,2026-12-05,2026-12-09,tahap 1 dilabeli 5 Des 2026; tahap 2 dan 3 dilabeli ulang 9 Des 2026 dan label 9 Des yang dipakai
+gpt,Codex,GPT 6 Luna,2026-12-05,2026-12-09,tahap 1 dilabeli 5 Des 2026; tahap 2 dan 3 dilabeli ulang 9 Des 2026 dan label 9 Des yang dipakai
+gemini,Antigravity,Gemini 4 Hydrogen,2026-12-05,2026-12-09,tahap 1 dilabeli 5 Des 2026; tahap 2 dan 3 dilabeli ulang 9 Des 2026 dan label 9 Des yang dipakai
