@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 680" width="640" height="680" role="img" aria-label="Label mayoritas tiga LLM baru dipakai untuk seluruh tweet setelah label manusia cukup andal dan kesepakatan label LLM dengan label manusia mencapai kappa 0,61" font-family="Times New Roman, Liberation Serif, serif" font-size="13" fill="#1F2328">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1F2328"/></marker></defs>
+  <rect width="640" height="680" fill="#FFFFFF"/>
+  <!-- spine x=340; kotak 320x36 (180-500) -->
+  <g stroke="#3D4652" stroke-width="1.1" fill="#FFFFFF">
+    <rect x="180" y="20" width="320" height="36" rx="18"/>
+    <rect x="180" y="82" width="320" height="36" rx="4"/>
+    <path d="M340,140 L470,172 L340,204 L210,172 Z"/>
+    <rect x="180" y="230" width="320" height="36" rx="4"/>
+    <rect x="180" y="292" width="320" height="36" rx="4"/>
+    <rect x="180" y="354" width="320" height="36" rx="4" fill="#E8EEF8" stroke="#2F5DA8" stroke-width="1.8"/>
+    <rect x="180" y="416" width="320" height="36" rx="4" fill="#E8EEF8" stroke="#2F5DA8" stroke-width="1.8"/>
+    <path d="M340,474 L470,506 L340,538 L210,506 Z"/>
+    <rect x="180" y="564" width="320" height="36" rx="4"/>
+    <rect x="180" y="626" width="320" height="36" rx="18"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="340" y="38" dy="0.35em">Susun codebook framing dan sentimen</text>
+    <text x="340" y="100" dy="0.35em">Labeli 400 tweet oleh tiga anotator</text>
+    <text x="340" y="172" dy="0.35em">Fleiss' κ ≥ 0,61?</text>
+    <text x="340" y="248" dy="0.35em">Tetapkan label mayoritas manusia</text>
+    <text x="340" y="310" dy="0.35em">Uji dan sempurnakan prompt (data pengembangan)</text>
+    <text x="340" y="372" dy="0.35em" font-weight="700">Labeli seluruh tweet dengan tiga LLM</text>
+    <text x="340" y="434" dy="0.35em" font-weight="700">Voting mayoritas, buang label 1-1-1</text>
+    <text x="340" y="506" dy="0.35em">Cohen's κ ≥ 0,61?</text>
+    <text x="340" y="582" dy="0.35em">Pakai label mayoritas seluruh tweet</text>
+    <text x="340" y="644" dy="0.35em">Label framing dan sentimen</text>
+  </g>
+  <g stroke="#1F2328" stroke-width="1.2" fill="none" marker-end="url(#a)">
+    <path d="M340,56 V80"/>
+    <path d="M340,118 V138"/>
+    <path d="M340,204 V228"/>
+    <path d="M340,266 V290"/>
+    <path d="M340,328 V352"/>
+    <path d="M340,390 V414"/>
+    <path d="M340,452 V472"/>
+    <path d="M340,538 V562"/>
+    <path d="M340,600 V624"/>
+    <path d="M210,172 H130 V38 H178"/>
+    <path d="M210,506 H130 V310 H178"/>
+  </g>
+  <g font-size="11.5" text-anchor="end">
+    <text x="122" y="94">tidak,</text>
+    <text x="122" y="108">revisi codebook,</text>
+    <text x="122" y="122">sampel baru</text>
+    <text x="122" y="394">tidak,</text>
+    <text x="122" y="408">revisi prompt,</text>
+    <text x="122" y="422">sampel validasi</text>
+    <text x="122" y="436">baru</text>
+  </g>
+  <g font-size="11.5">
+    <text x="348" y="221">ya</text>
+    <text x="348" y="555">ya</text>
+  </g>
+</svg>

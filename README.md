@@ -12,21 +12,29 @@ Kumpulan tools untuk mengubah PDF paper menjadi teks markdown yang lebih murah d
 - Daftar pustaka paper sudah dibuang untuk menghemat token. Kalau perlu, jalankan ulang dengan `--keep-refs`.
 - Hasil parsing bisa kurang rapi untuk rumus dan tabel rumit, dan paper hasil scan (OCR) lebih rentan salah baca. Kalau ada angka atau rumus yang penting dan terlihat janggal, cek ke PDF aslinya untuk bagian itu saja.
 - Jangan mengedit isi `paper_parsed/`. Folder itu dibuat ulang oleh script.
+- Baca baris `peringatan:` di header. Paper hasil scan tanpa Tesseract tidak punya teks, jadi isinya dibaca dari gambar `halaman-*.png` di folder gambarnya. Paper dengan font rusak (mis. *The PageRank Citation Ranking*) perlu PDF pengganti.
+- Penanda `<!-- teks mentah halaman N ... -->` berarti sebagian isi halaman itu (biasanya tabel besar) tidak tertangkap parser, sehingga teks mentah halaman tersebut ditambahkan di bawahnya.
+- `[teks rusak dari gambar/tabel dibuang]` menandai teks di dalam gambar atau tabel yang fontnya tidak terbaca. Lihat gambarnya kalau isinya dibutuhkan.
+- Daftar pustaka dibuang, tetapi lampiran (Appendix) sesudahnya tetap disimpan.
 
 ## Struktur
 
 ```
-paperBAB1/            <- PDF untuk Bab 1 (sumber)
-paperBAB2/            <- PDF untuk Bab 2 (sumber)
-extract.py            <- script parser
-paper_parsed/         <- hasil (dibuat otomatis)
-    paperBAB1/
-        text/         <- markdown per paper
-        images/       <- gambar per paper
-    paperBAB2/...
+Final Project_2026Ganjil_2.docx   <- dokumen utama (Bab I-III), selalu edit file ini
+FileProjek/                        <- proposal tugas + versi_lama/ (draf Bab 1-2 dan versi 21 Nov)
+catatan/                           <- catatan revisi, rombak 3 LLM, rencana publikasi
+paper/                             <- PDF referensi (nama file = judul paper)
+paper_parsed/paper/                <- hasil parsing (dibuat otomatis, jangan diedit)
+extract.py, check_duplicates.py,
+docx_to_md.py, run_pipeline.*      <- tools parsing paper
+data/                              <- pengumpulan data dan analisis (lihat data/PROSES_DATA_DAN_ANALISIS.md)
+    raw/, processed/               <- data mentah (ber-ID asli, jangan dibagikan) dan hasil olahan
+    anotasi/                       <- sampel 400 tweet, lembar anotasi A1-A3, hasil kappa
+        kosong/                    <- lembar anotasi kosong
+    llm/                           <- acuan korpus, peta ID samaran (rahasia), hasil label LLM
+    bab3/                          <- prompt pelabelan, gambar Bab III, backup/ dan arsip/ dokumen
+D:\projekanmedsossem7_anotasi_llm\  <- lembar Excel untuk LLM (di luar repo, per tahap dan model)
 ```
-
-Semua folder yang namanya diawali `paper` dianggap folder sumber, termasuk subfolder di dalamnya. Folder `paper_parsed` dilewati otomatis.
 
 ## Menambah paper baru
 

@@ -1,5 +1,5 @@
 ---
-sumber: paper/PageRank Beyond the Web.pdf
+sumber: paper\PageRank Beyond the Web.pdf
 doi: -
 ---
 
@@ -29,7 +29,7 @@ Before stating the definition formally, let us fix some notation. Matrices and v
 
 Let _Pi,j_ be the probability of transitioning from page _j_ to page _i_ . (Or more generally, from “thing _j_ ” to “thing _i_ ”.) The stationary distribution of the PageRank Markov chain is called the PageRank vector **x** . It is the solution of the eigenvalue problem: 
 
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0002-07.png]
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0002-07.png]
 
 <!-- Start of picture text -->
 ( α P  + (1  − α ) ve T ) x  =  x . (2.1)<br><!-- End of picture text -->
@@ -38,7 +38,7 @@ Many take this eigensystem as the definition of PageRank [Langville and Meyer, 2
 
 Definition 2.1 (The PageRank Problem). _Let_ **P** _be a column-stochastic matrix where all entries are non-negative and the sum of entries in each column is 1. Let_ **v** _be a column stochastic vector_ ( **e**<sup>_T_</sup> **v** = 1) _, and let_ 0 _< α <_ 1 _be the teleportation parameter. Then the PageRank problem is to find the solution of the linear system_ 
 
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0002-10.png]
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0002-10.png]
 
 <!-- Start of picture text -->
 ( I  − α P ) x  = (1  − α ) v , (2.2)<br><!-- End of picture text -->
@@ -53,17 +53,14 @@ We prefer the linear system because of the following reasons. In the linear syst
 
 Computing the PageRank vector **x** is simple. The humble iteration 
 
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0003-04.png]
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0003-04.png]
 
 <!-- Start of picture text -->
 x ( k +1) =  α Px ( k ) + (1  − α ) v where x (0) =  v or x (0) = 0<br><!-- End of picture text -->
 
 is equivalent both to the power method on (2.1) and the Richardson method on (2.2), and more importantly, it has excellent convergence properties when _α_ is not too close to 1. To see this fact, note that the true solution **x** = _α_ **Px** + (1 _− α_ ) **v** and consider the error after a single iteration: 
 
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0003-06.png]
-
-<!-- Start of picture text -->
-x  − x ( k +1) = [ α Px  + (1  − α ) v ] − [ α Px ( k ) + (1  − α ) v ] =  α P ( x  − x ( k ) ) .<br>� �� � � �� �<br>the true solution x the updated iterate x ( k +1)<br><!-- End of picture text -->
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0003-06.png]
 
 Thus, the following theorem characterizes the error after _k_ iterations from two different starting conditions: 
 
@@ -81,7 +78,7 @@ This setup for PageRank, where the choice of **P** , **v** , and _α_ vary by ap
 
 Definition 2.4 (The pseudo-PageRank problem). _Let_ **P**<sup>**¯**</sup> _be a column substochastic matrix where P_<sup>¯</sup> _i,j ≥_ 0 _and_ **e**<sup>_T_</sup><sup>**¯**</sup> **P** _≤_ **e**<sup>_T_</sup> _element-wise. Let_ **f** _be a non-negative vector, and let_ 0 _< α <_ 1 _be a teleportation parameter. Then the pseudo-PageRank problem is to find the solution of the linear system_ 
 
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0003-15.png]
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0003-15.png]
 
 <!-- Start of picture text -->
 ( I  − α P ¯ ) y  =  f (2.3)<br><!-- End of picture text -->
@@ -94,7 +91,7 @@ Theorem 2.5. _Let_ **y** _be the solution of a pseudo-PageRank system with α,_ 
 
 _Proof_ . First note that _α,_ **P** , and **v** is a valid PageRank problem. This is because **f** is non-negative and thus **v** is column stochastic by definition, and also **P** is column stochastic because **c** _≥_ 0 (hence **P** _≥_ 0) and **e**<sup>_T_</sup> **P** = **e**<sup>_T_</sup><sup>**¯**</sup> **P** + **c**<sup>_T_</sup> = **e**<sup>_T_</sup> . Next, note that the solution of the PageRank problem for **x** satisfies: 
 
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0004-06.png]
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0004-06.png]
 
 <!-- Start of picture text -->
 x  =  α Px ¯  +  α vc T x  + (1  − α ) v  =  α Px ¯  +  γ f where γ = α c T  x  + (1  − α ) .<br>e T f<br><!-- End of picture text -->
@@ -115,9 +112,9 @@ These formal results represent the mathematical foundations of all of the PageRa
 
 One final set of mathematical results is important to understand the behavior of localized PageRank; however, the precise statement of these results requires a lengthy and complicated diversion into graph partitioning, graph cuts, and spectral graph 
 
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0005-02.png]
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0005-02.png]
 
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0005-03.png]
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0005-03.png]
 
 Fig. 2.1. _An illustration of the empirical properties of localized PageRank vectors with teleportation to a single node in an isolated region. In the graph at left, the teleportation vector is the single circled node. The PageRank vector is shown as the node color in the right figure. PageRank values remain high within this region and are nearly zero in the rest of the graph. Theory from Andersen et al. [2006] explains when this property occurs._ 
 
@@ -129,7 +126,7 @@ Next, we will see some of the common constructions of the matrices **P** and **P
 
 _Notation for graphs and matrices._ Let **A** be the adjacency matrix for a graph where we assume that the vertex set is _V_ = _{_ 1 _, . . . , n}_ . The graph could be directed, in which case **A** is non-symmetric, or undirected, in which case **A** is symmetric. The graph could also be weighted, in which case _Ai,j_ gives the positive weight of edge ( _i, j_ ). Edges with zero weight are assumed to be irrelevant and equivalent to edges that are not present. For such a graph, let **d** be the vector of node out-degrees, or equivalently, the vector of row-sums: **d** = **Ae** . The matrix **D** is simply the diagonal matrix with **d** on the diagonal. Weighted graphs are extremely common in applications when the 
 
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0006-02.png]
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0006-02.png]
 
 <!-- Start of picture text -->
 Applications & Theory &<br>Constructions Algorithms<br>Strongly preferential Pseudo-<br>PageRank PageRank<br>Reverse Dirichlet Eigensystems<br>Directed or<br>undirected Randomwalk Substochasticmatrix Weakly preferentialPageRank PageRank<br>graph<br>Linear systems<br>Weighted<br>Sink preferential<br>PageRank Other transformations<br><!-- End of picture text -->
@@ -140,7 +137,7 @@ weights reflect a measure of the _strength_ of the relationships between two nod
 
 **3.1. The standard random walk.** In the standard construction of PageRank, the matrix **P** represents a uniform random walk operation on the graph **A** . When the graph is weighted, the simple generalization is to model a non-uniform walk that chooses subsequent nodes with probability proportional to the connecting edge’s weight. The elements of **P**<sup>**¯**</sup> are rather similar between the two cases: 
 
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0006-06.png]
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0006-06.png]
 
 <!-- Start of picture text -->
 P ¯ j,i = Ai,j = Ai,j = probability of taking the transition<br>� k Ai,k di from i to j via a random walk step .<br><!-- End of picture text -->
@@ -149,14 +146,14 @@ Notice two features of this construction. First, we transpose between _j, i_ and
 
 As a matrix formula, the standard random walk construction is: 
 
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0006-09.png]
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0006-09.png]
 
 <!-- Start of picture text -->
 ¯P  =  A T D + .<br><!-- End of picture text -->
 
 Here, we have used the _pseudo-inverse_ of the degree matrix to “invert” the diagonal matrix in light of the dangling nodes with 0 out-degrees. Let **c**<sup>_T_</sup> be the sub-stochastic correction vector. For the standard random walk construction, **c**<sup>_T_</sup> is just an indicator vector for the dangling nodes: 
 
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0006-11.png]
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0006-11.png]
 
 <!-- Start of picture text -->
 1 node i is dangling<br>ci = 1  − � P ¯ k,i =<br>0 otherwise.<br>k �<br><!-- End of picture text -->
@@ -167,7 +164,7 @@ _Strongly Preferential PageRank._ Given a directed graph with dangling nodes, th
 
 a stochastic teleportation vector **f** = (1 _− α_ ) **v** , then, by Theorem 2.5, the result is equivalent up to normalization to computing PageRank on the matrix: 
 
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0007-03.png]
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0007-03.png]
 
 <!-- Start of picture text -->
 P  = P ¯  +  cv T .<br><!-- End of picture text -->
@@ -176,14 +173,14 @@ This construction models a random walk that transitions according to the distrib
 
 _Weakly Preferential PageRank & Sink Preferential PageRank._ Boldi et al. [2007] also proposed the _weakly preferential PageRank_ system. In this case, the behavior of the random walk at dangling nodes is adjusted _independently_ of the choice of teleportation vector. For instance, Langville and Meyer [2004] advocates transitioning uniformly from dangling nodes. In such a case, let **u** = **e** _/n_ be the uniform distribution vector, then a weakly preferential PageRank system is: 
 
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0007-06.png]
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0007-06.png]
 
 <!-- Start of picture text -->
 P  = P ¯  +  cu T .<br><!-- End of picture text -->
 
 We note that another choice of behavior is for the random walk to remain at dangling nodes until it moves away via a teleportation step: 
 
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0007-08.png]
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0007-08.png]
 
 <!-- Start of picture text -->
 P  = P ¯  + diag( c ) .<br><!-- End of picture text -->
@@ -194,24 +191,18 @@ We call this final method _sink preferential PageRank_ . These systems are less 
 
 **3.3. Dirichlet PageRank.** Consider a PageRank problem where we wish to fix the importance score of a subset of nodes [Chung et al., 2011]. Let _S_ be a subset of nodes such that _i ∈ S_ implies than _vi_ = 0. A Dirichlet PageRank problem seeks a solution of PageRank where each node _i_ in _S_ is fixed to a _boundary_ value _bi_ . Formally, the goal is to find **x** : 
 
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0007-12.png]
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0007-12.png]
 
 <!-- Start of picture text -->
 ( I  − α P ) x  = (1  − α ) v where xi =  bi for i ∈ S.<br><!-- End of picture text -->
 
 These problems reduce to solving a pseudo-PageRank system. Consider a block partitioning of **P** based on the set _S_ and the complement set of vertices _S_<sup>¯</sup> : 
 
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0007-14.png]
-
-<!-- Start of picture text -->
-P  = P S,  ¯ S .<br>� PP  ¯ S,SS,S P  ¯ S,S  ¯�<br><!-- End of picture text -->
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0007-14.png]
 
 Then the Dirichlet PageRank problem is 
 
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0008-02.png]
-
-<!-- Start of picture text -->
-I 0<br>= (1  − α ) .<br>� −α P  ¯ S,S I  − α P  ¯ S,S  ¯�� xb S  ¯� � v 0 ¯ S �<br><!-- End of picture text -->
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0008-02.png]
 
 This system is equivalent to a pseudo-PageRank problem with **P**<sup>**¯**</sup> = **P** ¯ _S,S_ ¯ and **f** = (1 _− α_ ) **v** ¯ _S_ + _α_ **P** ¯ _S,S_ **b** . 
 
@@ -219,10 +210,7 @@ This system is equivalent to a pseudo-PageRank problem with **P**<sup>**¯**</su
 
 **3.5. PageRank on an undirected graph.** One final construction is to use PageRank on an undirected graph. Those familiar with Markov chain theory often find this idea puzzling at first. A uniform random walk on a connected, undirected graph has a well-known, unique stationary distribution [Stewart, 1994, is a good numerical treatment of such issues]: 
 
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0008-06.png]
-
-<!-- Start of picture text -->
-A � T �� D − � 1 x  =  x is solved by x  =  De / ( e T d ) .<br>P<br><!-- End of picture text -->
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0008-06.png]
 
 This works because both the row and column sums of **A** and **A**<sup>_T_</sup> are identical, and the resulting construction is a _reversible Markov chain_ [Aldous and Fill, 2002, is a good reference on this topic]. If _α <_ 1, then the PageRank Markov chain _is not_ a reversible Markov chain even on an undirected graph, and hence, has no simple stationary distribution. PageRank vectors of undirected graphs, when combined with carefully constructed teleportation vectors **v** , yield important information about the presence of small isolated regions in the graph [Andersen et al., 2006; Gleich and Mahoney, 2014]; formally these results involve graph cuts and small conductance sets. These vectors are most useful when the teleportation vector is far away from the uniform distribution, such as the case in Figure 2.1 where the graph is undirected. 
 
@@ -230,57 +218,36 @@ Aside 3.1. _Of course, if the teleportation distribution_ **v** = **De** _/_ ( *
 
 **4. PageRank applications.** When PageRank is used within applications, it tends to acquire a new name. We will see: 
 
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0009-02.png]
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0009-02.png]
 
 <!-- Start of picture text -->
 3<br>2<br>4 5<br>1 6<br><!-- End of picture text -->
 
 ## A directed graph 
 
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0009-04.png]
-
-<!-- Start of picture text -->
-0 0 0 0 0 0 0 1<br>1 0 1 0 0 0 2 0<br>0 0 0 0 1 0 1 0<br>A  = d  = c  =<br>0 1 1 0 1 0 3 0<br>0 0 0 0 0 1 1 0<br>0 0 0 0 1 0 1 0<br><!-- End of picture text -->
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0009-04.png]
 
 The adjacency matrix, degree vector, and correction vector 
 
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0009-06.png]
-
-<!-- Start of picture text -->
-Random walk<br>0 1 / 2 0 0 0 0<br> 0 0 0 1 / 3 0 0 <br>¯P  = 0 1 / 2 0 1 / 3 0 0<br>0 0 0 0 0 0<br>0 0 1 1 / 3 0 1<br> 0 0 0 0 1 0 <br>¯P  =  A T D +<br><!-- End of picture text -->
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0009-06.png]
 
 # _Reverse_ 
 
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0009-08.png]
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0009-08.png]
 
-<!-- Start of picture text -->
-0 0 0 0 0 0<br> 1 0 1 / 2 0 0 0 <br>¯P  = 0 0 0 0 1 / 3 0<br>0 1 1 / 2 0 1 / 3 0<br>0 0 0 0 0 1<br> 0 0 0 0 1 / 3 0 <br>¯P  =  A  diag( A T e ) +<br><!-- End of picture text -->
-
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0009-09.png]
-
-<!-- Start of picture text -->
-Strongly preferential<br>0 1 / 2 0 0 0 0<br> 0 0 0 1 / 3 0 0 <br>P  = 1 / 3 1 / 2 0 1 / 3 0 0<br>1 / 3 0 0 0 0 0<br>1 / 3 0 1 1 / 3 0 1<br> 0 0 0 0 1 0 <br>P  = P ¯  +  vc T<br><!-- End of picture text -->
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0009-09.png]
 
 # _Dirichlet_ 
 
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0009-11.png]
-
-<!-- Start of picture text -->
-0 0 1 / 3 0 0<br> 1 / 2 0 1 / 3 0 0 <br>¯P  = 0 0 0 0 0<br>0 1 1 / 3 0 1<br> 0 0 0 1 0 <br>S =  { 2 ,  3 ,  4 ,  5 ,  6 }<br>¯P  = ¯P  ¯ S,S ¯<br>S ⊂ V<br><!-- End of picture text -->
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0009-11.png]
 
 # _Weakly preferential_ 
 
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0009-13.png]
-
-<!-- Start of picture text -->
-1 / 6 1 / 2 0 0 0 0<br> 1 / 6 0 0 1 / 3 0 0 <br>P  = 1 / 6 1 / 2 0 1 / 3 0 0<br>1 / 6 0 0 0 0 0<br>1 / 6 0 1 1 / 3 0 1<br> 1 / 6 0 0 0 1 0 <br>P  = P ¯  +  uc T<br>u ̸  =  v<br><!-- End of picture text -->
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0009-13.png]
 
 # _Weighted_ 
 
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0009-15.png]
-
-<!-- Start of picture text -->
-0 1 / 4 0 0 0 0<br> 0 0 0 3 / 10 0 0 <br>¯P  = 0 3 / 4 0 3 / 10 0 0<br>0 0 0 0 0 0<br>0 0 1 4 / 10 0 1<br> 0 0 0 0 1 0 <br><!-- End of picture text -->
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0009-15.png]
 
 **¯P** = ( **D** _W_ **A**<sup>_T_</sup> ) diag( **AD** _W_ **e** )<sup>+</sup> **D** _W_ is a diagonal weighting matrix, e.g. total degree here 
 
@@ -326,10 +293,7 @@ The IsoRank authors consider the problem of matching protein-protein interaction
 
 **4.3. PageRank in neuroscience.** The human brain connectome is one of the most important networks, about which we understand surprisingly little. Applied network theory is one of a variety of tools currently used to study it [Sporns, 2011]. Thus, it is likely not surprising that PageRank has been used to study the properties of networks related to the connectome [Zuo et al., 2011]. Most recently, PageRank helped evaluate the importance of brain regions given observed correlations of brain activity. In the resulting graph, two voxels of an MRI scan are connected if the correlation 
 
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0012-02.png]
-
-<!-- Start of picture text -->
-0 1 / 3 1 / 2 0<br>1 C 1 / 2 0 1 / 2 1<br>B P  = 1 / 2 1 / 3 0 0 A B C D E<br>� 0 1 / 3 0 0 � 1 0 . 03 0 . 05 0 . 05 0 . 09 0 . 03<br>0 0 0 1 / 4 0 2 0 . 04 0 . 07 0 . 07 0 . 15 0 . 04<br>2 3 D  0 0 1 / 2 1 / 4 0  3 0 . 03 0 . 05 0 . 05 0 . 09 0 . 03<br>Q  = 0 1 / 2 0 1 / 4 0 4 0 . 02 0 . 03 0 . 03 0 . 05 0 . 02<br>1 1 / 2 1 / 2 0 1<br>4 A E<br> 0 0 0 1 / 4 0 <br>(1) Two graphs (b) Their stochastic matrices (c) The IsoRank solution<br><!-- End of picture text -->
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0012-02.png]
 
 Fig. 4.1. _An illustration of the IsoRank problem. The solution, written here as a matrix, gives the similarity between pairs of nodes of the graph. For instance, node_ 2 _is most similar to node D. Removing this match, then nodes_ 1 _and_ 3 _are indistinguishable from B and C. Removing these leaves node_ 4 _equally similar to A and E. In this example we solved_ ( **I** _− α_ **Q** _⊗_ **P** ) **x** = (1 _− α_ ) **e** _/_ 20 _with α_ = 0 _._ 85 _._ 
 
@@ -355,14 +319,14 @@ nodes and 100,000 links. In these networks, weighted PageRank (Section 3.4) best
 
 _PageRank of symbolic images and Ulam networks._ Let _f_ be a discrete-time dynamical system on a compact state space _M_ . For instance, _M_ will be the subset of R<sup>2</sup> formed by [0 _,_ 2 _π_ ] _×_ [0 _,_ 2 _π_ ] for our example below. Consider a covering of _M_ by cells _C_ . In our forthcoming example, this covering will just be a set of non-overlapping cells that form a regular, discrete partition into cells of size 2 _π/N ×_ 2 _π/N_ . The symbolic image [Osipenko, 2007] of _f_ with respect to _C_ is a graph where the vertices are the cells and _Ci ∈ C_ links to _Cj ∈ C_ if _x ∈ Ci_ and _f_ ( _x_ ) _∈ Cj_ . The Ulam network is a weighted approximation to this graph that is constructed by simulating _s_ starting points within cell _Ci_ and forming weighted links to their destinations _Cj_ [Shepelyansky and Zhirov, 2010]. The example studied by those authors, and the example we will consider here, is the Chirikov typical map. 
 
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0014-05.png]
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0014-05.png]
 
 <!-- Start of picture text -->
 yt +1 =  ηyt  +  k  sin( xt  +  θt )<br>xt +1 =  xt  +  yt +1 .<br><!-- End of picture text -->
 
 It models a kicked oscillator. We generate _T_ random phases _θt_ and look at the map: 
 
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0014-07.png]
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0014-07.png]
 
 <!-- Start of picture text -->
 f ( x, y ) = ( xT  +1 , yT  +1) mod 2 π where x 1 =  x, y 1 =  y.<br><!-- End of picture text -->
@@ -371,11 +335,11 @@ That is, we iterate the map for _T_ steps for each of the _T_ random phase shift
 
 **4.6. PageRank in sports.** Stochastic matrices and eigenvector ranking methods are nothing new in the realm of sports ranking [Keener, 1993; Callaghan et al., 2007; Langville and Meyer, 2012]. One of the natural network constructions for sports is the winner network. Each team is a node in the network, and node _i_ points to node _j_ if _j_ won in the match between _i_ and _j_ . These networks are often weighted by the score by which team _j_ beat team _i_ . Govan et al. [2008] used the centrality sense of PageRank with uniform teleportation and _α_ = 0 _._ 85 to rank football teams with these 
 
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0015-02.png]
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0015-02.png]
 
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0015-03.png]
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0015-03.png]
 
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0015-04.png]
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0015-04.png]
 
 Fig. 4.2. _PageRank vectors of the symbolic image, or Ulam network, of the Chirikov typical map with α_ = 0 _._ 9 _and uniform teleportation. From left to right, we show the standard PageRank vector, the weighted PageRank vector using the unweighted cell in-degree count as the weighting term, and the reverse PageRank vector. Each node in the graph is a point_ ( _x, y_ ) _, and it links to all other points_ ( _x, y_ ) _reachable via the map f (see the text). The graph is weighted by the likelihood of the transition. PageRank, itself, highlights both the attractors (the bright regions), and the contours of the transient manifold that leads to the attractor. The weighted vector looks almost identical, but it exhibits an interesting stippling effect. The reverse PageRank highlights regions of the phase-space that are exited quickly, and thus, these regions are dark or black in the PageRank vector. The solution vectors were scaled by the cube-root for visualization purposes. These figures are incredibly beautiful and show important transient regions of these dynamical systems._ 
 
@@ -409,10 +373,7 @@ _Citations among authors: AuthorRank._ Another type of bibliographic network is 
 
 _Author, paper, citation networks._ Citation analysis and co-authorship analysis can, of course, be combined, and that is exactly what Fiala et al. [2008] and Jezek et al. [2008] do. Whereas Liu et al. [2005] study the co-authorship network, here, they study a particular construction that joins the bipartite author-paper network to the citation network to produce an author-citation network. This is a network where author _i_ links to author _j_ if _i_ has a paper that cites _j_ where _j_ is not a co-author on that particular paper. Using _α_ = 0 _._ 9 and uniform teleportation produces another helpful list of the most important authors. In the notation of the previous paragraph, a related construction is the network with adjacency matrix 
 
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0017-06.png]
-
-<!-- Start of picture text -->
-B<br>A  = B T C ,<br>� 0 �<br><!-- End of picture text -->
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0017-06.png]
 
 where **B** is the bipartite author-paper matrix and **C** is the citation matrix among papers. PageRank on these networks takes into account both the co-authorship and directed citation information, and it rewards authors that have many, highly cited papers. The graphs studied have a few hundred thousand authors and author-author citations. 
 
@@ -482,14 +443,14 @@ _Image search: VisualRank._ PageRank also helps to identify “canonical” imag
 
 **5.1. Diffusions, damped sums,** **_&_ heat kernels.** Recall that the pseudoPageRank vector is the solution of (2.3), 
 
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0023-06.png]
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0023-06.png]
 
 <!-- Start of picture text -->
 ( I  − α P ¯ ) y  =  f .<br><!-- End of picture text -->
 
 Since all of the eigenvalues of **P**<sup>**¯**</sup> are bounded by 1 in magnitude, the solution **y** has an expansion in terms of the Neumann series: 
 
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0023-08.png]
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0023-08.png]
 
 <!-- Start of picture text -->
 ∞<br>y  = � α k  ¯ P k f .<br>k =0<br><!-- End of picture text -->
@@ -498,21 +459,21 @@ This expressions gives the pseudo-PageRank vector as a damped sum of powers of *
 
 _Generalized damping._ Perhaps the most general setting for these ideas is the generalized damped PageRank vector: 
 
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0023-11.png]
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0023-11.png]
 
 <!-- Start of picture text -->
 ∞<br>z  = � γk P ¯ k f (5.1)<br>k =0<br><!-- End of picture text -->
 
 where _γk_ is a non-negative _ℓ_ 1-sequence (that is,<sup>�</sup> _k_<sup>_γk< ∞_and</sup><sup>_γk≥_0).Thisreduces</sup> to PageRank if _γk_ = _α_<sup>_k_</sup> . Huberman et al. [1998] suggested using such a construction where _γk_ arises from real-world path following behaviors on the web, which they found to resemble inverse Gaussian functions. Later results from Baeza-Yates et al. [2006] proposed essentially the same formula in (5.1). They suggested a variety of interesting functions _γk_ , including some with only a finite number of non-zero terms. These authors drew their motivation from the earlier work of TotalRank [Boldi, 2005], which suggested _γk_ = _k_ +11<sup>_−_</sup> _k_ +21<sup>inordertoevaluatetheTotalRankvector:</sup> 
 
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0024-03.png]
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0024-03.png]
 
 <!-- Start of picture text -->
 z  = ( I  − α P ¯ ) − 1 (1  − α ) v  dα.<br>�01<br><!-- End of picture text -->
 
 This integrates over all possible values of _α_ . (As an aside, this integral is well defined because a unique limiting PageRank value exists at _α_ = 1, see Section 5.2. This sidesteps a technical issue with the singular matrix at _α_ = 1.) Our work with making the value of _α_ in PageRank a random variable is really a further generalization [Constantine and Gleich, 2010]. Let **x** ( _α_ ) be a parameterized form for the PageRank vector for a fixed graph and teleportation vector. Let _A_ be a random variable supported on [0 _,_ 1] with an infinite number of finite moments, that is, _E_ [ _A_<sup>_k_</sup> ] _< ∞_ for all _k_ . Intuitively, _A_ is the probability that a random user of the web follows a link. Our idea was to use the expected value of PageRank _E_ [ **x** ( _A_ )] to produce a ranking that reflected the distribution of path-following behaviors in the random surfers. We showed: 
 
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0024-05.png]
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0024-05.png]
 
 <!-- Start of picture text -->
 ∞<br>E [ x ( A )] = �( E [ A k ]  − E [ A k +1 ]) P k v .<br>k =0<br><!-- End of picture text -->
@@ -521,14 +482,14 @@ This results in a family of sequences of _γk_ that depend on the random variabl
 
 _Heat kernels & matrix exponentials._ Another specific case of generalized damping arises from the matrix exponential, or heat kernel: 
 
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0024-08.png]
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0024-08.png]
 
 <!-- Start of picture text -->
 ∞ β k<br>z  =  e β  ¯P f = � k ! ¯P k f .<br>k =0<br><!-- End of picture text -->
 
 Such functions arose in a wide variety of domains that would be tangential to review here [Estrada, 2000; Miller et al., 2001; Kondor and Lafferty, 2002; Farahat et al., 2006; Chung, 2007; Kunegis and Lommatzsch, 2009; Estrada and Higham, 2010]. In terms of a specific relationship with PageRank, Yang et al. [2007] noted that the pseudo-PageRank vector itself was a single-term approximation to these heat kernel diffusions. Consider 
 
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0024-10.png]
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0024-10.png]
 
 <!-- Start of picture text -->
 z  =  e β  ¯P f ⇔ e −β  ¯P z  =  f ⇔ ( I  − β P ¯  +  . . . ) z  =  f .<br><!-- End of picture text -->
@@ -539,30 +500,21 @@ If we truncate the heat kernel expansion after just the first two terms ( **I** 
 
 is easy to prove using the Jordan canonical form for the case of PageRank (2.2), but extensions to pseudo-PageRank are slightly more nuanced. As in the previous section, let **x** ( _α_ ) be the PageRank vector as a function of _α_ for a fixed stochastic **P** : ( **I** _− α_ **P** ) **x** ( _α_ ) = (1 _− α_ ) **v** . Let **XJX**<sup>_−_1</sup> be the Jordan canonical form of **P** . Because **P** is stochastic, it’s eigenvalues on the unit circle are all semi-simple [Meyer, 2000, page 696]. Thus: 
 
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0025-03.png]
-
-<!-- Start of picture text -->
-J  = D 1 ,<br>� I J 2 �<br><!-- End of picture text -->
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0025-03.png]
 
 where **D** 1 is a diagonal matrix of the eigenvalues on the unit circle and **J** 2 is a Jordan block for all eigenvalues with _|λ| <_ 1. We now substitute this into the PageRank equation: 
 
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0025-05.png]
-
-<!-- Start of picture text -->
-( I  − α P ) x ( α ) = (1  − α ) v  ⇔ ( I  − α J ) − 1 ˆx ( α ) = (1  − α ) ˆv .<br>X � − �� 1 x (� α ) X ���� − 1 v<br><!-- End of picture text -->
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0025-05.png]
 
 Using the structure of **J** decouples these equations: 
 
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0025-07.png]
-
-<!-- Start of picture text -->
-ˆv 0<br>I − α D 1 ˆx ( α )1 = (1  − α ) ˆv 1 .<br>�� I I � � I J 2 �� � ˆxˆx (( αα ))02 � � ˆv 2 �<br><!-- End of picture text -->
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0025-07.png]
 
 As _α →_ 1, both **ˆx** ( _α_ )1 and **ˆx** ( _α_ )2 go to 0 because these linear systems remain nonsingular. Also, note that **ˆx** ( _α_ )0 = **ˆv** 1 for all _α̸_ = 1, so this point is a removable singularity. Thus, **ˆx** can be uniquely defined at _α_ = 1, and hence, so can **x** . Vigna [2005] uses the structure of this limit to argue that taking _α →_ 1 in practical applications is not useful unless the underlying graph is strongly connected, and they propose a new PageRank construction to ensure this property. Subsequent work by Vigna [2009] does a nice job of showing how limiting cases of PageRank vectors converge to traditional eigenvector centrality measures from bibliometrics [Pinski and Narin, 1976] and social network analysis [Katz, 1953]. 
 
 The pseudo-PageRank problem does not have nice limiting properties in our formulation. Let **y** ( _α_ ) be a parametric form for the solution of the pseudo-PageRank system ( **I** _− α_ **P**<sup>**¯**</sup> ) **y** = **f** . As _α →_ 1, then **y** _→∞_ , unless the non-zero support of **f** lies outside of a recurrent class, in which case **y** _→_ 0. Boldi et al. [2005] defines the PseudoRank system as: 
 
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0025-10.png]
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0025-10.png]
 
 <!-- Start of picture text -->
 ( I  − α P ¯ ) y  = (1  − α ) f<br><!-- End of picture text -->
@@ -575,14 +527,14 @@ _The Fiedler vector._ In contrast to the remainder of this paper, the constructi
 
 _MOV._ The MOV vector is defined as the pseudo-inverse solution **r** in the consistent linear system of equations: 
 
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0026-04.png]
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0026-04.png]
 
 <!-- Start of picture text -->
 [( D  − A )  − γ D ] r  =  ρ ( γ ) Ds , (5.2)<br><!-- End of picture text -->
 
 where _γ < λ∗_ , **s** is a “seed” vector such that **s**<sup>_T_</sup> **De** = 0, and _ρ_ ( _γ_ ) is a scaling constant such that **r** has a fixed norm. When _γ_ = 0, this system is singular but consistent, and thus, we take the pseudo-inverse solution. Note that this is equivalent to the pseudo-PageRank problem: 
 
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0026-06.png]
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0026-06.png]
 
 <!-- Start of picture text -->
 ( I  − α P ) z  =  αρ ( γ ) ˆ f<br><!-- End of picture text -->
@@ -591,17 +543,14 @@ where _α_ = 1 _−_ <u>1</u> _γ_<sup>,</sup><sup>**z**=</sup><sup>**Dr**,and</
 
 In a small surprise, allowing **f** to take on negative values results in no additional modeling power in the case of symmetric **A** . To establish this result, we first observe that: 
 
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0026-09.png]
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0026-09.png]
 
 <!-- Start of picture text -->
 ( I  − α AD − 1 ) 1 −σα d  =  σ d .<br><!-- End of picture text -->
 
 This preliminary fact shows that the pseudo-PageRank vector of an undirected graph with teleportation according to the degree vector **d** simply results in a rescaling. We can use this property to shift any **f** with negative values in a controlled manner: 
 
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0026-11.png]
-
-<!-- Start of picture text -->
-( I  − α P ) (� z  + ��1 −σα d � ) =  α � ˆ f +� f �  σ d � ,<br>y<br><!-- End of picture text -->
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0026-11.png]
 
 where _σ_ is chosen such that **f** _≥_ 0 element-wise. Solving these shifted pseudo-PageRank systems, then, effectively computes the solution **z** with a well-understood bias term _θ_ **d** . This is easy to remove afterwards: **z** = **y** _−_ 1 _−σα_<sup>**d**,atwhichpointwecannormalize</sup><sup>**z**</sup> to account for _ρ_ ( _γ_ ) if desired. 
 
@@ -609,7 +558,7 @@ _Values of α >_ 1 _._ While this generalization with negative entries in **f** 
 
 **P** = **AD**<sup>_−_1</sup> on an undirected, connected graph, we have that **P**<sup>_k_</sup> _→_ **e**<sup>_T_</sup> <u>1</u> **d**<sup>**de**</sup><sup>_T_as</sup> _k →∞_ . Thus, when _α_ = 1, the MOV solution **z** is equivalent to the solution of ( **I** _−_ ( **P** _−_ **e**<sup>_T_</sup> <u>1</u> **d**<sup>**de**</sup><sup>_T_))</sup><sup>**z**=</sup><sup>**f**becausetherighthandsideof</sup><sup>**f**isorthogonaltotheleft</sup> eigenvector **e**<sup>_T_</sup> . As all of the eigenvalues of ( **P** _−_ **e**<sup>_T_</sup> <u>1</u> **d**<sup>**de**</sup><sup>_T_)aredistinctfrom1,thisis</sup> a non-singular system. And this fact allows the limit construction to pass through _α_ = 1 seamlessly. If we additionally assume that **f**<sup>_T_</sup> **q** _̸_ = 0, then 
 
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0027-03.png]
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0027-03.png]
 
 <!-- Start of picture text -->
 1<br>lim<br>α→α∗ ρ ( α ) z ( α ) =  q ,<br><!-- End of picture text -->
@@ -618,7 +567,7 @@ and the limiting value of PageRank with over-teleportation is the Fiedler vector
 
 **5.4. Complex-valued teleportation parameters and a time-dependent generalization.** Again, let **x** ( _α_ ) be the PageRank vector (in the sense of (2.2)) as a function of _α_ for a fixed graph and teleportation vector. Mathematically, the PageRank vector is a rational function of _α_ . This simple insight produces a host of possibilities, one of which is evaluating the derivative of the PageRank vector [Boldi et al., 2005; Golub and Greif, 2006; Gleich et al., 2007]. Another is that PageRank with complexvalued _α_ is a reasonable mathematical generalization [Horn and Serra-Capizzano, 2007]. Let _α ∈_ C with _|α| <_ 1, then **x** ( _α_ ) has some interesting properties and usages. In Constantine and Gleich [2010], we needed to bound _∥_ **x** ( _α_ ) _∥_ 1 when _α_ was complex. If _α_ is real and 0 _< α <_ 1, then _∥_ **x** ( _α_ ) _∥_ 1 = 1 independent of the choice of _α_ . However, if _α_ is complex we have: _∥_ **x** _∥_ 1 _≤_<sup>_<u>|</u>_</sup> 1<sup>1</sup> _−|_<sup>_−α_</sup> _α_<sup>_<u>|</u>_</sup> _|_<sup>_._Later,inGleichandRossi[2014],wefoundthat</sup> complex values of _α_ arise in computing closed form solutions to PageRank dynamical systems where the teleportation vector is a function of time, but the graph remains fixed. Specifically, the PageRank vector with complex teleportation arises in the steady-state time-dependent solution of 
 
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0027-06.png]
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0027-06.png]
 
 <!-- Start of picture text -->
 x ′ ( t ) = (1  − α ) v ( t )  − ( I  − α P ) x ( t ) ,<br><!-- End of picture text -->
@@ -629,21 +578,15 @@ when **v** ( _t_ ) oscillates between a fixed set of vectors. Thus, PageRank wit
 
 A censored node in a Markov chain is one that exhibits a virtual influence on the chain in the sense that walks proceed through it as if it were not present. Let us illustrate this idea by crafting teleportation behavior into a Markov chain in a different way and computing the PageRank vector itself by censoring that Markov chain. Suppose that we want to find the stationary distribution of a walk where, if a surfer wants to teleport, they first transition to a teleport state, and then move from the teleport state according to the teleportation distribution. The transition matrix of the Markov chain is: 
 
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0027-10.png]
-
-<!-- Start of picture text -->
-α P v<br>P ′ = �(1  − α ) e T 0� .<br><!-- End of picture text -->
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0027-10.png]
 
 And the stationary distribution of this Markov chain is: 
 
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0028-03.png]
-
-<!-- Start of picture text -->
-α P v<br>= , e T x ′ +  γ = 1 .<br>�(1  − α ) e T 0�� x γ′ � � x γ′ �<br><!-- End of picture text -->
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0028-03.png]
 
 Censoring the final teleportation state amounts to modeling its influence on the stationary distribution, but leaving it with no final contribution. Put more formally, the stationary distribution of the censored chain is just **x**<sup>_′_</sup> renormalized to be a probability distribution: **x** = **x**<sup>_′_</sup> _/_ **e**<sup>_T_</sup> **x**<sup>_′_</sup> . In other words, censoring that state models pretending that it wasn’t there when determining the stationary distribution, but the transitions through it still took place; this is equivalent to the standard teleporting behavior. The vector **x** is also the PageRank vector of _α,_ **P** _,_ **v** , which follows from 
 
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0028-05.png]
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0028-05.png]
 
 <!-- Start of picture text -->
 x  = 1 − γ α x ′ = 1 − γ α [ α Px ′ +  γ v ] =  α Px  + (1  − α ) v .<br><!-- End of picture text -->
@@ -652,21 +595,15 @@ Tomlin [2003], Eiron et al. [2004] and Lee et al. [2007, written in 2003] were s
 
 There is a more general class of PageRank-style methods that craft transitions akin to non-uniform teleportation through a censored node construction. Consider, for example, adding a teleportation node _c_ that connects to all nodes of a network as in Figure 5.1. This construction gives rise to an implicit PageRank problem with _<u>dmax</u> α_ = _dmax_ +1<sup>aswenowshow.Let</sup> 
 
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0028-08.png]
-
-<!-- Start of picture text -->
-A ′ = e<br>v T 0<br>� A �<br><!-- End of picture text -->
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0028-08.png]
 
 be the adjacency matrix for the modified graph, where **v** is the teleportation destination vector. A uniform random walk on this adjacency structure has a single recurrent class, and thus, a unique stationary distribution [Berman and Plemmons, 1994, Theorem 3.23]. The stationary distribution satisfies: 
 
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0028-10.png]
-
-<!-- Start of picture text -->
-P ′ x  =  x ⇔ A T ( D  +  I ) − 1 v / e T v = .<br>� e ( D  +  I ) − 1 0 �� x γ′ � � x γ′ �<br><!-- End of picture text -->
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0028-10.png]
 
 Let **P**<sup>**¯**</sup> _′_ = **A** _T_ ( **D** + **I** ) _−_ 1. The censored distribution **x** = **x** _′/_ **e** _T_ **x** _′_ is a normalized solution of the linear system: 
 
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0028-12.png]
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0028-12.png]
 
 <!-- Start of picture text -->
 ( I  − P ¯ ′ ) x  =  v . (5.3)<br><!-- End of picture text -->
@@ -677,10 +614,7 @@ This idea frequently reappears; for instance, Bini et al. [2010], L¨u et al. [2
 
 In a different context, this same type of analysis shows that the Colley matrix for ranking sports teams is a diagonally perturbed, generalized pseudo-PageRank 
 
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0029-02.png]
-
-<!-- Start of picture text -->
-3<br>2 0 1 / 3 0 0 0 0 1<br>0 0 0 1 / 4 0 0  1 / 3<br>4 5 ¯P  = 00 10 / 3 00 10 / 4 00 00 c  = 11 // 24<br>1 6 0 0 1 / 2 1 / 4 0 1 / 2 1 / 2<br>0 0 0 0 1 / 2 0  1 / 2<br>c<br><!-- End of picture text -->
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0029-02.png]
 
 (a) A directed graph with a (b) The substochastic matrix and correction vector for the Markov censored node _c_ chain construction after node _c_ is censored. 
 
@@ -688,17 +622,17 @@ Fig. 5.1. _In this teleportation construction we add a node c to the original gr
 
 system [Colley, 2002; Langville and Meyer, 2012]. Let the symmetric, weighted graph _G_ represent the network of times team _i_ played team _j_ . And let **f** be a vector of the accumulated scores differences over all of those games. It could have negative entries, rendering it outside of our traditional framework, however, as we saw in Section 5.3, this is a technical detail that is avoidable. The vector of Colley scores **r** is the solution of: 
 
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0029-06.png]
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0029-06.png]
 
 <!-- Start of picture text -->
 ( D  + 2 I  − A ) r  =  f .<br><!-- End of picture text -->
 
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0029-07.png]
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0029-07.png]
 
 <!-- Start of picture text -->
 Let y  = ( D  + 2 I ) − 1 r . Then,<br><!-- End of picture text -->
 
-[Gambar: paper/images/PageRank_Beyond_the_Web/PageRank_Beyond_the_Web.pdf-0029-08.png]
+[Gambar: paper/images/PageRank_Beyond_the_Web/hal-0029-08.png]
 
 <!-- Start of picture text -->
 ( I  − α P ¯ ) y  =  f<br><!-- End of picture text -->

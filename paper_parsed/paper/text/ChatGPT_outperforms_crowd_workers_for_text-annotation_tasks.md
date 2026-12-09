@@ -1,9 +1,9 @@
 ---
-sumber: paper/ChatGPT outperforms crowd workers for text-annotation tasks.pdf
-doi: 10.1073/pnas
+sumber: paper\ChatGPT outperforms crowd workers for text-annotation tasks.pdf
+doi: 10.1073/pnas.2305016120
 ---
 
-[Gambar: paper/images/ChatGPT_outperforms_crowd_workers_for_text-annotation_tasks/ChatGPT_outperforms_crowd_workers_for_text-annotation_tasks.pdf-0001-04.png]
+[Gambar: paper/images/ChatGPT_outperforms_crowd_workers_for_text-annotation_tasks/hal-0001-04.png]
 
 # **ChatGPT outperforms crowd workers for text-annotation tasks** 
 
@@ -29,7 +29,7 @@ The authors declare no competing interest. Copyright © 2023 the Author(s). Publ
 
 This article contains supporting information online at https://www.pnas.org/lookup/suppl/doi:10.1073/pnas. 2305016120/-/DCSupplemental. Published July 18, 2023. 
 
-[Gambar: paper/images/ChatGPT_outperforms_crowd_workers_for_text-annotation_tasks/ChatGPT_outperforms_crowd_workers_for_text-annotation_tasks.pdf-0002-01.png]
+[Gambar: paper/images/ChatGPT_outperforms_crowd_workers_for_text-annotation_tasks/hal-0002-01.png]
 
 <!-- Start of picture text -->
 A   Tweets (2020−2021) B   News Articles (2020−2021)<br>Accuracy Intercoder Agreement Accuracy Intercoder Agreement<br>Relevance<br>Stance Relevance<br>Topics<br>Frames I Frames I<br>Frames II<br>0% 25% 50% 75% 100% 0% 25% 50% 75% 100% 0% 25% 50% 75% 100% 0% 25% 50% 75% 100%<br>C   Tweets (2023) D   Tweets (2017−2022)<br>Accuracy Intercoder Agreement Accuracy Intercoder Agreement<br>Fig. 1. ChatGPT zero-shot text annotation<br>Relevance Relevance performance in four datasets (A: tweets, 2020-<br>2021; B: news articles, 2020-2021; C: tweets,<br>2023; D: tweets, 2017-2022), compared to MTurk<br>Frames I Frames II and trained annotators. ChatGPT’s accuracy<br>outperforms that of MTurk for most tasks.<br>ChatGPT’s intercoder agreement outperforms<br>0% 25% 50% 75% 100% 0% 25% 50% 75% 100% 0% 25% 50% 75% 100% 0% 25% 50% 75% 100% that of both MTurk and trained annotators in<br>all tasks. Accuracy means agreement with the<br>Trained annotators MTurk ChatGPT (temp 1) ChatGPT (temp 0.2) trained annotators.<br><!-- End of picture text -->

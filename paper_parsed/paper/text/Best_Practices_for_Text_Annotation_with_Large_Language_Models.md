@@ -1,5 +1,5 @@
 ---
-sumber: paper/Best Practices for Text Annotation with Large Language Models.pdf
+sumber: paper\Best Practices for Text Annotation with Large Language Models.pdf
 doi: 10.6092/issn.1971-8853/19461
 ---
 
@@ -65,7 +65,7 @@ can be surprisingly easy, cheap, and significantly faster than API-based models,
 
 However, the best model ultimately depends on the task at hand, and it should be acknowledged that there are often trade-offs. It may, for instance, not be possible to use a smaller opensource model for complex tasks, and the researcher may thus be forced to use a model such as GPT-4. In choosing the model, it is useful to look at what instructions the model was tuned on, and how the model scores on benchmarks that are relevant for your domain of application (Chang et al., 2024). While it likely that we will soon see the development and standardization of academic-led open source academic LLMs specifically developed for data annotation, which will help resolve these tradeoffs (Spirling 2023), the bottom-line is thus that _the choice of model must always be motivated and argued for on the basis of explicit quality standards_ . 
 
-[Gambar: paper/images/Best_Practices_for_Text_Annotation_with_Large_Language_Models/Best_Practices_for_Text_Annotation_with_Large_Language_Models.pdf-0005-04.png]
+[Gambar: paper/images/Best_Practices_for_Text_Annotation_with_Large_Languag_c8a8c0/hal-0005-04.png]
 
 Figure 1: Example of a systematic coding procedure. 
 

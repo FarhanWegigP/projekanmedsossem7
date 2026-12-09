@@ -1,5 +1,5 @@
 ---
-sumber: paper/The Measurement of Observer Agreement for Categorical Data.pdf
+sumber: paper\The Measurement of Observer Agreement for Categorical Data.pdf
 doi: -
 ---
 

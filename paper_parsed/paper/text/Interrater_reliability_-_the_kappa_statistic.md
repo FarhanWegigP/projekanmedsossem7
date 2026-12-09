@@ -1,5 +1,5 @@
 ---
-sumber: paper/Interrater reliability - the kappa statistic.pdf
+sumber: paper\Interrater reliability - the kappa statistic.pdf
 doi: -
 ---
 
@@ -121,7 +121,7 @@ As noted by Marusteri and Bacarea (9), there is never 100% certainty about resea
 |.80- .90|Strong|64-81%|
 |Above  .90|Almost Perfect|82-100%|
 
-[Gambar: paper/images/Interrater_reliability_-_the_kappa_statistic/Interrater_reliability_-_the_kappa_statistic.pdf-0005-02.png]
+[Gambar: paper/images/Interrater_reliability_-_the_kappa_statistic/hal-0005-02.png]
 
 <!-- Start of picture text -->
 Correct<br>Scores<br>Data in<br>the<br>Research<br>Data set<br>Errors<br><!-- End of picture text -->
@@ -130,7 +130,7 @@ Correct<br>Scores<br>Data in<br>the<br>Research<br>Data set<br>Errors<br><!-- En
 
 be understood that means that 40% to 50% of the data being analyzed are erroneous . When kappa values are below 0 .60, the confidence intervals about the obtained kappa are sufficiently wide that one can surmise that about half the data may be incorrect (10) . Clearly, statistical significance means little when so much error exists in the results being tested . Calculation of Cohen’s kappa may be performed according to the following formula: 
 
-[Gambar: paper/images/Interrater_reliability_-_the_kappa_statistic/Interrater_reliability_-_the_kappa_statistic.pdf-0005-05.png]
+[Gambar: paper/images/Interrater_reliability_-_the_kappa_statistic/hal-0005-05.png]
 
 <!-- Start of picture text -->
 Pr( a ) − Pr( e )<br>κ =<br>1 − Pr( e )<br><!-- End of picture text -->
@@ -139,10 +139,7 @@ Where Pr(a) represents the actual observed agreement, and Pr(e) represents chanc
 
 Note that the sample size consists of the number of observations made across which raters are compared . Cohen specifically discussed two raters in his papers . The kappa is based on the chi-square table, and the Pr(e) is obtained through the following formula: 
 
-[Gambar: paper/images/Interrater_reliability_-_the_kappa_statistic/Interrater_reliability_-_the_kappa_statistic.pdf-0005-08.png]
-
-<!-- Start of picture text -->
-1 1 2 2<br> cm × rm   cm × rm <br>Expected<br>n n<br>=    +    <br>(Chance)<br>n<br>Agreement<br><!-- End of picture text -->
+[Gambar: paper/images/Interrater_reliability_-_the_kappa_statistic/hal-0005-08.png]
 
 where: cm<sup>1</sup> represents column 1 marginal 
 
@@ -150,7 +147,7 @@ cm<sup>2</sup> represents column 2 marginal rm<sup>1</sup> represents row 1 marg
 
 n represents the number of observations (not the number of raters) . 
 
-[Gambar: paper/images/Interrater_reliability_-_the_kappa_statistic/Interrater_reliability_-_the_kappa_statistic.pdf-0005-12.png]
+[Gambar: paper/images/Interrater_reliability_-_the_kappa_statistic/hal-0005-12.png]
 
 <!-- Start of picture text -->
 Relationship of Agreement to Disagreement<br>in Scores based on Squared Kappa or<br>Percent Agreement Statistics<br>Value v 2<br> .20 = 4%<br> .40 = 16%<br> .60 = 36%<br>KEY<br> .80 = 64%<br>Correct<br>Scores<br> .90 = 81%<br>Data in<br>1 .00 = 100% Research the<br>Data set<br><!-- End of picture text -->
@@ -191,14 +188,14 @@ of the desired CI level times the standard error of kappa . Given that the most 
 
 To obtain the standard error of kappa (SEκ) the following formula should be used: 
 
-[Gambar: paper/images/Interrater_reliability_-_the_kappa_statistic/Interrater_reliability_-_the_kappa_statistic.pdf-0006-10.png]
+[Gambar: paper/images/Interrater_reliability_-_the_kappa_statistic/hal-0006-10.png]
 
 <!-- Start of picture text -->
 p (1 − p )<br>SE κ = n (1 − pe )2<br><!-- End of picture text -->
 
 Thus, the standard error of kappa for the data in Figure 3, P = 0 .94, pe = 0 .57, and N = 222 
 
-[Gambar: paper/images/Interrater_reliability_-_the_kappa_statistic/Interrater_reliability_-_the_kappa_statistic.pdf-0006-12.png]
+[Gambar: paper/images/Interrater_reliability_-_the_kappa_statistic/hal-0006-12.png]
 
 <!-- Start of picture text -->
 .94 1( − .94) .0564<br>= =<br>SE κ = 222 1( − .57)2 41 04.<br>= .001374 = .037<br><!-- End of picture text -->
@@ -213,10 +210,7 @@ Both percent agreement and kappa have strengths and limitations . The percent ag
 
 ###### KAPPA CALCULATION 
 
-[Gambar: paper/images/Interrater_reliability_-_the_kappa_statistic/Interrater_reliability_-_the_kappa_statistic.pdf-0007-03.png]
-
-<!-- Start of picture text -->
-Pr(a) − Pr(e)<br>κ =<br>1 − Pr(e)<br>Pr(e) Calculation<br>1 1 2 2<br> cm × rm   cm × rm <br>Expected   n  +   n  <br>Agreement = n<br> 157 × 150  65 × 72<br>Expected   222  +   222  <br>Agreement = 222<br>Expected = 108 08. + 21 08. = .57<br>Agreement 222<br>.94 − .57<br>Kappa = = .85<br>1− .57<br><!-- End of picture text -->
+[Gambar: paper/images/Interrater_reliability_-_the_kappa_statistic/hal-0007-03.png]
 
 **Figure 4.** Calculation of the kappa statistic . 
 

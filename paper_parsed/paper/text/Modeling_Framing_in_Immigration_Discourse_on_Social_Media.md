@@ -1,5 +1,5 @@
 ---
-sumber: paper/Modeling Framing in Immigration Discourse on Social Media.pdf
+sumber: paper\Modeling Framing in Immigration Discourse on Social Media.pdf
 doi: -
 ---
 
@@ -122,7 +122,7 @@ Training, development, and test data were annotated using two procedures after f
 
 > 2For example, in identifying just the primary issue-generic frame of a document, the Media Frames corpus attained an Krippendorff’s _α_ = _∼_ 0.6 (Card et al., 2015, Fig. 4), whereas we ask annotators to identify _all_ frames across three typologies. 
 
-[Gambar: paper/images/Modeling_Framing_in_Immigration_Discourse_on_Social_Media/Modeling_Framing_in_Immigration_Discourse_on_Social_Media.pdf-0005-00.png]
+[Gambar: paper/images/Modeling_Framing_in_Immigration_Discourse_on_Social_Media/hal-0005-00.png]
 
 <!-- Start of picture text -->
 Random LogReg RoBERTa FT RoBERTa<br>0.193 0.296 0.611 0.657<br><!-- End of picture text -->
@@ -149,7 +149,7 @@ Table 3 shows several evaluation metrics separated by frame type. Precision, rec
 
 We formulate frame detection as a multilabel classification problem for each of the three typologies, using our dataset to train supervised models. **Experimental Setup** Our proposed model is a RoBERTa model (Liu et al., 2019b) trained using binary cross-entropy on the CLS token. We consider both (i) a model trained using the roberta-base parameters and (ii) a second model that has first been fine-tuned on our full set of immigration tweets using masked-language modeling. Fine tuning was performed for 60 epochs. In both models, early stopping is used to avoid overfitting. Models are compared with two baselines: random prediction, and logistic regression with unigram and bigram features. Each model was trained five times with different random seeds and we report bootstrapped mean performance. **Results** The fine-tuned RoBERTa model significantly outperforms all baselines (Table 2). RoBERTa has the most substantial gains over logistic regression for low-frequency frames (Supplementary Material §C, Figure 8). These gains for rare frames are essential for analyzing immigra- 
 
-[Gambar: paper/images/Modeling_Framing_in_Immigration_Discourse_on_Social_Media/Modeling_Framing_in_Immigration_Discourse_on_Social_Media.pdf-0005-10.png]
+[Gambar: paper/images/Modeling_Framing_in_Immigration_Discourse_on_Social_Media/hal-0005-10.png]
 
 <!-- Start of picture text -->
 Liberal Conservative<br>0.8<br>0.6<br>0.4<br>0.2<br>0.0<br>Issue-Generic Issue-Specific Narrative<br>Frame Type<br>F1 Score<br><!-- End of picture text -->
@@ -187,7 +187,7 @@ Prior studies on the role of ideology in framebuilding have focused on the newsp
 
 **Experimental Setup** We detect frames for all 2.6M immigration-related tweets using the finetuned RoBERTa model with the best-performing seed on development data. Using this labeled data, we estimate the effects of region and ideology by fitting separate mixed-effects logistic regression models to predict the presence or absence of each frame. We treat region (US, UK, and EU) as a categorical variable, with US as the reference level. Ideology is estimated using the method of Barberá (2015), which is based on users’ connections to US political elites; as such, we restrict our analysis of ideology to only tweets from the United States. 
 
-[Gambar: paper/images/Modeling_Framing_in_Immigration_Discourse_on_Social_Media/Modeling_Framing_in_Immigration_Discourse_on_Social_Media.pdf-0007-00.png]
+[Gambar: paper/images/Modeling_Framing_in_Immigration_Discourse_on_Social_Media/hal-0007-00.png]
 
 <!-- Start of picture text -->
 Frame Type<br>Issue-Specific Issue-Generic Narrative<br>Liberal       Conservative<br>Victim: Humanitarian<br>Hero: Cultural Diversity<br>Victim: Discrimination<br>Victim: War<br>Morality & Ethics<br>Hero: Worker<br>Hero: Integration<br>Episodic<br>Fairness & Equality<br>Quality of Life<br>Cultural Identity<br>Public Sentiment<br>Victim: Global Economy<br>Health & Safety<br>Policy Prescription<br>Economic<br>Political Factors<br>External Regulation<br>Threat: Jobs<br>Crime & Punishment<br>Security & Defense<br>Capacity & Resources<br>Thematic<br>Threat: National Cohesion<br>Threat: Fiscal<br>Threat: Public Order<br>0.5 0.0 0.5<br> Coefficient<br><!-- End of picture text -->
@@ -210,7 +210,7 @@ Third, more liberal authors tend to use _episodic_ frames, while conservative au
 
 findings also highlight important consequences for opinion formation. Iyengar (1990) shows that episodic framing diverts attention from societal and political party responsibility; our results suggest that liberal Twitter users are likely to produce (and, due to partisan self-segregation, consume) social media content with such effects. 
 
-[Gambar: paper/images/Modeling_Framing_in_Immigration_Discourse_on_Social_Media/Modeling_Framing_in_Immigration_Discourse_on_Social_Media.pdf-0008-01.png]
+[Gambar: paper/images/Modeling_Framing_in_Immigration_Discourse_on_Social_Media/hal-0008-01.png]
 
 <!-- Start of picture text -->
 Frame Type<br>Issue-Specific Issue-Generic Narrative<br> USA          EU<br>Threat: Public Order<br>Crime & Punishment<br>Threat: Fiscal<br>Political Factors<br>Threat: Jobs<br>Security & Defense<br>Thematic<br>Economic<br>Morality & Ethics<br>Policy Prescription<br>Episodic<br>Hero: Integration<br>Capacity & Resources<br>Health & Safety<br>Fairness & Equality<br>Victim: Humanitarian<br>Threat: National Cohesion<br>Hero: Worker<br>Victim: War<br>Cultural Identity<br>Victim: Global Economy<br>External Regulation<br> USA          UK<br>Threat: Public Order<br>Crime & Punishment<br>Morality & Ethics<br>Security & Defense<br>Victim: Humanitarian<br>Threat: Fiscal<br>Health & Safety<br>Political Factors<br>Episodic<br>Hero: Integration<br>Threat: National Cohesion<br>Economic<br>Quality of Life<br>Victim: War<br>Fairness & Equality<br>Public Sentiment<br>Policy Prescription<br>Capacity & Resources<br>Threat: Jobs<br>Victim: Discrimination<br>Cultural Identity<br>External Regulation<br>Victim: Global Economy<br>Hero: Worker<br>1 0 1<br> Coefficient<br><!-- End of picture text -->
@@ -229,7 +229,7 @@ Finally, the bottom of Figure 3 shows that users from the UK are more likely to 
 
 Chong and Druckman (2007, p. 116) assert that a “challenge for future work concerns the identification of factors that make a frame strong.” Studies of _frame-setting_ —i.e., how a message’s framing affects its audience’s emotions, beliefs, and opinions—have largely been restricted to smallscale experimental studies because responses to news media framing cannot be directly observed (Eberl et al., 2018). However, Twitter provides insight into the frame-setting process via interactive signals: favorites and retweets. While related, these two actions can have distinct underlying motivations: favoriting often indicates positive alignment between the author and the reader; in contrast, retweeting may also be driven by other motivations, such as the desire to inform or entertain others (boyd et al., 2010). Different audience interactions have been shown to exhibit distinct patterns in political communication on Twitter (Minot et al., 2020). Here, we test how a message’s framing impacts both the favorites and retweets that it receives. **Experimental Setup** We fit hierarchical linear mixed effects models with favorites and retweets (log-transformed) as the dependent variable on US 
 
-[Gambar: paper/images/Modeling_Framing_in_Immigration_Discourse_on_Social_Media/Modeling_Framing_in_Immigration_Discourse_on_Social_Media.pdf-0009-00.png]
+[Gambar: paper/images/Modeling_Framing_in_Immigration_Discourse_on_Social_Media/hal-0009-00.png]
 
 <!-- Start of picture text -->
 Response<br>Favorite Retweet<br>Morality & Ethics<br>Fairness & Equality<br>Public Sentiment<br>Cultural Identity<br>Quality of Life<br>Economic<br>Political Factors<br>Policy Prescription<br>Health & Safety<br>Security & Defense<br>Capacity & Resources<br>Crime & Punishment<br>External Regulation<br>Hero: Integration<br>Hero: Cultural Diversity<br>Victim: Discrimination<br>Victim: Humanitarian<br>Victim: Global Economy<br>Threat: Public Order<br>Threat: Jobs<br>Threat: National Cohesion<br>Threat: Fiscal<br>Thematic<br>Episodic<br>0.05 0.00 0.05 0.10<br>Change in (log) responses<br><!-- End of picture text -->
@@ -266,147 +266,11 @@ We aim to support immigrants, an often marginalized group, by shedding light on 
 
 We thank Anoop Kotha, Shiqi Sheng, Guoxin Yin, and Hongting Zhu for their contributions to the data annotation effort. We also thank Libby Hemphill and Stuart Soroka for their valuable comments and feedback. This work was supported in part through funding from the Volkswagen Foundation. 
 
-## **References** 
-
-- Lene Aarøe. 2011. Investigating Frame Strength: The Case of Episodic and Thematic Frames. _Political Communication_ , 28(2):207–226. 
-
-- Marisa A Abrajano, Zoltan Hajnal, and Hans J.G. Hassell. 2017. Media Framing and Partisan Identity: The Case of Immigration Coverage and White Macropartisanship. 
-
-- Pablo Barberá. 2015. Birds of the same feather tweet together: Bayesian ideal point estimation using Twitter data. _Political Analysis_ , 23(1):76–91. 
-
-- Pablo Barbera, Amber E Boydstun, Suzanna Linn, Ryan McMahon, and Jonathan Nagler. 2021. Automated text classification of news articles: A practical guide. _Political Analysis_ , 29(1):19–42. 
-
-- Rodney Benson. 2013. _Shaping Immigration News: A French-American Comparison_ . Cambridge University Press. 
-
-- danah boyd, Scott Golder, and Gilad Lotan. 2010. Tweet, tweet, retweet: Conversational aspects of retweeting on Twitter. In _2010 43rd Hawaii International Conference on System Sciences_ , pages 1–10. IEEE. 
-
-- Amber E. Boydstun, Justin H Gross, Philip Resnik, and Noah A. Smith. 2013. Identifying Media Frames and Frame Dynamics Within and Across Policy Issues. _New Directions in Analyzing Text as Data Workshop_ , pages 1–13. 
-
-- Ted Brader, Nicholas A. Valentino, and Elizabeth Suhay. 2008. What triggers public opposition to immigration? Anxiety, group cues, and immigration threat. _American Journal of Political Science_ , 52(4):959–978. 
-
-- Dallas Card, Amber E Boydstun, Justin H Gross, Philip Resnik, and Noah A Smith. 2015. The media frames corpus: Annotations of frames across issues. In _53rd Annual Meeting of the Association for Computational Linguistics and the 7th International Joint Conference on Natural Language Processing_ , volume 2, pages 438–444. 
-
-- Dallas Card, Justin H Gross, Amber E Boydstun, and Noah A Smith. 2016. Analyzing framing through the casts of characters in the news. In _Proceedings of the 2016 Conference on Empirical Methods in Natural Language Processing_ , pages 1410–1420. 
-
-- Alexander Caviedes. 2015. An Emerging ‘European’ News Portrayal of Immigration? _Journal of Ethnic and Migration Studies_ , 41(6):897–917. 
-
-- Dennis Chong and James N. Druckman. 2007. Framing Theory. _Annual Review of Political Science_ , 10(1):103–126. 
-
-- Ryan Compton, David Jurgens, and David Allen. 2014. Geotagging one hundred million Twitter accounts with total variation minimization. In _2014 IEEE International Conference on Big Data (Big Data)_ . 
-
-- Constance de Saint Laurent, Vlad Glaveanu, and Claude Chaudet. 2020. Malevolent Creativity and Social Media: Creating Anti-immigration Communities on Twitter. _Creativity Research Journal_ , 32(1):66–80. 
-
-- Claes H de Vreese. 2005. News framing: Theory and typology. _Information Design Journal_ , 13(1):51– 62. 
-
-- Jakob-Moritz Eberl, Christine E. Meltzer, Tobias Heidenreich, Beatrice Herrero, Nora Theorin, Fabienne Lind, Rosa Berganza, Hajo G. Boomgaarden, Christian Schemer, and Jesper Strömbäck. 2018. The European media discourse on immigration and its effects: a literature review. _Annals of the International Communication Association_ , 42(3):207–223. 
-
-- Robert M. Entman. 1993. Framing: Toward Clarification of a Fractured Paradigm. _Journal of Communication_ , 43(4):51–58. 
-
-- Walter A Ewing, Daniel Martinez, and Rubén G Rumbaut. 2015. The criminalization of immigration in the United States. _Washington, DC: American Immigration Council Special Report_ . 
-
-- Anjalie Field, Doron Kliger, Shuly Wintner, Jennifer Pan, Dan Jurafsky, and Yulia Tsvetkov. 2018. Framing and agenda-setting in Russian news: A computational analysis of intricate political strategies. _Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing_ , pages 3570– 3580. 
-
-- Stephanie A. Fryberg, Nicole M. Stephens, Rebecca Covarrubias, Hazel Rose Markus, Erin D. Carter, Giselle A. Laiduc, and Ana J. Salido. 2012. How the Media Frames the Immigration Debate: The Critical Role of Location and Politics. _Analyses of Social Issues and Public Policy_ , 12(1):96–112. 
-
-- Susan Gal. 1978. Peasant men can’t get wives: Language change and sex roles in a bilingual community. _Language in society_ , 7(1):1–16. 
-
-- Jesse Graham, Jonathan Haidt, and Brian A Nosek. 2009. Liberals and conservatives rely on different sets of moral foundations. _Journal of personality and social psychology_ , 96(5):1029. 
-
-- Josh Grimm and Julie L. Andsager. 2011. Framing immigration: Geo-ethnic context in california newspapers. _Journalism and Mass Communication Quarterly_ , 88(4):771–788. 
-
-- Kimberly Gross. 2008. Framing persuasive appeals: Episodic and thematic framing, emotional response, and policy opinion. _Political Psychology_ , 29(2):169–192. 
-
-- Mareike Hartmann, Tallulah Jansen, Isabelle Augenstein, and Anders Søgaard. 2019. Issue framing in online discussion fora. In _Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics: Human_ 
-
-_Language Technologies, Volume 1 (Long and Short Papers)_ , pages 1401–1407. 
-
-- Sabina Hartnett. 2019. Willkommenskultur: A computational and socio-linguistic study of modern german discourse on migrant populations. _Transit_ , 12(1). 
-
-- Tobias Heidenreich, Fabienne Lind, Jakob-Moritz Eberl, and Hajo G Boomgaarden. 2019. Media Framing Dynamics of the ‘European Refugee Crisis’: A Comparative Topic Modelling Approach. _Journal of Refugee Studies_ , 32(Special_Issue_1):i172–i182. 
-
-- Marc Helbling. 2014. Framing Immigration in Western Europe. _Journal of Ethnic and Migration Studies_ , 40(1):21–41. 
-
-- Nicole Hemmer. 2016. _Messengers of the right: Conservative media and the transformation of American politics_ . University of Pennsylvania Press. 
-
-- Jackie Hogan and Kristin Haltinner. 2015. Floods, Invaders, and Parasites: Immigration Threat Narratives and Right-Wing Populism in the USA, UK and Australia. _Journal of Intercultural Studies_ , 36(5):520–543. 
-
-- Jan Fredrik Hovden and Hilmar Mjelde. 2019. Increasingly Controversial, Cultural, and Political: The Immigration Debate in Scandinavian Newspapers 1970–2016. _Javnost_ , 26(2):138–157. 
-
-- Shanto Iyengar. 1990. Framing responsibility for political issues: The case of poverty. _Political Behavior_ , 12(1):19–40. 
-
-- Shanto Iyengar. 1991. _Is anyone responsible? How television frames political issues._ University of Chicago Press. 
-
-- Shanto Iyengar, Helmut Norpoth, and Kyu S Hahn. 2004. Consumer demand for election news: The horserace sells. _The Journal of Politics_ , 66(1):157– 175. 
-
-- Kristen Johnson, Di Jin, and Dan Goldwasser. 2017. Modeling of political discourse framing on Twitter. In _Proceedings of the International AAAI Conference on Web and Social Media_ , volume 11. 
-
-- John T Jost, Jack Glaser, Arie W Kruglanski, and Frank J Sulloway. 2003. Political conservatism as motivated social cognition. _Psychological bulletin_ , 129(3):339. 
-
-- Shima Khanehzar, Andrew Turpin, and Gosia Mikolajczak. 2019. Predicting Political Frames Across Policy Issues and Contexts. In _Proceedings of the 17th Workshop of the Australasian Language Technology Association_ , pages 101–106. 
-
-- Klaus Krippendorff. 2013. _Content Analysis: An Introduction to Its Methodology_ . Sage Publications. 
-
-- Haewoon Kwak, Jisun An, and Yong-Yeol Ahn. 2020. A systematic media frame analysis of 1.5 million New York Times articles from 2000 to 2017. In _12th ACM Conference on Web Science_ , pages 305–314. 
-
-- Andrea Lawlor. 2015. Local and National Accounts of Immigration Framing in a Cross-national Perspective. _Journal of Ethnic and Migration Studies_ , 41(6):918–941. 
-
-- Sophie Lecheler, Linda Bos, and Rens Vliegenthart. 2015. The mediating role of emotions: News framing effects on opinions about immigration. _Journalism & Mass Communication Quarterly_ , 92(4):812– 838. 
-
-- Michael T Light and Ty Miller. 2018. Does undocumented immigration increase violent crime? _Criminology_ , 56(2):370–401. 
-
-- Siyi Liu, Lei Guo, Kate Mays, Margrit Betke, and Derry Tanti Wijaya. 2019a. Detecting frames in news headlines and its application to analyzing news framing trends surrounding US gun violence. In _Proceedings of the 23rd Conference on Computational Natural Language Learning_ , pages 504–514. 
-
-- Yinhan Liu, Myle Ott, Naman Goyal, Jingfei Du, Mandar Joshi, Danqi Chen, Omer Levy, Mike Lewis, Luke Zettlemoyer, and Veselin Stoyanov. 2019b. RoBERTa: A Robustly Optimized BERT Pretraining Approach. _arXiv preprint arXiv:1907.11692_ . 
-
-- Sharon Meraz and Zizi Papacharissi. 2013. Networked Gatekeeping and Networked Framing on #Egypt. _The International Journal of Press/Politics_ , 18(2):138–166. 
-
-- James Milroy. 2001. Language ideologies and the consequences of standardization. _Journal of sociolinguistics_ , 5(4):530–555. 
-
-- Joshua R Minot, Michael V Arnold, Thayer Alshaabi, Christopher M Danforth, and Peter Sheridan Dodds. 2020. Ratioing the president: An exploration of public engagement with Obama and Trump on Twitter. _arXiv preprint arXiv:2006.03526_ . 
-
-- Alan Mislove, Sune Lehmann, Yong-Yeol Ahn, JukkaPekka Onnela, and James Rosenquist. 2011. Understanding the demographics of Twitter users. In _Proceedings of the International AAAI Conference on Web and Social Media_ , volume 5. 
-
-- Fred Morstatter, Liang Wu, Uraz Yavanoglu, Stephen R. Corman, and Huan Liu. 2018. Identifying Framing Bias in Online News. _ACM Transactions on Social Computing_ , 1(2):1–18. 
-
-- Nona Naderi and Graeme Hirst. 2017. Classifying frames at the sentence level in news articles. _International Conference Recent Advances in Natural Language Processing, RANLP_ , 2017-Septe:536–542. 
-
-- Innocent Ndubuisi-Obi, Sayan Ghosh, and David Jurgens. 2019. Wetin dey with these comments? Modeling sociolinguistic factors affecting codeswitching behavior in Nigerian online discussions. In _Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics_ , pages 6204–6214. 
-
-- Zizi Papacharissi and Maria De Fatima Oliveira. 2008. News frames terrorism: A comparative analysis of frames employed in terrorism coverage in U.S. and U.K. newspapers. _International Journal of Press/Politics_ , 13(1):52–74. 
-
-- Shamik Roy and Dan Goldwasser. 2020. Weakly supervised learning of nuanced frames for analyzing polarization in news media. In _Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing_ , pages 7698–7716. 
-
-- W. Russell Neuman, Lauren Guggenheim, S. Mo Jang, and Soo Young Bae. 2014. The Dynamics of Public Attention: Agenda-Setting Theory Meets Big Data. _Journal of Communication_ , 64(2):193–214. 
-
-- Dietram A. Scheufele. 1999. Framing as a theory of media effects. _Journal of Communication_ , 49(1):103–122. 
-
-- Holli A Semetko and Patti M Valkenburg. 2000. Framing European politics: A content analysis of press and television news. _Journal of communication_ , 50(2):93–109. 
-
-- Philippa Shoemark, Debnil Sur, Luke Shrimpton, Iain Murray, and Sharon Goldwater. 2017. Aye or naw, whit dae ye hink? scottish independence and linguistic identity on social media. In _Proceedings of the 15th Conference of the European Chapter of the Association for Computational Linguistics_ , pages 1239–1248. 
-
-- Eugenia Siapera, Moses Boudourides, Sergios Lenis, and Jane Suiter. 2018. Refugees and Network Publics on Twitter: Networked Framing, Affect, and Capture. _Social Media and Society_ , 4(1). 
-
-- Robert Courtney Smith. 2017. Dont let the illegals vote!: The myths of illegal latino voters and voter fraud in contested local immigrant integration. _The Russell Sage Foundation Journal of the Social Sciences_ , 3(4):148–175. 
-
-- Francesco Somaini. 2019. News stories framed episodically offer more diversified portrayals of immigrants. _Newspaper Research Journal_ , 40(2):190– 210. 
-
-- Burton Speakman and Marcus Funk. 2020. News, nationalism, and hegemony: The formation of consistent issue framing throughout the U.S. political right. _Mass Communication and Society_ , 23(5):656–681. 
-
-- Ian Stewart, Yuval Pinter, and Jacob Eisenstein. 2018. Si o no, que penses? Catalonian independence and linguistic identity on social media. In _Proceedings_ 
-
-_of the 2018 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, Volume 2 (Short Papers)_ , pages 136–141. 
-
-- Kjersti Thorbjørnsrud. 2015. Framing irregular immigration in western media. _American Behavioral Scientist_ , 59(7):771–782. 
-
-- Adriano Udani and David C Kimball. 2018. Immigrant resentment and voter fraud beliefs in the US electorate. _American Politics Research_ , 46(3):402–433. 
-
-- Baldwin van Gorp. 2005. Where is the frame? : Victims and intruders in the Belgian press coverage of the asylum issue. _European Journal of Communication_ , 20(4):484–507. 
-
 ## **A Frame distribution in annotated data** 
 
 Figure 5 shows the distribution of frames as a fraction of total tweets in the annotated data. 
 
-[Gambar: paper/images/Modeling_Framing_in_Immigration_Discourse_on_Social_Media/Modeling_Framing_in_Immigration_Discourse_on_Social_Media.pdf-0014-02.png]
+[Gambar: paper/images/Modeling_Framing_in_Immigration_Discourse_on_Social_Media/hal-0014-02.png]
 
 <!-- Start of picture text -->
 Frame Type<br>Issue-Generic Issue-Specific Narrative<br>Political Factors<br>Policy Prescription<br>Cultural Identity<br>Economic<br>Crime & Punishment<br>Health & Safety<br>Fairness & Equality<br>Security & Defense<br>Morality & Ethics<br>Legality<br>External Regulation<br>Quality of Life<br>Capacity & Resources<br>Public Sentiment<br>Threat: Public Order<br>Victim: Humanitarian<br>Victim: Discrimination<br>Threat: Fiscal<br>Hero: Worker<br>Threat: National Cohesion<br>Hero: Cultural Diversity<br>Hero: Integration<br>Threat: Jobs<br>Victim: Global Economy<br>Victim: War<br>Episodic<br>Thematic<br>0.0 0.1 0.2 0.3 0.4 0.5 0.6<br>Fraction of tweets<br><!-- End of picture text -->
@@ -415,14 +279,14 @@ Frame Type<br>Issue-Generic Issue-Specific Narrative<br>Political Factors<br>Pol
 
 Figures 6 and 7 show inter-annotator agreement (Krippendorff’s _α_ ) across frame types. 
 
-[Gambar: paper/images/Modeling_Framing_in_Immigration_Discourse_on_Social_Media/Modeling_Framing_in_Immigration_Discourse_on_Social_Media.pdf-0014-05.png]
+[Gambar: paper/images/Modeling_Framing_in_Immigration_Discourse_on_Social_Media/hal-0014-05.png]
 
 <!-- Start of picture text -->
 Agreement With First Author<br>Coder 1<br>Coder 2<br>Coder 3<br>Frame Type<br>Issue-Specific<br>Coder 4 Issue-Generic<br>Narrative<br>0.0 0.1 0.2 0.3 0.4 0.5 0.6<br>Krippendorff Alpha<br>Annotator<br><!-- End of picture text -->
 
 Figure 6: Inter-annotator agreement between first author and other coders before consensus-coding. 
 
-[Gambar: paper/images/Modeling_Framing_in_Immigration_Discourse_on_Social_Media/Modeling_Framing_in_Immigration_Discourse_on_Social_Media.pdf-0014-07.png]
+[Gambar: paper/images/Modeling_Framing_in_Immigration_Discourse_on_Social_Media/hal-0014-07.png]
 
 <!-- Start of picture text -->
 Agreement With Consensus<br>Coder 1<br>Coder 2<br>Coder 3 Issue-Specific<br>Issue-Generic<br>Narrative<br>Coder 4<br>Coder 5<br>0.0 0.2 0.4 0.6 0.8<br>Krippendorff Alpha<br>Annotator<br><!-- End of picture text -->
@@ -448,14 +312,14 @@ Table 5: Performance by frame type on dev set.
 
 Table 6: Average Krippendorff _α_ agreement between human annotators and machine-predicted labels (top row) and between human annotator pairs (bottom row). Overall, our classifiers had similar agreement with human annotators as humans did with one another. 
 
-[Gambar: paper/images/Modeling_Framing_in_Immigration_Discourse_on_Social_Media/Modeling_Framing_in_Immigration_Discourse_on_Social_Media.pdf-0014-15.png]
+[Gambar: paper/images/Modeling_Framing_in_Immigration_Discourse_on_Social_Media/hal-0014-15.png]
 
 <!-- Start of picture text -->
 Model performance per frame<br>0.8<br>0.6<br>0.4<br>0.2<br>RoBERTa FT<br>0.0 LogReg<br>0 50 100 150 200 250 300<br>Support<br>F1 Score<br><!-- End of picture text -->
 
 Figure 8: F1 score of logistic regression (1,2-gram features) and fine-tuned RoBERTa for each frame and frame support in evaluation sets. RoBERTa consistently outperforms logistic regression, especially for low-frequency frames. 
 
-[Gambar: paper/images/Modeling_Framing_in_Immigration_Discourse_on_Social_Media/Modeling_Framing_in_Immigration_Discourse_on_Social_Media.pdf-0014-17.png]
+[Gambar: paper/images/Modeling_Framing_in_Immigration_Discourse_on_Social_Media/hal-0014-17.png]
 
 <!-- Start of picture text -->
 US GB EU<br>0.8<br>0.7<br>0.6<br>0.5<br>0.4<br>0.3<br>0.2<br>0.1<br>0.0<br>Issue-Generic Issue-Specific Narrative<br>Frame Type<br>F1 Score<br><!-- End of picture text -->

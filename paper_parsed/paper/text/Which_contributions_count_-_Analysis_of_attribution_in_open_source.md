@@ -1,5 +1,5 @@
 ---
-sumber: paper/Which contributions count - Analysis of attribution in open source.pdf
+sumber: paper\Which contributions count - Analysis of attribution in open source.pdf
 doi: -
 ---
 
@@ -89,7 +89,7 @@ Many of these repositories were inactive copies of others in our dataset [27], s
 
 - 2) or were identified as a duplicate by Spinnelis and collaborators [28]; 
 
-[Gambar: paper/images/Which_contributions_count_-_Analysis_of_attribution_in_open_source/Which_contributions_count_-_Analysis_of_attribution_in_open_source.pdf-0003-09.png]
+[Gambar: paper/images/Which_contributions_count_-_Analysis_of_attribution_i_2e7d40/hal-0003-09.png]
 
 <!-- Start of picture text -->
 10 7<br>10 5<br>10 3<br>0 10 20 30 40 50 60 70 80 90 100<br>Name distance<br>Count<br><!-- End of picture text -->
@@ -168,7 +168,7 @@ To start answering these questions, it is perhaps best to first visualize the di
 
 > 4https://doi.org/10.6084/m9.figshare.13966898.v1 
 
-[Gambar: paper/images/Which_contributions_count_-_Analysis_of_attribution_in_open_source/Which_contributions_count_-_Analysis_of_attribution_in_open_source.pdf-0005-00.png]
+[Gambar: paper/images/Which_contributions_count_-_Analysis_of_attribution_i_2e7d40/hal-0005-00.png]
 
 <!-- Start of picture text -->
 600 103<br>400 101<br>0 100 200<br>200 Number of contributors (AC)<br>0<br>0 10 20 30 40 50<br>Number of contributors (AC)<br>103<br>300<br>101<br>200<br>0 2000 4000<br>Number of contributors (GES)<br>100<br>0<br>0 10 20 30 40 50<br>Number of contributors (GES)<br>103<br>102<br>400 1<br>10<br>0 50 100<br>200 Number of contributors (Top commiters)<br>0<br>0 10 20 30 40 50<br>Number of contributors (Top commiters)<br># of repositories<br>Number of repositories<br># of repositories<br>Number of repositories<br># of repositories<br>Number of repositories<br><!-- End of picture text -->
@@ -179,7 +179,7 @@ each project, resulting in some projects claiming thousands of contributors. In 
 
 Next, examining individuals projects instead of distributions over all projects, we find that AC is used to acknowledge more contributors than what the platform highlights in the “Contributors” panel, in 29.5% of the cases. In 8.1% of cases, the AC model also identifies more contributors than what can be derived from GitHub events. Hence, while the absolute number of contributors recognized with AC can be quite large, on average, it is the _least generous_ model of the three, in the sense that it highlights fewer contributors than GitHub events or top committers. Some projects in our sample (6.8%) have more top committers than contributors identified with the GES because hard forks conserve commit information that GES cannot acknowledge. For example, many djangocon projects are hard forks of djangocon/2017.djangocon.us, so the committers to that project appear in all the projects but not in 
 
-[Gambar: paper/images/Which_contributions_count_-_Analysis_of_attribution_in_open_source/Which_contributions_count_-_Analysis_of_attribution_in_open_source.pdf-0005-04.png]
+[Gambar: paper/images/Which_contributions_count_-_Analysis_of_attribution_i_2e7d40/hal-0005-04.png]
 
 <!-- Start of picture text -->
 500<br>1200 500<br>1000<br>1000 400 250<br>500<br>800 0 300 0<br>600 Standard Dev.0 2 200 Standard Dev.0 1<br>400<br>1 00<br>200<br>0 0<br>1 2 3 4 5 1 2 3 4 5<br>Average number of contribution types Average number of contribution types<br>Count Count<br>Count Count<br><!-- End of picture text -->
@@ -194,22 +194,22 @@ Figure 3 quantifies the diversity of contribution types acknowledged in AC and t
 
 We then look for significant associations between these various types of tasks. We do this by computing the mutual information [31] of these contributions within each project. The mutual information of contributions of types _X_ and _Y_ (say, “artifact” contributions acknowledged with AC and “code review’ contributions acknowledged with the GES) can be calculated from their _contingency table_ . This table records the number _n_ 00 of users that have done neither contributions, the number _n_ 11 of users that have done both, and the number _n_ 01 and _n_ 10 that have done either of them. We then obtain empirical frequencies _pij_ by normalizing these counts by the total number of users<sup>�</sup> _i,j_<sup>_nij_andcomputethemutual</sup> information as 
 
-[Gambar: paper/images/Which_contributions_count_-_Analysis_of_attribution_in_open_source/Which_contributions_count_-_Analysis_of_attribution_in_open_source.pdf-0005-10.png]
+[Gambar: paper/images/Which_contributions_count_-_Analysis_of_attribution_i_2e7d40/hal-0005-10.png]
 
 <!-- Start of picture text -->
 MI( X, Y  ) = � pij  log pij (1)<br>uivj<br>ij<br><!-- End of picture text -->
 
-[Gambar: paper/images/Which_contributions_count_-_Analysis_of_attribution_in_open_source/Which_contributions_count_-_Analysis_of_attribution_in_open_source.pdf-0005-11.png]
+[Gambar: paper/images/Which_contributions_count_-_Analysis_of_attribution_i_2e7d40/hal-0005-11.png]
 
 <!-- Start of picture text -->
 where ui = � j pij and vj = � i pij are the marginal<br><!-- End of picture text -->
 
-[Gambar: paper/images/Which_contributions_count_-_Analysis_of_attribution_in_open_source/Which_contributions_count_-_Analysis_of_attribution_in_open_source.pdf-0006-00.png]
+[Gambar: paper/images/Which_contributions_count_-_Analysis_of_attribution_i_2e7d40/hal-0006-00.png]
 
 <!-- Start of picture text -->
 AC: artifacts<br>AC: education-outreach<br>AC: lead<br>AC: maintenance<br>AC: support<br>GES: code<br>GES: code-review<br>GES: issues<br>GES: maintenance<br>GES: wiki-docs<br>top-committer<br><!-- End of picture text -->
 
-[Gambar: paper/images/Which_contributions_count_-_Analysis_of_attribution_in_open_source/Which_contributions_count_-_Analysis_of_attribution_in_open_source.pdf-0006-01.png]
+[Gambar: paper/images/Which_contributions_count_-_Analysis_of_attribution_i_2e7d40/hal-0006-01.png]
 
 Fig. 4. Example of contributorship data, here for the all-contributors/all-contributors repository. Each column corresponds to an (anonymized) contributor and each row to a type of contribution. To save space, we only show the first 100 columns, ordered by the total number of acknowledged contributions across models. The systems used to acknowledge the contributions are: an explicit acknowledgement of contributors with the All Contributors (AC) taxonomy (in blue at the top), the automatic acknowledgement derived from parsing interactions with the repository the GitHub Event Stream (GES) (in orange in the middle), and the top committers acknowledged by the GitHub API (in red at the bottom). 
 
@@ -223,7 +223,7 @@ Since different models of contributorship differ in what they acknowledge (Fig. 
 
 In Fig. 6 (left panel), we present the histogram of projects showing the fraction of contributors acknowledged in the All Contributors file that have no code contributions according to the GES and GitHub interface. We find that in a majority of our collected repositories, all users that appear in the AC file have at least one contribution in the form of a commit or pull request. However, we also find that for projects with contributors beyond code (contributors that do not have a commit or pull request), there is no characteristic fraction 
 
-[Gambar: paper/images/Which_contributions_count_-_Analysis_of_attribution_in_open_source/Which_contributions_count_-_Analysis_of_attribution_in_open_source.pdf-0006-08.png]
+[Gambar: paper/images/Which_contributions_count_-_Analysis_of_attribution_i_2e7d40/hal-0006-08.png]
 
 <!-- Start of picture text -->
 1<br>AC:artifacts<br>AC:education-outreach<br>AC:lead<br>AC:maintenance<br>AC:support<br>GES:code 10 1<br>GES:code-review<br>GES:issues<br>GES:maintenance<br>GES:wiki-docs<br>top-committer < 10 2<br>Average Mutual Information<br>AC:artifacts AC:education-outreach AC:lead AC:maintenance AC:support GES:code GES:code-review GES:issues GES:maintenance GES:wiki-docs top-committer<br><!-- End of picture text -->
@@ -236,14 +236,14 @@ In the right panel of Fig. 6, we show a complementary histogram, namely the dist
 
 Figure 7 investigates the nature of the AC contributions and highlights the work of contributors that are not acknowledged on the GitHub platform in any way (i.e., they do not appear in the GES and they are not top committers). As expected, many tasks with little to do with the codebase show up in the list, such as idea generation or testing. Somewhat surprisingly, we find at the top of the list code-related contributions such as code, documentation, or bug-finding. These results can be explained by a mixture of mechanisms: some organizations maintain AC files that are not in sync with where the work occurs; the workflow of some OSS projects involves mirroring code on GitHub, which masks code-contribution events; and 
 
-[Gambar: paper/images/Which_contributions_count_-_Analysis_of_attribution_in_open_source/Which_contributions_count_-_Analysis_of_attribution_in_open_source.pdf-0007-00.png]
+[Gambar: paper/images/Which_contributions_count_-_Analysis_of_attribution_i_2e7d40/hal-0007-00.png]
 
 <!-- Start of picture text -->
 1400<br>1750<br>1200<br>1500<br>1000<br>1250<br>800<br>1000<br>600<br>750<br>500 400<br>250 200<br>0 0<br>0.0 0.5 1.0 0.0 0.5 1.0<br>Fraction of AC contributors with no code Fraction of coding contributors not in AC more uniform<br>Holes in credit attribution. ( left ) Distribution of fraction of contributors<br>acknowledged with All Contributors (AC) that are not top committers nor have<br>any code contribution according to the GitHub Event Stream. ( right ) Fraction<br>contributors per project that have a coding contribution (defined as being a<br>top committer or having a code contribution as per the GitHub Event Stream)<br>but do not appear in the All Contributors file. The histograms are complements<br>one another.<br>more heterogeneous<br>Count Count<br><!-- End of picture text -->
 
 Fig. 6. Holes in credit attribution. ( **left** ) Distribution of fraction of contributors acknowledged with All Contributors (AC) that are not top committers nor have any code contribution according to the GitHub Event Stream. ( **right** ) Fraction of contributors per project that have a coding contribution (defined as being a top committer or having a code contribution as per the GitHub Event Stream) but do not appear in the All Contributors file. The histograms are complements of one another. 
 
-[Gambar: paper/images/Which_contributions_count_-_Analysis_of_attribution_in_open_source/Which_contributions_count_-_Analysis_of_attribution_in_open_source.pdf-0007-02.png]
+[Gambar: paper/images/Which_contributions_count_-_Analysis_of_attribution_i_2e7d40/hal-0007-02.png]
 
 Fig. 8. Evolution in the All Contributors file of the largest 100 projects of **(top left)** the number of contributors, **(top right)** the number of tasks, **(bottom left)** the contributor entropy and **(bottom right)** the task entropy. Recall that a low contributor entropy means that a few users carry out most of tasks types and that low task entropy means that a few tasks dominate the contributions. Conversely, high entropy implies a more uniform distribution of contributions over users or tasks. 
 
@@ -257,7 +257,7 @@ To understand how the distribution of contributions evolves over time, we then l
 
 our filters could miss duplicates created by pushing a clone or near-copies of a repository without altering the AC file. In all these cases, developers might be acknowledged for coding work not captured by the platform. 
 
-[Gambar: paper/images/Which_contributions_count_-_Analysis_of_attribution_in_open_source/Which_contributions_count_-_Analysis_of_attribution_in_open_source.pdf-0007-09.png]
+[Gambar: paper/images/Which_contributions_count_-_Analysis_of_attribution_i_2e7d40/hal-0007-09.png]
 
 <!-- Start of picture text -->
 ki qj<br>H contrib . =  − � m log m ki , H task =  − � m log m qj ,<br>i k<br>(2)<br><!-- End of picture text -->
@@ -288,9 +288,9 @@ We found in many ways that contributions listed by a project’s All Contributor
 
 While OSS roles are not limited to software development, and AC’s contributor taxonomy specifically accounts for noncode contributions, we still observe that code contribution is the dominant contribution type: most users listed in a project’s AC make a code contribution. Given that OSS teams tend to be small [34] and only larger teams tend to utilize and benefit from non-code support [4], maintaining AC files may be helpful for only those larger teams. Similarly, most teams feature a small core of developers who perform most code work [35], and AC acknowledgments may be less likely to reach contributors beyond that core. 
 
-[Gambar: paper/images/Which_contributions_count_-_Analysis_of_attribution_in_open_source/Which_contributions_count_-_Analysis_of_attribution_in_open_source.pdf-0009-00.png]
+[Gambar: paper/images/Which_contributions_count_-_Analysis_of_attribution_i_2e7d40/hal-0009-00.png]
 
-[Gambar: paper/images/Which_contributions_count_-_Analysis_of_attribution_in_open_source/Which_contributions_count_-_Analysis_of_attribution_in_open_source.pdf-0009-01.png]
+[Gambar: paper/images/Which_contributions_count_-_Analysis_of_attribution_i_2e7d40/hal-0009-01.png]
 
 Fig. 9. We measure the heterogeneity of contributions to different projects (unique markers in each plot) by calculating the entropy of tasks (contribution types) per contributor and contributor per task (Eq. 2). A high contributor entropy suggests a uniform distribution of task types over contributors, and a high task entropy suggests a uniform distribution of task types over contributions. Conversely, high entropies suggest a concentration of efforts upon a few contributors/tasks. **(top row)** Map of all projects in this entropy space using contributions characterized by All Contributors; **(bottom row)** equivalent map using the GitHub Event Stream. The four columns look at correlation in this space with different repositories: **(left to right columns)** GitHub’s community score, stars, forks, and commits. Examples of projects with different combinations of high/low task/contributor entropies are shown to the side, with squares representing contribution types and circles representing contributors. 
 
@@ -310,7 +310,7 @@ The All Contributors project paves the way towards a standardized acknowledgment
 
 Perhaps the largest threat to the validity of our results stem from the fact that we have used a sample of convenience—the few thousands of projects that implement the All Contributors model of contributorship acknowledgement on GitHub. This has several implications. First, our sample is biased towards projects willing to go out of their way to acknowledge contributors using a method that is not widely used, which is a particularly prosocial behaviour. Hence, the group of acknowledged the contributors might be particularly broad relative to a typical OSS project. This effect might be compounded by the fact that the All Contributors model is most popular in the JavaScript community (see Fig. 10), which is known for its particularly collaborative practices, and for its focus on developers rather than projects [4]. Second, the code that appears on GitHub is itself a skewed sample of OSS software so our results might not generalize to other services or populations [18]. 
 
-[Gambar: paper/images/Which_contributions_count_-_Analysis_of_attribution_in_open_source/Which_contributions_count_-_Analysis_of_attribution_in_open_source.pdf-0010-00.png]
+[Gambar: paper/images/Which_contributions_count_-_Analysis_of_attribution_i_2e7d40/hal-0010-00.png]
 
 Fig. 10. Primary programming language of the repositories in our sample (top 10) on a logarithmic scale. We note that a large fraction of the repositories implementing the AC model are written in JavaScript (36.6%) or TypeScript (22.7%), a superset of JavaScript). A few Python projects (189) have also implemented the AC model. 
 

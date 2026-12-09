@@ -1,19 +1,19 @@
 ---
-sumber: paper/The anatomy of a large-scale hypertextual Web search engine.pdf
+sumber: paper\The anatomy of a large-scale hypertextual Web search engine.pdf
 doi: -
 ---
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0001-00.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0001-00.png]
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0001-01.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0001-01.png]
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0001-02.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0001-02.png]
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0001-03.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0001-03.png]
 
 Computer Networks and ISDN Systems 30 ( 1998) 107117 
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0001-05.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0001-05.png]
 
 # The anatomy of a large-scale hypertextual Web search engine ’ 
 
@@ -21,7 +21,7 @@ Sergey Brin *, Lawrence Page *Z
 
 Computer Science Department. Stanford Univer.sity Stanford. CA 94305, USA 
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0001-09.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0001-09.png]
 
 ## Abstract 
 
@@ -33,7 +33,7 @@ Apart from the problems of scaling traditional search techniques to data of this
 
 Keywords: World Wide Web; Search engines; Information retrieval; PageRank: Google 
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0001-15.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0001-15.png]
 
 likely to surf the Web using its link graph, often start- 
 
@@ -59,13 +59,13 @@ All rights reserved.
 
 PII SOl69-7552(98)001 IO-X 
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0001-28.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0001-28.png]
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0001-29.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0001-29.png]
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0002-01.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0002-01.png]
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0002-02.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0002-02.png]
 
 and ISDN Systems 30 (1998) 107-117 
 
@@ -93,15 +93,15 @@ Our main goal is to improve the quality of Web search engines. In 1994, some peo
 
 5 http://botw.org/l99Wawardslnavigators.html 
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0002-16.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0002-16.png]
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0002-17.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0002-17.png]
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0002-18.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0002-18.png]
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0003-02.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0003-02.png]
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0003-03.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0003-03.png]
 
 very best documents since there may be tens of thousands of slightly relevant documents. This very high precision is important even at the expense of recall (the total number of relevant documents the system is able to return). There is quite a bit of recent optimism that the use of more hypertextual information can help improve search and other applications [4.9,12,3]. In particular, link structure 171 and link text provide a lot of information for making relevance judgments and quality filtering. Google makes use of both link structure and anchor text (see Sections 2.1 and 2.2). 
 
@@ -129,21 +129,21 @@ Academic citation literature has been applied to the Web, largely by counting ci
 
 We assume page A has pages TI...Tn bt*hich point to ir (i.e., are citations). The parameter d is N damping j&or which can he .set hetK*ern 0 and 1. We usually Set d to 0.85. There are tnore details 
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0003-17.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0003-17.png]
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0003-18.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0003-18.png]
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0003-19.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0003-19.png]
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0004-00.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0004-00.png]
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0004-01.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0004-01.png]
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0004-02.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0004-02.png]
 
 about d in the ne-vt section. Also C(A) is defined as the number of links going out of page A. The PageRank of u page A is given as,follows: PR(A) = (I -d) 
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0004-04.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0004-04.png]
 
 <!-- Start of picture text -->
 PR(TI)  PR( Tn)<br>+d(p  +...+-<br>C(Tl)  C( Tn) ><br><!-- End of picture text -->
@@ -174,17 +174,17 @@ Search research on the Web has a short and con-
 
 cise history. The World Wide Web Worm (WWWW) [6] was one of the first Web search engines. It was subsequently followed by several academic search engines, many of which are now public companies. Compared to the growth of the Web and the importance of search engines there are precious few documents about recent search engines [S]. According to Michael Mauldin (chief scientist, Lycos Inc.) 1.51, “the various services (including Lycos) closely guard the details of these databases”. However, there has been a fair amount of work on specific features of search engines. Especially well represented 
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0004-18.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0004-18.png]
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0004-19.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0004-19.png]
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0004-20.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0004-20.png]
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0005-00.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0005-00.png]
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0005-01.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0005-01.png]
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0005-02.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0005-02.png]
 
 is work which can get results by post-processing the results of existing commercial search engines, or produce small scale “individualized’ search engines. Finally, there has been a lot of research on information retrieval systems. especially on well controlled collections [ 111. 
 
@@ -208,17 +208,17 @@ server then compresses and stores the Web pages into a repository. Every Web pag
 
 verts relative URLs into absolute URLs and in turn into doclDs. It puts the anchor text into the forward index, associated with the docfD that the anchor points to. It also generates a database of links which are pairs of docIDs. The links database is used to compute PageRanks for all the documents. 
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0005-14.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0005-14.png]
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0005-15.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0005-15.png]
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0005-16.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0005-16.png]
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0006-00.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0006-00.png]
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0006-01.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0006-01.png]
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0006-02.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0006-02.png]
 
 The sorter takes the barrels, which are sorted by docID (this is a simplification, see Section 4.2.5 in the full version), and resorts them by wordID to generate the inverted index. This is done in place so that little temporary space is needed for this operation. The sorter also produces a list of wordIDs and offsets into the inverted index. A program called DumpLexicon takes this list together with the lexicon produced by the indexer and generates a new lexicon to be used by the searcher. The searcher is run by a Web server and uses the lexicon built by DumpLexicon together with the inverted index and the PageRanks to answer queries. 
 
@@ -232,15 +232,15 @@ lists account for most of the space used in both the forward and the inverted in
 
 An important issue is in what order the doclDs should appear in the doclist. One simple solution is to store them sorted by docID. This allows for quick merging of different doclists for multiple word queries. Another option is to store them sorted by a ranking of the occurrence of the word in each document. This makes answering one word queries trivial and makes it likely that the answers to multiple word queries are near the start. However, merging is much more difticult. Also. this makes development much more difficult in that a change to the ranking function requires a rebuild of the index. We chose a compromise between these options, keeping two sets of inverted barrels - one set for hit lists which 
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0006-09.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0006-09.png]
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0006-10.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0006-10.png]
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0006-11.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0006-11.png]
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0007-03.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0007-03.png]
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0007-04.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0007-04.png]
 
 include title or anchor hits and another set for all hit lists. This way. we check the first set of barrels tirst and if there are not enough matches within those barrels we check the larger ones. 
 
@@ -268,29 +268,29 @@ The most important measure of a search engine is the quality of its search resul
 
 All of the results are reasonably high quality pages and. at last check, none were broken links. 
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0007-18.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0007-18.png]
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0007-19.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0007-19.png]
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0007-20.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0007-20.png]
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0008-00.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0008-00.png]
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0008-01.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0008-01.png]
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0008-02.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0008-02.png]
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0008-03.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0008-03.png]
 
 Query: bill clinton httn:/iwww.whitehouse.gov:’ 100.00% - (no date) (OK) http:llwww.whitehouse.govl Office of the President 99.67%~ (Dee 23 1996) (2K) 
 
 http:/iwww.whitehouse.govWH/EOP/OPlhtmllOP_Home.htm~ Welcome To The White House 99.98% - (Nov 09 1997) (5K) http:llwww.whitehouse.govAVHAVelcome.html Send Electronic Mail to the President 99.86% s (Jul 14 1997) (5K) 
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0008-06.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0008-06.png]
 
 mailto:nresident(~whitehouse.aov 99.98% - mailto:President&whitehouse.aov 99.27% - The “Unofficial” Bill Clinton 94.06’/(Nov 11 1997) (14K) http:ilzpub.comlunlun-bc.html Bill Clinton Meets The Shrinks 86.27% si (Jun 29 1997) (63K) http://zpub.com/unlun-bc9.html President Bill Clinton - The Dark Side 97.27% - (Nov 10 1997) (15K) http:lAvww.realchange.orgiclinton.htm $3 Bill Clinton 94.73% P (no date) (4K) http:/iwww.gatewy.net/-tjohnsonIc/clintonl.html 
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0008-08.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0008-08.png]
 
 <!-- Start of picture text -->
 -<br><!-- End of picture text -->
@@ -303,17 +303,17 @@ Aside from search quality, Google is designed to scale cost effectively to the s
 
 It is important for a search engine to crawi and index efficiently. This way information can be kept up to date and major changes to the system can be tested relatively quickly. In total it took roughly 9 days to download the 26 million pages (including errors). However. once the system was running smoothly. 
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0008-13.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0008-13.png]
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0008-14.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0008-14.png]
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0008-15.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0008-15.png]
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0009-00.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0009-00.png]
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0009-01.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0009-01.png]
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0009-02.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0009-02.png]
 
 intend to speed up Google considerably in the future. Table 2 has some sample query times from the current version of Google. 
 
@@ -348,7 +348,7 @@ it ran much faster, downloading the last 11 million pages in just 63 hours, aver
 
 Improving the performance of search was not the major focus of our research up to this point. The current version of Google answers most queries in between 1 and 10 seconds. This time is mostly dominated by disk IO over NFS (since our disks are spread over a number of machines). Furthermore, Google does not have many of the common optimizations used to speed up information retrieval systems. such as query caching, subindices on common terms. and other common optimizations. We 
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0009-12.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0009-12.png]
 
 <!-- Start of picture text -->
 mon terms. and other common optimizations.  ing). We also plan to support user context (like the<br><!-- End of picture text -->
@@ -360,17 +360,17 @@ mon terms. and other common optimizations.  ing). We also plan to support user c
 ||I .77<br>015|3.X-I<br>|I.66<br> <br>1.80<br>|
 ||.<br>1.31|1.86<br>9.63|0.20<br>I.16<br>0.24<br>I.16|
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0009-14.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0009-14.png]
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0009-15.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0009-15.png]
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0009-16.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0009-16.png]
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0010-00.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0010-00.png]
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0010-01.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0010-01.png]
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0010-02.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0010-02.png]
 
 user’s location), and result summarization. We are also working to extend the use of link structure and link text. Simple experiments indicate PageRank can be personalized by increasing the weight of a user’s home page or bookmarks. As for link text, we are experimenting with using text surrounding links in addition to the link text itself. A Web search engine is a very rich environment for research ideas. We have far too many to list here so we do not expect this Future Work section to become much shorter in the near future. 
 
@@ -398,14 +398,14 @@ Scott Hassan and Alan Steremberg have been crit-
 
 ical to the development of Google. Their talented contributions are irreplaceable, and the authors owe them much gratitude. We would also like to thank Hector Garcia-Molina, Rajeev Motwani, Jeff Ullman, and Terry Winograd and the whole WebBase group for their support and insightful discussions. Finally we would like to recognize the generous support of our equipment donors IBM, Intel, and Sun and our funders. The research described here was conducted as part of the Stanford Integrated Digital Library Project, supported by the National Science Foundation under Cooperative Agreement IRI-94 11306. Funding for this cooperative agreement is also provided by DARPA and NASA, and by Interval Research, and the industrial partners of the Stanford Digital Libraries Project. 
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0010-16.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0010-16.png]
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0010-17.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0010-17.png]
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0010-18.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0010-18.png]
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0011-00.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0011-00.png]
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0011-01.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0011-01.png]
 
-[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine.pdf-0011-02.png]
+[Gambar: paper/images/The_anatomy_of_a_large-scale_hypertextual_Web_search_engine/hal-0011-02.png]

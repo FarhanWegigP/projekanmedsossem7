@@ -1,6 +1,6 @@
 ---
-sumber: paper/Can Large Language Models Transform Computational Social Science.pdf
-doi: 10.1162/coli
+sumber: paper\Can Large Language Models Transform Computational Social Science.pdf
+doi: 10.1162/coli_a_00502
 ---
 
 # **Can Large Language Models Transform Computational Social Science?** 
@@ -59,7 +59,7 @@ fields of specialization (domain-utility) and downstream use-cases (functionalit
 
 The research pipeline in Figure 1 allows us to answer these questions. First, we survey the social science literature to understand where LLMs could serve as analytical tools (Section 2). Then we operationalize each use-case with a set of representative tasks (Section 3). Specifically, classification and parsing methods can help researchers code for linguistic, psychological, and cultural categories (Section 3.1–Section 3.3) while generative models can explain underlying constructs (e.g., figurative language, emotional reactions, hate speech, and misinformation), and restructure text according to established theories like cognitive behavioral therapy (Section 3.4). With a final evaluation suite of 24 tasks, we test the zero-shot performance of 13 language models with differing architectures, sizes, pre-training, and fine-tuning paradigms (Section 5, Section 6). This allows us to suggest actionable steps for social scientists interested in co-opting LLMs 
 
-[Gambar: paper/images/Can_Large_Language_Models_Transform_Computational_Social_Science/Can_Large_Language_Models_Transform_Computational_Social_Science.pdf-0003-08.png]
+[Gambar: paper/images/Can_Large_Language_Models_Transform_Computational_Soc_338c9f/hal-0003-08.png]
 
 <!-- Start of picture text -->
 Sociology Psychology Literature History Linguistics Pol. Sci<br>Social Dynamics Social Psych Literary Themes Historical Events Sociolinguistic Variation Framing<br>Persuasiveness Emo t ion Narrative Analysis Even t  Ex t rac t ion Dialec t  Fea t ure Iden t i f ica t ion Misin f orma t ion<br>Power Humor Charac t er Tropes Cultural Evolution Social Language Use Even t  Framing<br>Anti-Social Behavior Poli t eness Rela t ionship Dynamics Seman t ic Change Figura t ive Language Ideology<br>Toxici t y Predic t ion Mental Health Persuasion S t ra t egies S t ance<br>Ha t e Speech Empa t hy Discourse  A c t s S t a t emen t  Ideology<br>Cultural Analysis Posi t ive Re f raming Media Slan t<br>Social Bias In f erence Emo t ion Summariza t ion<br>Figura t ive Language Explana t ion<br> Discourse Types Zero Shot Prompt Formatting<br>U tt erances<br>Which of the following leanings would a political<br>Conversa t ions scientist say that the aA: Liberal
@@ -448,11 +448,11 @@ Zero-shot classification results across our selected CSS benchmark tasks. All ta
 
 _(Acc.)_ Best model F1 scores. F1 scores above 70% are bolded. (κ) Agreement scores between zero-shot model classification and human gold labels. Out of ten utterance-level tasks, six have at least moderate M and only two have poor agreement P . Three (50%) of the conversation tasks have at least fair agreement F . 
 
-[Gambar: paper/images/Can_Large_Language_Models_Transform_Computational_Social_Science/Can_Large_Language_Models_Transform_Computational_Social_Science.pdf-0022-07.png]
+[Gambar: paper/images/Can_Large_Language_Models_Transform_Computational_Soc_338c9f/hal-0022-07.png]
 
 to good agreement scores ranging from κ = 0.40 to 0.65. These tasks also correspond to the highest absolute performances on _Stance_ (76.0 F1), _Emotion_ (70.8 F1), _Figurative Language_ (62.3 F1), and utterance-level _Ideology Classification_ (60.0 F1). _In these cases of high viability, we recommend that CSS researchers consider the DSL and augmented-annotator_ 
 
-[Gambar: paper/images/Can_Large_Language_Models_Transform_Computational_Social_Science/Can_Large_Language_Models_Transform_Computational_Social_Science.pdf-0023-02.png]
+[Gambar: paper/images/Can_Large_Language_Models_Transform_Computational_Soc_338c9f/hal-0023-02.png]
 
 <!-- Start of picture text -->
 Gold/Plausible Error<br>Neutral Error<br>60<br>40<br>20<br>0<br>Figurative Emotion Politeness Implicit<br>% Error Type<br><!-- End of picture text -->
@@ -556,7 +556,7 @@ The box plot in Figure 4 shows that field-specific performances significantly ov
 
 > 8 This partitioning follows Figure 1, with stance and ideology detection in the _political science_ bin and dialect feature classification under _linguistics_ , for example. 
 
-[Gambar: paper/images/Can_Large_Language_Models_Transform_Computational_Social_Science/Can_Large_Language_Models_Transform_Computational_Social_Science.pdf-0028-02.png]
+[Gambar: paper/images/Can_Large_Language_Models_Transform_Computational_Soc_338c9f/hal-0028-02.png]
 
 <!-- Start of picture text -->
 0.8 0.8<br>0.7 0.7<br>0.6 0.6<br>0.5 0.5<br>0.4 0.4<br>0.3 0.3<br>Field of Study Level of Analysis<br>history linguisticsliteraturepolitical sciencepsychologysociology utterance conversationdocument<br>Best Task F1 Scores Best Task F1 Scores<br><!-- End of picture text -->
@@ -579,7 +579,7 @@ _Human Scoring Evaluation._ According to the domain experts in Table 6, leading 
 
 Expert scoring evaluations for zero-shot generation tasks show that leading generative models ( `davinci-003` , `GPT 3.5` ) can match or exceed the faithfulness, relevance, coherence, and fluency of both fine-tuned models (Baseline) and gold references (Human). All scores are average ratings on 1-5 Likert scales. Best models are in green followed by blue <mark>.</mark> Marks for<sup>+</sup> and<sup>_−_</sup> show performance significantly better or worse than human ( _P_ < .05) by Paired Bootstrap. 
 
-[Gambar: paper/images/Can_Large_Language_Models_Transform_Computational_Social_Science/Can_Large_Language_Models_Transform_Computational_Social_Science.pdf-0029-04.png]
+[Gambar: paper/images/Can_Large_Language_Models_Transform_Computational_Soc_338c9f/hal-0029-04.png]
 
 gold-standard levels of faithfulness, relevance, coherence, and fluency, again outperforming the fine-tuned baseline. For generation performance, scale matters, as smaller models fail to produce explanations and summaries that are faithful to the task specifications, especially in COVIDET, FLUTE, and SBIC, where `text-ada-001` earns faithfulness scores of less than 2 out of 5 on average. With scale, however, _LLMs are capable of generating useful, relevant, coherent, and fluent explanations and summaries of underlying social science constructs_ . 
 
@@ -645,7 +645,7 @@ Misin ~~f~~ orma ~~t~~ ion De ~~t~~ ec ~~t~~ ion Example
 
 Persimmon kills coronavirus, according ~~t~~ o ~~t~~ he s ~~t~~ udy by Japanese scien ~~t~~ is ~~t~~ s. 
 
-[Gambar: paper/images/Can_Large_Language_Models_Transform_Computational_Social_Science/Can_Large_Language_Models_Transform_Computational_Social_Science.pdf-0032-09.png]
+[Gambar: paper/images/Can_Large_Language_Models_Transform_Computational_Soc_338c9f/hal-0032-09.png]
 
 <!-- Start of picture text -->
 Tradi t ional LLM  A ugmen t ed<br>✓ ✗ ✗ ✓ ✗<br>?<br>✗<br><!-- End of picture text -->

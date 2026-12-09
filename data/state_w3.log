@@ -1,0 +1,188 @@
+Set query: timeline5_000
+Jendela: 2 x 24 jam (2026-10-24 00:00 s.d. 2026-10-26 00:00 WIB)
+Pekerjaan: 2 total, 2 belum selesai, max 15 hal/jendela
+  [search_tambahan/timeline5_000_20261024T0000] hal 1: 20 item | ledger 293.109
+  ! HTTP 429, retry 1 dalam 10s
+  [search_tambahan/timeline5_000_20261024T0000] hal 2: 0 item | ledger 293.124
+  [search_tambahan/timeline5_000_20261025T0000] hal 1: 0 item | ledger 293.139
+Selesai. Ledger: 293.139 kredit.
+Set query: timeline5_001
+Jendela: 2 x 24 jam (2026-10-24 00:00 s.d. 2026-10-26 00:00 WIB)
+Pekerjaan: 2 total, 2 belum selesai, max 15 hal/jendela
+  ! HTTP 429, retry 1 dalam 10s
+  [search_tambahan/timeline5_001_20261024T0000] hal 1: 2 item | ledger 293.169
+  [search_tambahan/timeline5_001_20261024T0000] hal 2: 0 item | ledger 293.184
+  [search_tambahan/timeline5_001_20261025T0000] hal 1: 3 item | ledger 293.229
+  [search_tambahan/timeline5_001_20261025T0000] hal 2: 0 item | ledger 293.244
+Selesai. Ledger: 293.244 kredit.
+Set query: timeline5_002
+Jendela: 2 x 24 jam (2026-10-24 00:00 s.d. 2026-10-26 00:00 WIB)
+Pekerjaan: 2 total, 2 belum selesai, max 15 hal/jendela
+  ! HTTP 429, retry 1 dalam 10s
+  [search_tambahan/timeline5_002_20261024T0000] hal 1: 20 item | ledger 293.544
+  [search_tambahan/timeline5_002_20261024T0000] hal 2: 6 item | ledger 293.634
+  [search_tambahan/timeline5_002_20261024T0000] hal 3: 0 item | ledger 293.649
+  [search_tambahan/timeline5_002_20261025T0000] hal 1: 20 item | ledger 293.949
+  [search_tambahan/timeline5_002_20261025T0000] hal 2: 3 item | ledger 293.994
+  [search_tambahan/timeline5_002_20261025T0000] hal 3: 0 item | ledger 294.009
+Selesai. Ledger: 294.009 kredit.
+Set query: timeline5_003
+Jendela: 2 x 24 jam (2026-10-24 00:00 s.d. 2026-10-26 00:00 WIB)
+Pekerjaan: 2 total, 2 belum selesai, max 15 hal/jendela
+  ! HTTP 429, retry 1 dalam 10s
+  [search_tambahan/timeline5_003_20261024T0000] hal 1: 20 item | ledger 294.309
+  [search_tambahan/timeline5_003_20261024T0000] hal 2: 4 item | ledger 294.369
+  [search_tambahan/timeline5_003_20261024T0000] hal 3: 0 item | ledger 294.384
+  [search_tambahan/timeline5_003_20261025T0000] hal 1: 17 item | ledger 294.639
+  [search_tambahan/timeline5_003_20261025T0000] hal 2: 0 item | ledger 294.654
+Selesai. Ledger: 294.654 kredit.
+Set query: timeline5_004
+Jendela: 2 x 24 jam (2026-10-24 00:00 s.d. 2026-10-26 00:00 WIB)
+Pekerjaan: 2 total, 2 belum selesai, max 15 hal/jendela
+  ! HTTP 429, retry 1 dalam 10s
+  [search_tambahan/timeline5_004_20261024T0000] hal 1: 17 item | ledger 294.909
+  [search_tambahan/timeline5_004_20261024T0000] hal 2: 0 item | ledger 294.924
+  [search_tambahan/timeline5_004_20261025T0000] hal 1: 1 item | ledger 294.939
+  [search_tambahan/timeline5_004_20261025T0000] hal 2: 3 item | ledger 294.984
+  [search_tambahan/timeline5_004_20261025T0000] hal 3: 0 item | ledger 294.999
+Selesai. Ledger: 294.999 kredit.
+Set query: timeline5_005
+Jendela: 2 x 24 jam (2026-10-24 00:00 s.d. 2026-10-26 00:00 WIB)
+Pekerjaan: 2 total, 2 belum selesai, max 15 hal/jendela
+  ! HTTP 429, retry 1 dalam 10s
+  [search_tambahan/timeline5_005_20261024T0000] hal 1: 17 item | ledger 295.254
+  ! HTTP 429, retry 1 dalam 10s
+  [search_tambahan/timeline5_005_20261024T0000] hal 2: 0 item | ledger 295.269
+  [search_tambahan/timeline5_005_20261025T0000] hal 1: 16 item | ledger 295.509
+  [search_tambahan/timeline5_005_20261025T0000] hal 2: 0 item | ledger 295.524
+Selesai. Ledger: 295.524 kredit.
+Set query: timeline5_006
+Jendela: 2 x 24 jam (2026-10-24 00:00 s.d. 2026-10-26 00:00 WIB)
+Pekerjaan: 2 total, 2 belum selesai, max 15 hal/jendela
+  ! HTTP 429, retry 1 dalam 10s
+  [search_tambahan/timeline5_006_20261024T0000] hal 1: 19 item | ledger 295.809
+  [search_tambahan/timeline5_006_20261024T0000] hal 2: 0 item | ledger 295.824
+  [search_tambahan/timeline5_006_20261025T0000] hal 1: 13 item | ledger 296.019
+  [search_tambahan/timeline5_006_20261025T0000] hal 2: 0 item | ledger 296.034
+Selesai. Ledger: 296.034 kredit.
+Set query: timeline5_007
+Jendela: 2 x 24 jam (2026-10-24 00:00 s.d. 2026-10-26 00:00 WIB)
+Pekerjaan: 2 total, 2 belum selesai, max 15 hal/jendela
+  ! HTTP 429, retry 1 dalam 10s
+  [search_tambahan/timeline5_007_20261024T0000] hal 1: 8 item | ledger 296.154
+  [search_tambahan/timeline5_007_20261024T0000] hal 2: 0 item | ledger 296.169
+  [search_tambahan/timeline5_007_20261025T0000] hal 1: 3 item | ledger 296.214
+  [search_tambahan/timeline5_007_20261025T0000] hal 2: 0 item | ledger 296.229
+Selesai. Ledger: 296.229 kredit.
+Set query: timeline5_008
+Jendela: 2 x 24 jam (2026-10-24 00:00 s.d. 2026-10-26 00:00 WIB)
+Pekerjaan: 2 total, 2 belum selesai, max 15 hal/jendela
+  ! HTTP 429, retry 1 dalam 10s
+  [search_tambahan/timeline5_008_20261024T0000] hal 1: 20 item | ledger 296.529
+  [search_tambahan/timeline5_008_20261024T0000] hal 2: 15 item | ledger 296.754
+  [search_tambahan/timeline5_008_20261024T0000] hal 3: 0 item | ledger 296.769
+  [search_tambahan/timeline5_008_20261025T0000] hal 1: 20 item | ledger 297.069
+  [search_tambahan/timeline5_008_20261025T0000] hal 2: 5 item | ledger 297.144
+  [search_tambahan/timeline5_008_20261025T0000] hal 3: 0 item | ledger 297.159
+Selesai. Ledger: 297.159 kredit.
+Set query: timeline5_009
+Jendela: 2 x 24 jam (2026-10-24 00:00 s.d. 2026-10-26 00:00 WIB)
+Pekerjaan: 2 total, 2 belum selesai, max 15 hal/jendela
+  ! HTTP 429, retry 1 dalam 10s
+  [search_tambahan/timeline5_009_20261024T0000] hal 1: 12 item | ledger 297.339
+  [search_tambahan/timeline5_009_20261024T0000] hal 2: 0 item | ledger 297.354
+  [search_tambahan/timeline5_009_20261025T0000] hal 1: 4 item | ledger 297.414
+  [search_tambahan/timeline5_009_20261025T0000] hal 2: 0 item | ledger 297.429
+Selesai. Ledger: 297.429 kredit.
+Set query: timeline5_010
+Jendela: 2 x 24 jam (2026-10-24 00:00 s.d. 2026-10-26 00:00 WIB)
+Pekerjaan: 2 total, 2 belum selesai, max 15 hal/jendela
+  ! HTTP 429, retry 1 dalam 10s
+  [search_tambahan/timeline5_010_20261024T0000] hal 1: 12 item | ledger 297.609
+  [search_tambahan/timeline5_010_20261024T0000] hal 2: 0 item | ledger 297.624
+  [search_tambahan/timeline5_010_20261025T0000] hal 1: 5 item | ledger 297.699
+  [search_tambahan/timeline5_010_20261025T0000] hal 2: 0 item | ledger 297.714
+Selesai. Ledger: 297.714 kredit.
+Set query: timeline5_011
+Jendela: 2 x 24 jam (2026-10-24 00:00 s.d. 2026-10-26 00:00 WIB)
+Pekerjaan: 2 total, 2 belum selesai, max 15 hal/jendela
+  ! HTTP 429, retry 1 dalam 10s
+  [search_tambahan/timeline5_011_20261024T0000] hal 1: 20 item | ledger 298.014
+  [search_tambahan/timeline5_011_20261024T0000] hal 2: 0 item | ledger 298.029
+  [search_tambahan/timeline5_011_20261025T0000] hal 1: 18 item | ledger 298.299
+  [search_tambahan/timeline5_011_20261025T0000] hal 2: 0 item | ledger 298.314
+Selesai. Ledger: 298.314 kredit.
+Set query: timeline5_012
+Jendela: 2 x 24 jam (2026-10-24 00:00 s.d. 2026-10-26 00:00 WIB)
+Pekerjaan: 2 total, 2 belum selesai, max 15 hal/jendela
+  ! HTTP 429, retry 1 dalam 10s
+  [search_tambahan/timeline5_012_20261024T0000] hal 1: 20 item | ledger 298.614
+  [search_tambahan/timeline5_012_20261024T0000] hal 2: 20 item | ledger 298.914
+  [search_tambahan/timeline5_012_20261024T0000] hal 3: 20 item | ledger 299.214
+  [search_tambahan/timeline5_012_20261024T0000] hal 4: 13 item | ledger 299.409
+  [search_tambahan/timeline5_012_20261024T0000] hal 5: 0 item | ledger 299.424
+  [search_tambahan/timeline5_012_20261025T0000] hal 1: 20 item | ledger 299.724
+  [search_tambahan/timeline5_012_20261025T0000] hal 2: 20 item | ledger 300.024
+  [search_tambahan/timeline5_012_20261025T0000] hal 3: 20 item | ledger 300.324
+  [search_tambahan/timeline5_012_20261025T0000] hal 4: 5 item | ledger 300.399
+  [search_tambahan/timeline5_012_20261025T0000] hal 5: 0 item | ledger 300.414
+Selesai. Ledger: 300.414 kredit.
+Set query: timeline5_013
+Jendela: 2 x 24 jam (2026-10-24 00:00 s.d. 2026-10-26 00:00 WIB)
+Pekerjaan: 2 total, 2 belum selesai, max 15 hal/jendela
+  ! HTTP 429, retry 1 dalam 10s
+  [search_tambahan/timeline5_013_20261024T0000] hal 1: 3 item | ledger 300.459
+  [search_tambahan/timeline5_013_20261024T0000] hal 2: 0 item | ledger 300.474
+  [search_tambahan/timeline5_013_20261025T0000] hal 1: 6 item | ledger 300.564
+  [search_tambahan/timeline5_013_20261025T0000] hal 2: 0 item | ledger 300.579
+Selesai. Ledger: 300.579 kredit.
+Set query: timeline5_014
+Jendela: 2 x 24 jam (2026-10-24 00:00 s.d. 2026-10-26 00:00 WIB)
+Pekerjaan: 2 total, 2 belum selesai, max 15 hal/jendela
+  ! HTTP 429, retry 1 dalam 10s
+  [search_tambahan/timeline5_014_20261024T0000] hal 1: 11 item | ledger 300.744
+  [search_tambahan/timeline5_014_20261024T0000] hal 2: 0 item | ledger 300.759
+  [search_tambahan/timeline5_014_20261025T0000] hal 1: 18 item | ledger 301.029
+  [search_tambahan/timeline5_014_20261025T0000] hal 2: 0 item | ledger 301.044
+Selesai. Ledger: 301.044 kredit.
+Set query: timeline5_015
+Jendela: 2 x 24 jam (2026-10-24 00:00 s.d. 2026-10-26 00:00 WIB)
+Pekerjaan: 2 total, 2 belum selesai, max 15 hal/jendela
+  ! HTTP 429, retry 1 dalam 10s
+  [search_tambahan/timeline5_015_20261024T0000] hal 1: 19 item | ledger 301.329
+  [search_tambahan/timeline5_015_20261024T0000] hal 2: 0 item | ledger 301.344
+  [search_tambahan/timeline5_015_20261025T0000] hal 1: 20 item | ledger 301.644
+  [search_tambahan/timeline5_015_20261025T0000] hal 2: 3 item | ledger 301.689
+  [search_tambahan/timeline5_015_20261025T0000] hal 3: 0 item | ledger 301.704
+Selesai. Ledger: 301.704 kredit.
+Set query: timeline5_016
+Jendela: 2 x 24 jam (2026-10-24 00:00 s.d. 2026-10-26 00:00 WIB)
+Pekerjaan: 2 total, 2 belum selesai, max 15 hal/jendela
+  ! HTTP 429, retry 1 dalam 10s
+  [search_tambahan/timeline5_016_20261024T0000] hal 1: 20 item | ledger 302.004
+  [search_tambahan/timeline5_016_20261024T0000] hal 2: 20 item | ledger 302.304
+  [search_tambahan/timeline5_016_20261024T0000] hal 3: 20 item | ledger 302.604
+  [search_tambahan/timeline5_016_20261024T0000] hal 4: 20 item | ledger 302.904
+  [search_tambahan/timeline5_016_20261024T0000] hal 5: 10 item | ledger 303.054
+  [search_tambahan/timeline5_016_20261024T0000] hal 6: 0 item | ledger 303.069
+  [search_tambahan/timeline5_016_20261025T0000] hal 1: 20 item | ledger 303.369
+  [search_tambahan/timeline5_016_20261025T0000] hal 2: 20 item | ledger 303.669
+  [search_tambahan/timeline5_016_20261025T0000] hal 3: 20 item | ledger 303.969
+  [search_tambahan/timeline5_016_20261025T0000] hal 4: 20 item | ledger 304.269
+
+[BERHENTI] HTTP 402 (kredit habis) pada key #1 (key terakhir). Progress tersimpan; jalankan ulang setelah top-up.
+Set query: timeline5_017
+Jendela: 2 x 24 jam (2026-10-24 00:00 s.d. 2026-10-26 00:00 WIB)
+Pekerjaan: 2 total, 2 belum selesai, max 15 hal/jendela
+
+[BERHENTI] HTTP 402 (kredit habis) pada key #1 (key terakhir). Progress tersimpan; jalankan ulang setelah top-up.
+Set query: timeline5_018
+Jendela: 2 x 24 jam (2026-10-24 00:00 s.d. 2026-10-26 00:00 WIB)
+Pekerjaan: 2 total, 2 belum selesai, max 15 hal/jendela
+
+[BERHENTI] HTTP 402 (kredit habis) pada key #1 (key terakhir). Progress tersimpan; jalankan ulang setelah top-up.
+Set query: timeline5_019
+Jendela: 2 x 24 jam (2026-10-24 00:00 s.d. 2026-10-26 00:00 WIB)
+Pekerjaan: 2 total, 2 belum selesai, max 15 hal/jendela
+
+[BERHENTI] HTTP 402 (kredit habis) pada key #1 (key terakhir). Progress tersimpan; jalankan ulang setelah top-up.

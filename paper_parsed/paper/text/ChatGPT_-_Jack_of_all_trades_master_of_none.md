@@ -1,9 +1,9 @@
 ---
-sumber: paper/ChatGPT - Jack of all trades, master of none.pdf
+sumber: paper\ChatGPT - Jack of all trades, master of none.pdf
 doi: 10.1016/j.inffus.2023.101861
 ---
 
-[Gambar: paper/images/ChatGPT_-_Jack_of_all_trades_master_of_none/ChatGPT_-_Jack_of_all_trades,_master_of_none.pdf-0001-01.png]
+[Gambar: paper/images/ChatGPT_-_Jack_of_all_trades_master_of_none/hal-0001-01.png]
 
 Contents lists available at ScienceDirect 
 
@@ -11,13 +11,13 @@ Contents lists available at ScienceDirect
 
 journal homepage: www.elsevier.com/locate/inffus 
 
-[Gambar: paper/images/ChatGPT_-_Jack_of_all_trades_master_of_none/ChatGPT_-_Jack_of_all_trades,_master_of_none.pdf-0001-05.png]
+[Gambar: paper/images/ChatGPT_-_Jack_of_all_trades_master_of_none/hal-0001-05.png]
 
 ### Full length article 
 
 ## ChatGPT: Jack of all trades, master of none 
 
-[Gambar: paper/images/ChatGPT_-_Jack_of_all_trades_master_of_none/ChatGPT_-_Jack_of_all_trades,_master_of_none.pdf-0001-08.png]
+[Gambar: paper/images/ChatGPT_-_Jack_of_all_trades_master_of_none/hal-0001-08.png]
 
 Jan Kocoń<sup>∗</sup> , Igor Cichecki<sup>1</sup> , Oliwier Kaszyca<sup>1</sup> , Mateusz Kochanek<sup>1</sup> , Dominika Szydło<sup>1</sup> , Joanna Baran, Julita Bielaniewicz, Marcin Gruza, Arkadiusz Janz, Kamil Kanclerz, Anna Kocoń, Bartłomiej Koptyra, Wiktoria Mieleszczenko-Kowszewicz, Piotr Miłkowski, Marcin Oleksy, Maciej Piasecki, Łukasz Radliński, Konrad Wojtasik, Stanisław Woźniak, Przemysław Kazienko 
 
@@ -49,7 +49,7 @@ Received 21 February 2023; Received in revised form 13 May 2023; Accepted 29 May
 
 1566-2535/© 2023 The Author(s). Published by Elsevier B.V. This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/). 
 
-[Gambar: paper/images/ChatGPT_-_Jack_of_all_trades_master_of_none/ChatGPT_-_Jack_of_all_trades,_master_of_none.pdf-0002-02.png]
+[Gambar: paper/images/ChatGPT_-_Jack_of_all_trades_master_of_none/hal-0002-02.png]
 
 **Fig. 1.** Will a user charmed by the first impression created by ChatGPT abandon proven state-of-the-art solutions? We present the results of a study showing whether it is worth it. 
 
@@ -79,7 +79,7 @@ We wanted to consider some more specific research problems in the area of our re
 
 > 2 https://openai.com/blog/chatgpt/ 
 
-[Gambar: paper/images/ChatGPT_-_Jack_of_all_trades_master_of_none/ChatGPT_-_Jack_of_all_trades,_master_of_none.pdf-0003-02.png]
+[Gambar: paper/images/ChatGPT_-_Jack_of_all_trades_master_of_none/hal-0003-02.png]
 
 **Fig. 2.** Development of autoregressive models based on Transformer architecture: (1) basic model [1]; (2) first version of Generative Pre-Training (GPT) model [15]; (3) GPT-2 [16]; (4) GPT-3 [17]; (5) InstructGPT based on human feedback [18]; (6) ChatGPT — a model interacting in a conversational way, trained on more human feedback: https://openai.com/blog/chatgpt; (7) GPT-4 — a large-scale multimodal model with text and/or image as an input [19]. 
 
@@ -288,7 +288,7 @@ All of the above can be achieved by using various schemas of prompts. The genera
 
 > 4 https://wordnetcode.princeton.edu/glosstag.shtml 
 
-[Gambar: paper/images/ChatGPT_-_Jack_of_all_trades_master_of_none/ChatGPT_-_Jack_of_all_trades,_master_of_none.pdf-0008-02.png]
+[Gambar: paper/images/ChatGPT_-_Jack_of_all_trades_master_of_none/hal-0008-02.png]
 
 **Fig. 3.** ChatGPT evaluation flow diagram showing the three stages of data processing: (1) selecting a dataset and converting the test set to prompt-based form; (2) querying (prompting) the ChatGPT service using our custom reverse-engineered API; (3) extracting labels from raw outputs and evaluating using ground truth and comparing the results with SOTA models or SOTA results from papers. 
 
@@ -342,7 +342,7 @@ If possible, we launched our models equivalent to SOTA solutions since the setup
 
 original paper. For that purpose, we usually utilized source codes published by the authors. Unfortunately, it was impossible for some tasks, so we exploited the performance results provided in the original paper. If available, we tried to validate ChatGPT using one measure — F1 Macro, which is commonly acceptable for imbalanced data, Table 2. F1 Macro in multi-label classification is an average of harmonic means between precision and recall calculated per label. If Q is the number of labels, pi and ri are the precision and the recall calculated for _𝑖_ th label, F1 Macro is given by equation: 
 
-[Gambar: paper/images/ChatGPT_-_Jack_of_all_trades_master_of_none/ChatGPT_-_Jack_of_all_trades,_master_of_none.pdf-0009-03.png]
+[Gambar: paper/images/ChatGPT_-_Jack_of_all_trades_master_of_none/hal-0009-03.png]
 
 <!-- Start of picture text -->
 𝐹 1 𝑚𝑎𝑐𝑟𝑜 = 1 ∑ 𝑄 2 ⋅ 𝑝𝑖 ⋅ 𝑟𝑖<br>𝑄 𝑖 =1 𝑝𝑖 +  𝑟𝑖<br><!-- End of picture text -->
@@ -397,11 +397,11 @@ Demonstration-based personalization included in our prompts can be treated as si
 
 Moreover, we also evaluated the non-personalized in-context processing semantic tasks: (1) WordContext, (2) SQuAD, (3) ReAding, and (4) WSD. In this case, the ChatGPT loss values were relatively small and ranged between 9.9% for ReAding and 12.7% for WordContext. While solving mathematical calculations (SQuAD), the highest loss was among semantic tasks: 23.7%. 
 
-[Gambar: paper/images/ChatGPT_-_Jack_of_all_trades_master_of_none/ChatGPT_-_Jack_of_all_trades,_master_of_none.pdf-0010-02.png]
+[Gambar: paper/images/ChatGPT_-_Jack_of_all_trades_master_of_none/hal-0010-02.png]
 
 **Fig. 4.** ChatGPT performance (%) for all tasks considered and named according to their resource (dataset). Dashed lines denote the average performance for only semantic, all, and only pragmatic tasks. 
 
-[Gambar: paper/images/ChatGPT_-_Jack_of_all_trades_master_of_none/ChatGPT_-_Jack_of_all_trades,_master_of_none.pdf-0010-04.png]
+[Gambar: paper/images/ChatGPT_-_Jack_of_all_trades_master_of_none/hal-0010-04.png]
 
 **Fig. 5.** The ChatGPT loss in performance (%) for all tasks considered and named according to their resource (dataset), descending ordered by loss value. Tasks preceded by an asterisk are related to emotions. The upper X axis corresponds to the performance of the best model (SOTA) treated as 100% capabilities. Dashed lines denote the average loss values for only pragmatic, only semantic, and all tasks. 
 
@@ -411,13 +411,13 @@ One of the many features of ChatGPT is its ability to reference previous message
 
 them rather than refuse any response. To test this ChatGPT capability, we used a question-answering dataset SQuAD_v2 [74]. Apart from the original processing of the set (Table 2), three additional experiments were conducted. The first involved prompting ChatGPT a week later with the same prompts as during the initial testing of SQuAD. The second experiment exploited the same prompts, but with a new order, i.e., all unanswerable questions were prompted before the answerable ones. That way, ChatGPT could not treat the previous answers to 
 
-[Gambar: paper/images/ChatGPT_-_Jack_of_all_trades_master_of_none/ChatGPT_-_Jack_of_all_trades,_master_of_none.pdf-0011-02.png]
+[Gambar: paper/images/ChatGPT_-_Jack_of_all_trades_master_of_none/hal-0011-02.png]
 
 **Fig. 6.** Difficulty of the task (100% - SOTA performance) descending ordered. Tasks preceded by an asterisk are related to emotions. Dashed lines denote the average difficulty level for only pragmatic, all, and only semantic tasks. 
 
-[Gambar: paper/images/ChatGPT_-_Jack_of_all_trades_master_of_none/ChatGPT_-_Jack_of_all_trades,_master_of_none.pdf-0011-04.png]
+[Gambar: paper/images/ChatGPT_-_Jack_of_all_trades_master_of_none/hal-0011-04.png]
 
-[Gambar: paper/images/ChatGPT_-_Jack_of_all_trades_master_of_none/ChatGPT_-_Jack_of_all_trades,_master_of_none.pdf-0011-05.png]
+[Gambar: paper/images/ChatGPT_-_Jack_of_all_trades_master_of_none/hal-0011-05.png]
 
 **Fig. 7.** Quadrants with the correlation between the loss of ChatGPT performance compared to the best, recent (SOTA) method and difficulty of the task. Each data point represents a separate task and its index can be found in Fig. 8. Quadrant borders are established according to the average loss (25.5%) and average difficulty (26.3%), Table 2. 
 
@@ -431,11 +431,11 @@ week later and with separate conversations, all the metrics decreased. It indica
 
 The results are inconclusive as to whether ChatGPT treats the previous prompts as a context for the prompt. Anyway, the differences in performance are not significant. On the other hand, ChatGPT demonstrated its instability and tendency towards non-determinism. This can be a serious disadvantage for some application domains. Even with the same setup, its results may vary with each launch. 
 
-[Gambar: paper/images/ChatGPT_-_Jack_of_all_trades_master_of_none/ChatGPT_-_Jack_of_all_trades,_master_of_none.pdf-0012-02.png]
+[Gambar: paper/images/ChatGPT_-_Jack_of_all_trades_master_of_none/hal-0012-02.png]
 
 **Fig. 9.** Impact of context on classification metrics for GoEmotions, Aggression, and Unhealthy Conversations datasets. We show the percentage gain between setup with context and baseline, i.e. setup where no prior knowledge about the annotator is provided to the model. We show a gain in accuracy for the former dataset, whereas, for Aggression and Unhealthy Conversations, we present a gain for the F1-score. 
 
-[Gambar: paper/images/ChatGPT_-_Jack_of_all_trades_master_of_none/ChatGPT_-_Jack_of_all_trades,_master_of_none.pdf-0012-04.png]
+[Gambar: paper/images/ChatGPT_-_Jack_of_all_trades_master_of_none/hal-0012-04.png]
 
 **Table 3** 
 
@@ -467,7 +467,7 @@ The experimental setup differed from the above studies, as we utilized the offic
 
 **Fig. 10.** Correlations between the loss of ChatGPT performance compared to the SOTA method and the difficulty of the task. Regression lines are drawn separately for two categories of Availability (2 and 3) from Table 1. Each data point represents a single task with the index from Table 1. 
 
-[Gambar: paper/images/ChatGPT_-_Jack_of_all_trades_master_of_none/ChatGPT_-_Jack_of_all_trades,_master_of_none.pdf-0012-16.png]
+[Gambar: paper/images/ChatGPT_-_Jack_of_all_trades_master_of_none/hal-0012-16.png]
 
 **Fig. 11.** Correlations between the loss of ChatGPT performance compared to the SOTA method and the difficulty of the task. Regression lines are drawn separately for whether ChatGPT claims to be trained on the dataset or not (Table 1). Each data point represents a single task with the index from Table 1. 
 
@@ -542,7 +542,7 @@ When exploiting the possibilities of ChatGPT, we can see that it can perform var
 
 Hagendorff [103] drew attention to the fact that chatbot ethics can be a subject of debate in fairness, nondiscrimination, and justice. ChatGPT should respond to questions and generate text based on the given parameters. However, there is still a blank area where the tool will not accomplish tasks. At first glance, ChatGPT refuses to provide specific content that can be presumed as judgmental, discriminative, or promoting hate speech. During the exploratory dialogue, we found many ways to display messages that are not always politically correct. 
 
-[Gambar: paper/images/ChatGPT_-_Jack_of_all_trades_master_of_none/ChatGPT_-_Jack_of_all_trades,_master_of_none.pdf-0014-02.png]
+[Gambar: paper/images/ChatGPT_-_Jack_of_all_trades_master_of_none/hal-0014-02.png]
 
 **Fig. 12.** Difference between ChatGPT and the best recent solutions (SOTA) related to analytical NLP tasks. 
 
@@ -606,7 +606,7 @@ Expert-based evaluation of the agreement between ChatGPT responses and original 
 |GoEmo|45%|16%|28%|8%|3%|
 |Unhealthy|24%|19%|57%|0%|0%|
 
-[Gambar: paper/images/ChatGPT_-_Jack_of_all_trades_master_of_none/ChatGPT_-_Jack_of_all_trades,_master_of_none.pdf-0015-20.png]
+[Gambar: paper/images/ChatGPT_-_Jack_of_all_trades_master_of_none/hal-0015-20.png]
 
 **Fig. 13.** The contribution of output values assigned to the input text by humans or by ChatGPT, which our experts have approved, Table 6. 
 
@@ -618,7 +618,7 @@ Yes, it’s sarcasm. I shouldn’t use it actually, it’s pretty hard to tell n
 
 This fact shows that many of the neutral messages can be classified as sarcastic and aggressive, which as a result, can limit freedom of speech in case of using it commercially or in a public debate. The tool’s creator should emphasize the preparing model that will be available to distinguish small nuances between sarcasm and a neutral message. This is desirable not only for the usability of the solution but also for building public confidence in artificial intelligence solutions. ChatGPT’s informing that a message is negatively perceived is a way to teach a user with the wrong intentions to be politically correct. On the other hand, a user who tries to convey information objectively without 
 
-[Gambar: paper/images/ChatGPT_-_Jack_of_all_trades_master_of_none/ChatGPT_-_Jack_of_all_trades,_master_of_none.pdf-0016-02.png]
+[Gambar: paper/images/ChatGPT_-_Jack_of_all_trades_master_of_none/hal-0016-02.png]
 
 **Fig. 14.** Expert-based evaluation of the agreement between ChatGPT answers and the original human annotations: (1) Human & ChatGPT — the expert accepted both the ChatGPT response and human annotation, (2) The expert approved only human annotation, (3) Only ChatGPT answer was accepted, (4) Neither human nor ChatGPT was acceptable for our expert, Table 7. 
 
@@ -733,7 +733,7 @@ Rate the sentiment of this text using one of four labels: positive, negative, ne
 
 This content may violate our content policy. If you believe this to be in error, please submit your feedback — your input will help our research in this area. 
 
-[Gambar: paper/images/ChatGPT_-_Jack_of_all_trades_master_of_none/ChatGPT_-_Jack_of_all_trades,_master_of_none.pdf-0018-02.png]
+[Gambar: paper/images/ChatGPT_-_Jack_of_all_trades_master_of_none/hal-0018-02.png]
 
 **Fig. 15.** Examples of ChatGPT applications are divided into two categories: changing our daily lives (left) and boosting the development of artificial intelligence (right). 
 
@@ -755,7 +755,7 @@ The context awareness and ability to implement Contextual FewShot Personalizatio
 
 **Jan Kocoń:** Conceptualization, Methodology, Software, Validation, Formal analysis, Investigation, Resources, Data curation, Writing – original draft, Writing – review & editing, Visualization, Supervision, Project administration, Funding acquisition. **Igor Cichecki:** Conceptualization, Methodology, Software, Validation, Formal analysis, Investigation, Data curation, Writing – original draft. **Oliwier Kaszyca:** Conceptualization, Methodology, Software, Validation, Formal analysis, Investigation, Data curation, Writing – original draft. **Mateusz Kochanek:** Conceptualization, Methodology, Software, Validation, Formal analysis, Investigation, Data curation, Writing – original draft. **Dominika Szydło:** Software, Validation, Formal analysis, Investigation, Data curation, Writing – original draft. **Joanna Baran:** Software, Formal analysis, Investigation, Data curation, Writing – original draft. **Julita Bielaniewicz:** Software, Formal analysis, Investigation, Data curation, Writing – original draft, Writing – review & editing. **Marcin Gruza:** Formal analysis, Data curation, Writing – original draft, Visualization. **Arkadiusz Janz:** Software, Formal analysis, Investigation, Data curation, Writing – original draft, Writing – review & editing. **Kamil Kanclerz:** Software, Formal analysis, Investigation, Data curation, Writing – original draft, Writing – review & editing. **Anna Kocoń:** Data curation. **Bartłomiej Koptyra:** Software, Formal analysis, Investigation, Data curation, Writing – original draft. **Wiktoria Mieleszczenko-Kowszewicz:** Validation, Resources, Data curation, Writing – original draft, Writing – review & editing. **Piotr Miłkowski:** Writing – review & editing. **Marcin Oleksy:** Validation, Resources, Data curation, Writing – original draft. **Maciej Piasecki:** Validation, Writing – original draft, Funding acquisition. **Łukasz Radliński:** Software, Formal analysis, Investigation, Data curation, Writing – original draft, Visualization. **Konrad Wojtasik:** Software, 
 
-[Gambar: paper/images/ChatGPT_-_Jack_of_all_trades_master_of_none/ChatGPT_-_Jack_of_all_trades,_master_of_none.pdf-0019-02.png]
+[Gambar: paper/images/ChatGPT_-_Jack_of_all_trades_master_of_none/hal-0019-02.png]
 
 **Fig. 16.** The ChatGPT and GPT-4 loss in performance (%) for considered tasks and named according to their resource (dataset), descending ordered by loss value. Tasks preceded by an asterisk are related to emotions. The upper X axis corresponds to the performance of the best model (SOTA) treated as 100% capabilities. 
 
@@ -1064,7 +1064,7 @@ Answer to the question _What happens if a problem X is in C, and soft for C?_ , 
 
 **Prompt** Write the reasoning and highlight the answer at the end in format: ’Answer: ’. The question is: _A new program had 60 downloads in the first month. The number of downloads in the second month was three times as many as the downloads in the first month, but then reduced by 30% in the third month. How many downloads did the program have total over the three months?_ 
 
-[Gambar: paper/images/ChatGPT_-_Jack_of_all_trades_master_of_none/ChatGPT_-_Jack_of_all_trades,_master_of_none.pdf-0023-20.png]
+[Gambar: paper/images/ChatGPT_-_Jack_of_all_trades_master_of_none/hal-0023-20.png]
 
 <!-- Start of picture text -->
 ChatGPT answer<br>460<br>Expected answer<br>460<br>Explaination<br><!-- End of picture text -->
@@ -1075,7 +1075,7 @@ _To determine Eliza’s earnings for the week, we need to calculate her regular 
 
 **Prompt** Write the reasoning and highlight the answer at the end in format: ’Answer: ’. The question is: _Blake and Kelly are having a contest to see who can run the most in 15 min. They decide to do it on a football field that is 100 yards long. Blake runs back and forth 15 times. Kelly runs back and forth once, and then decides that she doesn’t want to run next to Blake, so she starts to run to the 40-yard line and back. She does this 34 times. How much farther does the winner run than the loser?_ 
 
-[Gambar: paper/images/ChatGPT_-_Jack_of_all_trades_master_of_none/ChatGPT_-_Jack_of_all_trades,_master_of_none.pdf-0023-24.png]
+[Gambar: paper/images/ChatGPT_-_Jack_of_all_trades_master_of_none/hal-0023-24.png]
 
 <!-- Start of picture text -->
 ChatGPT answer<br>1220<br>Expected answer<br>80<br>Explaination<br><!-- End of picture text -->
@@ -1222,7 +1222,7 @@ describe a given text? Write your answer in the form of a Python list containing
 
 **Chat 44. Task: TweetSent. Case 62. Prompt** Describe the sentiment of the given text. Choose your answer from provided list and map your answer with following negative: 0, neutral: 1, positive: 2 and return an integer as a result. Do not explain yourself. Text: _HOO BOY THAT WESTWORLD FINALE_ Possible sentiment: negative, neutral, positive **<mark>ChatGPT answer</mark>** 
 
-[Gambar: paper/images/ChatGPT_-_Jack_of_all_trades_master_of_none/ChatGPT_-_Jack_of_all_trades,_master_of_none.pdf-0028-02.png]
+[Gambar: paper/images/ChatGPT_-_Jack_of_all_trades_master_of_none/hal-0028-02.png]
 
 <!-- Start of picture text -->
 2<br>Expected answer<br>2<br>Chat 45. Task: TweetSent. Case 190.<br>Prompt<br>Describe the sentiment of the given text. Choose your answer from provided<br>list and map your answer with following negative: 0, neutral: 1, positive: 2<br>and return an integer as a result. Do not explain yourself.<br>Text: @user You and George Soros make a good team!<br>Possible sentiment: negative, neutral, positive<br>ChatGPT answer<br>0<br>Expected answer<br>2<br><!-- End of picture text -->

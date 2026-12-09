@@ -1,0 +1,7 @@
+.env
+raw/
+state/
+__pycache__/
+.venv/
+*.tmp
+state_w*/

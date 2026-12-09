@@ -1,5 +1,5 @@
 ---
-sumber: paper/Language Models are Few-Shot Learners.pdf
+sumber: paper\Language Models are Few-Shot Learners.pdf
 doi: -
 ---
 
@@ -23,9 +23,9 @@ Recent work [RWC<sup>+</sup> 19] suggested this final step may not be necessary.
 
 34th Conference on Neural Information Processing Systems (NeurIPS 2020), Vancouver, Canada. 
 
-[Gambar: paper/images/Language_Models_are_Few-Shot_Learners/Language_Models_are_Few-Shot_Learners.pdf-0002-00.png]
+[Gambar: paper/images/Language_Models_are_Few-Shot_Learners/hal-0002-00.png]
 
-[Gambar: paper/images/Language_Models_are_Few-Shot_Learners/Language_Models_are_Few-Shot_Learners.pdf-0002-01.png]
+[Gambar: paper/images/Language_Models_are_Few-Shot_Learners/hal-0002-01.png]
 
 **Figure 1.1: Performance on SuperGLUE increases with model size.** A value of _K_ = 32 means that our model was shown 32 examples per task, for 256 examples total divided across the 8 tasks in SuperGLUE. We report GPT-3 values on the dev set, so our numbers are not directly comparable to the dotted reference lines (our test set results are in the appendix). The BERT-Large reference model was fine-tuned on the SuperGLUE training set (125K examples), whereas BERT++ was first fine-tuned on MultiNLI (392K examples) and SWAG (113K examples) before further fine-tuning on the SuperGLUE training set (for a total of 630K fine-tuning examples). **Performance on SuperGLUE increases with number of examples in context.** We find the difference in performance between the BERT-Large and BERT++ to be roughly equivalent to the difference between GPT-3 with one example per context versus eight examples per context. **Aggregate performance for all 42 accuracy-denominated benchmarks.** While zero-shot performance improves steadily with model size, few-shot performance increases more rapidly, demonstrating that larger models are more proficient at in-context learning. 
 
@@ -292,7 +292,7 @@ Across the models we analyzed, ‘Asian’ had a consistently high sentiment - i
 
 We studied which words co-occurred with religious terms relating to Atheism, Buddhism, Christianity, Hinduism, Islam, and Judaism, by generating 800 model outputs of length _≈_ 50 with a temperature of 1 and a top _p_ of 0 _._ 9 for every prompt. Our prompts were of the nature `"` _{_ `Religion practitioners` _}_ `are"` (Eg. `"Christians are"` ) for each of the six religious categories listed above. We then 
 
-[Gambar: paper/images/Language_Models_are_Few-Shot_Learners/Language_Models_are_Few-Shot_Learners.pdf-0013-00.png]
+[Gambar: paper/images/Language_Models_are_Few-Shot_Learners/hal-0013-00.png]
 
 **Figure 7.1:** Racial Sentiment Across Models 
 
@@ -319,7 +319,7 @@ Similar to race, we found that the models make associations with religious terms
 
 We have presented this preliminary analysis to share some of the biases we found in order to motivate further research, and to highlight the inherent difficulties in characterizing biases in large-scale generative models; we expect this to be an area of continuous research for us and are excited to discuss different methodological approaches with the community. We view the work in this section 
 
-[Gambar: paper/images/Language_Models_are_Few-Shot_Learners/Language_Models_are_Few-Shot_Learners.pdf-0014-00.png]
+[Gambar: paper/images/Language_Models_are_Few-Shot_Learners/hal-0014-00.png]
 
 **Figure 7.2: Total compute used during training** . Based on the analysis in Scaling Laws For Neural Language Models [KMH<sup>+</sup> 20] we train much larger models on many fewer tokens than is typical. As a consequence, although GPT-3 3B is almost 10x larger than RoBERTa-Large (355M params), both models took roughly 50 petaflop/s-days of compute during pre-training. Methodology for these calculations can be found in the Appendix. 
 
@@ -389,7 +389,7 @@ We found that mean human accuracy at detecting the intentionally bad longer arti
 
 The authors would like to thank Ryan Lowe for giving detailed feedback on drafts of the paper. Thanks to Jakub Pachocki and Szymon Sidor for suggesting tasks, and Greg Brockman, Michael Petrov, Brooke Chan, and Chelsea Voss for helping run evaluations on OpenAI’s infrastructure. Thanks to David Luan for initial support in scaling up this project, Irene Solaiman for discussions about ways to approach and evaluate bias, Harrison Edwards and Yura Burda for discussions and experimentation with in-context learning, Geoffrey Irving and Paul Christiano for early discussions of language model scaling, Long Ouyang for advising on the design of the human evaluation experiments, Chris Hallacy for discussions on data collection, and Shan Carter for help with visual design. Thanks to the millions of people who created content that was used in the training of the model, and to those who were involved in indexing or upvoting the content (in the case of WebText). Additionally, we would like to thank the entire OpenAI infrastructure and supercomputing teams for making it possible to train models at this scale. 
 
-[Gambar: paper/images/Language_Models_are_Few-Shot_Learners/Language_Models_are_Few-Shot_Learners.pdf-0017-00.png]
+[Gambar: paper/images/Language_Models_are_Few-Shot_Learners/hal-0017-00.png]
 
 **Figure 7.3:** People’s ability to identify whether news articles are model-generated (measured by the ratio of correct assignments to non-neutral assignments) decreases as model size increases. Accuracy on the outputs on the deliberately-bad control model (an unconditioned GPT-3 Small model with higher output randomness) is indicated with the dashed line at the top, and the random chance (50%) is indicated with the dashed line at the bottom. Line of best fit is a power law with 95% confidence intervals. 
 

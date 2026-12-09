@@ -1,9 +1,9 @@
 ---
-sumber: paper/IdSarcasm - Benchmarking and Evaluating Language Models for Indonesian Sarcasm Detection.pdf
+sumber: paper\IdSarcasm - Benchmarking and Evaluating Language Models for Indonesian Sarcasm Detection.pdf
 doi: 10.1109/ACCESS.2024.3416955
 ---
 
-[Gambar: paper/images/IdSarcasm_-_Benchmarking_and_Evaluating_Language_Models_for_Indonesian_Sarcasm_Detection/IdSarcasm_-_Benchmarking_and_Evaluating_Language_Models_for_Indonesian_Sarcasm_Detection.pdf-0001-00.png]
+[Gambar: paper/images/IdSarcasm_-_Benchmarking_and_Evaluating_Language_Mode_8a1d32/hal-0001-00.png]
 
 Received 1 May 2024, accepted 12 June 2024, date of publication 20 June 2024, date of current version 28 June 2024. _Digital Object Identifier 10.1109/ACCESS.2024.3416955_ 
 
@@ -35,7 +35,7 @@ Because Twitter only allows messages to contain 280 characters, users are forced
 
 Another social media that is worth mentioning is Reddit. Although Reddit is legally banned in Indonesia, it is still one of the most popular social media in Indonesia [4], where users can express themselves in various subreddits. In Reddit, the discussion, conversation, and sarcastic remarks are less constrained. One of those discussions that contain sarcasm is sometimes marked by /s in the post. Thus, this dataset is worth considering, especially according to [5] and [6] the difference in text length can impact the sarcasm detection result, meaning that we can analyze and investigate the different results of using the Twitter or Reddit datasets. 
 
-[Gambar: paper/images/IdSarcasm_-_Benchmarking_and_Evaluating_Language_Models_for_Indonesian_Sarcasm_Detection/IdSarcasm_-_Benchmarking_and_Evaluating_Language_Models_for_Indonesian_Sarcasm_Detection.pdf-0002-01.png]
+[Gambar: paper/images/IdSarcasm_-_Benchmarking_and_Evaluating_Language_Mode_8a1d32/hal-0002-01.png]
 
 Even though numerous studies have been done to identify sarcasm in English, there is still a lack of research that conducts sarcasm detection in the Indonesian language [2]. Previous studies that work on sarcasm in the Indonesian language also still use very basic and outdated, classical machine learning techniques [2], [7], [8], [9], [10]. For example, research conducted in [10] only uses random forest machine learning to classify sarcastic tweets. Another study [9] used only SVM [11] to classify sarcastic texts. The most recent one by [12] combines various word embedding models, and their experimental result shows that the combination of fastText embeddings and BiGRU classifier produced the best performance in an Indonesian Twitter dataset. It shows that various past research that studied sarcasm detection in the Indonesian language still lack their method of detection, and even the most recent one still uses considerably outdated deep learning models. 
 
@@ -67,9 +67,9 @@ Furthermore, [11] focused on sarcasm detection using machine learning algorithms
 
 Another study [2] further explored the use of deep learning models, specifically a bidirectional long short-term memory neural network, for sarcasm detection in the Indonesian 
 
-[Gambar: paper/images/IdSarcasm_-_Benchmarking_and_Evaluating_Language_Models_for_Indonesian_Sarcasm_Detection/IdSarcasm_-_Benchmarking_and_Evaluating_Language_Models_for_Indonesian_Sarcasm_Detection.pdf-0003-01.png]
+[Gambar: paper/images/IdSarcasm_-_Benchmarking_and_Evaluating_Language_Mode_8a1d32/hal-0003-01.png]
 
-[Gambar: paper/images/IdSarcasm_-_Benchmarking_and_Evaluating_Language_Models_for_Indonesian_Sarcasm_Detection/IdSarcasm_-_Benchmarking_and_Evaluating_Language_Models_for_Indonesian_Sarcasm_Detection.pdf-0003-02.png]
+[Gambar: paper/images/IdSarcasm_-_Benchmarking_and_Evaluating_Language_Mode_8a1d32/hal-0003-02.png]
 
 **FIGURE 1.** Data and text processing pipeline for the creation of the Reddit Indonesia sarcasm dataset. 
 
@@ -95,7 +95,7 @@ Moreover, as these comments may contain sensitive data such as usernames, hashta
 
 Finally, since there is an overwhelming amount of non-sarcastic comments than sarcastic ones, we randomly 
 
-[Gambar: paper/images/IdSarcasm_-_Benchmarking_and_Evaluating_Language_Models_for_Indonesian_Sarcasm_Detection/IdSarcasm_-_Benchmarking_and_Evaluating_Language_Models_for_Indonesian_Sarcasm_Detection.pdf-0004-01.png]
+[Gambar: paper/images/IdSarcasm_-_Benchmarking_and_Evaluating_Language_Mode_8a1d32/hal-0004-01.png]
 
 sampled non-sarcastic comments to meet a 1:3 ratio of sarcastic to non-sarcastic comments, following the iSarcasm task found in SemEval 2022 [21]. The re-sampled dataset was then randomly split into train (70%), validation (10%), and test (20%) subsets. Our final dataset consists of 3,529 sarcastic and 10,587 non-sarcastic comments, totaling 14,116 overall comments. Fig. 1 summarizes our overall data and text processing pipeline. Examples of Reddit comments contained in our dataset are shown in Table 3. 
 
@@ -133,16 +133,13 @@ Following the best hyperparameter settings conducted in the experiments of NusaX
 
 In our experiments, we replaced the language modeling head of each model with a linear classifier head. To facilitate a binary classification task like sarcasm detection, the classifiers were optimized using the cross-entropy loss function. All of our experiments are conducted using the HuggingFace framework [32] on PyTorch [33]. 
 
-[Gambar: paper/images/IdSarcasm_-_Benchmarking_and_Evaluating_Language_Models_for_Indonesian_Sarcasm_Detection/IdSarcasm_-_Benchmarking_and_Evaluating_Language_Models_for_Indonesian_Sarcasm_Detection.pdf-0005-01.png]
+[Gambar: paper/images/IdSarcasm_-_Benchmarking_and_Evaluating_Language_Mode_8a1d32/hal-0005-01.png]
 
 Additionally, we also experimented by adding synthetic data using machine-translated sarcastic texts and weighted cross-entropy loss, in an attempt to mitigate the effects of data imbalance. Namely, we translated the sarcastic texts found in the English train split of the iSarcasmEval dataset [21] into Indonesian. The translation utilized the Google Translate API and gave 867 additional Indonesian sarcastic texts, which were concatenated to the respective train sets of either Reddit or Twitter datasets. 
 
 Furthermore, due to the large imbalance ratio of 1:3 sarcastic to non-sarcastic texts of our datasets, an additional rescaling weight factor to the cross-entropy loss was applied. This factor was automatically calculated using the balanced class weights, assigning a higher weight to the minority class, which in our case is the sarcastic class. The equation for a weighted binary cross-entropy loss is shown in Equation 1. 
 
-[Gambar: paper/images/IdSarcasm_-_Benchmarking_and_Evaluating_Language_Models_for_Indonesian_Sarcasm_Detection/IdSarcasm_-_Benchmarking_and_Evaluating_Language_Models_for_Indonesian_Sarcasm_Detection.pdf-0005-04.png]
-
-<!-- Start of picture text -->
-L  = −E[ M ·  wp  ·  y true · log � y pred�<br>+  M ·  wn  ·  ( 1 − y true )  · log �1 − y pred�] (1)<br><!-- End of picture text -->
+[Gambar: paper/images/IdSarcasm_-_Benchmarking_and_Evaluating_Language_Mode_8a1d32/hal-0005-04.png]
 
 where _wp_ and _wn_ are class weights of the positive and negative classes respectively, and _y_ true and _y_ pred are the true and predicted class labels (0 or 1), respectively. 
 
@@ -150,7 +147,7 @@ Since our datasets share a similar class imbalance, the class weights of both da
 
 Due to the nature of the class imbalance of our datasets, the F1 score was chosen as the main evaluation metric of our models. The equations to calculate the accuracy, precision, recall, and F1 score of a binary classification task are as follows: 
 
-[Gambar: paper/images/IdSarcasm_-_Benchmarking_and_Evaluating_Language_Models_for_Indonesian_Sarcasm_Detection/IdSarcasm_-_Benchmarking_and_Evaluating_Language_Models_for_Indonesian_Sarcasm_Detection.pdf-0005-08.png]
+[Gambar: paper/images/IdSarcasm_-_Benchmarking_and_Evaluating_Language_Mode_8a1d32/hal-0005-08.png]
 
 <!-- Start of picture text -->
 TP + TN<br>Accuracy =<br>TP + TN + FP + FN<br>TP<br>Precision =<br>TP + FP<br>TP<br>Recall =<br>TP + FN<br>F1 = 2 ∗ Precision ∗ Recall (2)<br>Precision + Recall<br><!-- End of picture text -->
@@ -179,11 +176,11 @@ The results of sarcasm detection on our newly curated Indonesian datasets are pr
 
 Moreover, there is a steep decrease in the F1 score of the Twitter dataset from the one reported by its original authors [22], and when tested on the original dataset. Notably, the authors were able to achieve remarkably high F1 scores of 94.74% and 98.04% on the imbalance and balanced dataset. We attribute this suspiciously high accuracy on a 
 
-[Gambar: paper/images/IdSarcasm_-_Benchmarking_and_Evaluating_Language_Models_for_Indonesian_Sarcasm_Detection/IdSarcasm_-_Benchmarking_and_Evaluating_Language_Models_for_Indonesian_Sarcasm_Detection.pdf-0006-01.png]
+[Gambar: paper/images/IdSarcasm_-_Benchmarking_and_Evaluating_Language_Mode_8a1d32/hal-0006-01.png]
 
 **TABLE 1.** Evaluation scores on the test subset of reddit indonesia sarcasm dataset. Results include all methods examined in this study. The maximum score per metric per method has been bolded for clarity. The overall highest score per metric has been further **<u>underlined</u>** <u>.</u> 
 
-[Gambar: paper/images/IdSarcasm_-_Benchmarking_and_Evaluating_Language_Models_for_Indonesian_Sarcasm_Detection/IdSarcasm_-_Benchmarking_and_Evaluating_Language_Models_for_Indonesian_Sarcasm_Detection.pdf-0006-03.png]
+[Gambar: paper/images/IdSarcasm_-_Benchmarking_and_Evaluating_Language_Mode_8a1d32/hal-0006-03.png]
 
 semantically challenging task like sarcasm detection to the high percentage of duplicates found in the original dataset. As discussed in Section III-B, the original number of sarcastic tweets dropped from 4,350 to only 671 (−84.5%) with nearduplicate removal. We hypothesize that their model might have learned the repeated sarcastic tweet formats and, due to data leakage, reduced the classification problem to a more trivial substring matching task. 
 
@@ -191,7 +188,7 @@ In both Reddit and Twitter datasets, the cross-lingual XLM-RLARGE model achieved
 
 **TABLE 2.** Evaluation scores on the test subset of twitter indonesia sarcasm dataset. Results include all methods examined in this study. The maximum score per metric per method has been bolded for clarity. The overall highest score per metric has been further **<u>underlined</u>** <u>.</u> 
 
-[Gambar: paper/images/IdSarcasm_-_Benchmarking_and_Evaluating_Language_Models_for_Indonesian_Sarcasm_Detection/IdSarcasm_-_Benchmarking_and_Evaluating_Language_Models_for_Indonesian_Sarcasm_Detection.pdf-0006-07.png]
+[Gambar: paper/images/IdSarcasm_-_Benchmarking_and_Evaluating_Language_Mode_8a1d32/hal-0006-07.png]
 
 NusaX [25], NusaWrites [23], and IndoNLU [20], where this monolingual model remains competitive with cross-lingual variants due to the former’s specialization in the language and the latter’s curse of multilinguality [31]. On the contrary, the multilingual mBERT underperformed even against the monolingual models. Previous studies [37], [38] show that mBERT usually only outperforms XLM-R on sequence tagging tasks like Named Entity Recognition (NER) or Partof-Speech (POS) tagging. 
 
@@ -199,7 +196,7 @@ NusaX [25], NusaWrites [23], and IndoNLU [20], where this monolingual model rema
 
 Despite being fine-tuned on a variety of downstream tasks through human-like instructions, the zero-shot sarcasm detection results via LLMs severely underperform compared to the fine-tuning methods. Although the recall scores are very high, the precision scores are very low, indicating that 
 
-[Gambar: paper/images/IdSarcasm_-_Benchmarking_and_Evaluating_Language_Models_for_Indonesian_Sarcasm_Detection/IdSarcasm_-_Benchmarking_and_Evaluating_Language_Models_for_Indonesian_Sarcasm_Detection.pdf-0007-01.png]
+[Gambar: paper/images/IdSarcasm_-_Benchmarking_and_Evaluating_Language_Mode_8a1d32/hal-0007-01.png]
 
 the models are merely guessing that the texts are sarcastic and unable to distinguish them from non-sarcastic ones. Again, these results are similar to the findings of NusaWrites [23] whereby there is a large gap between zero-shot LLMs like BLOOMZ and mT0 [36] and fine-tuning approaches on downstream Indonesian language understanding tasks. 
 
@@ -229,15 +226,15 @@ Finally, the datasets which we have released are limited to social media domains
 
 In light of these findings and the complex nuance of sarcasm, we strongly encourage the future development of an expert human-annotated Indonesian sarcasm detection dataset, much like iSarcasm [21], [45]. Instead of relying on limited synthetic datasets and/or data augmentation techniques that are inadequate, linguistic experts in the Indonesian language can help write culturally nuanced and sentiment-enriched sarcastic texts across diverse domains [46] to combat the imminent data imbalance and increase the quality of the sarcastic corpus. Likewise, multimodal sarcasm detection can be further explored as multimodal language models are becoming more widespread [47]. 
 
-[Gambar: paper/images/IdSarcasm_-_Benchmarking_and_Evaluating_Language_Models_for_Indonesian_Sarcasm_Detection/IdSarcasm_-_Benchmarking_and_Evaluating_Language_Models_for_Indonesian_Sarcasm_Detection.pdf-0008-01.png]
+[Gambar: paper/images/IdSarcasm_-_Benchmarking_and_Evaluating_Language_Mode_8a1d32/hal-0008-01.png]
 
 **TABLE 3.** Data samples of reddit indonesia sarcasm dataset. 
 
-[Gambar: paper/images/IdSarcasm_-_Benchmarking_and_Evaluating_Language_Models_for_Indonesian_Sarcasm_Detection/IdSarcasm_-_Benchmarking_and_Evaluating_Language_Models_for_Indonesian_Sarcasm_Detection.pdf-0008-03.png]
+[Gambar: paper/images/IdSarcasm_-_Benchmarking_and_Evaluating_Language_Mode_8a1d32/hal-0008-03.png]
 
 **TABLE 4.** Data samples of twitter indonesia sarcasm dataset. 
 
-[Gambar: paper/images/IdSarcasm_-_Benchmarking_and_Evaluating_Language_Models_for_Indonesian_Sarcasm_Detection/IdSarcasm_-_Benchmarking_and_Evaluating_Language_Models_for_Indonesian_Sarcasm_Detection.pdf-0008-05.png]
+[Gambar: paper/images/IdSarcasm_-_Benchmarking_and_Evaluating_Language_Mode_8a1d32/hal-0008-05.png]
 
 ### **V. CONCLUSION** 
 
@@ -253,15 +250,15 @@ We show several data samples of our Reddit Indonesia sarcasm dataset in Table 3 
 
 **TABLE 5.** Hyperparameters for classical machine learning methods, to be further leveraged in a grid-based hyperparameter search. Values based on Table 9 of [25]. 
 
-[Gambar: paper/images/IdSarcasm_-_Benchmarking_and_Evaluating_Language_Models_for_Indonesian_Sarcasm_Detection/IdSarcasm_-_Benchmarking_and_Evaluating_Language_Models_for_Indonesian_Sarcasm_Detection.pdf-0008-13.png]
+[Gambar: paper/images/IdSarcasm_-_Benchmarking_and_Evaluating_Language_Mode_8a1d32/hal-0008-13.png]
 
 **TABLE 6.** Hyperparameters for fine-tuning pre-trained language models. Values based on and modified from Table 11 of [23]. 
 
-[Gambar: paper/images/IdSarcasm_-_Benchmarking_and_Evaluating_Language_Models_for_Indonesian_Sarcasm_Detection/IdSarcasm_-_Benchmarking_and_Evaluating_Language_Models_for_Indonesian_Sarcasm_Detection.pdf-0008-15.png]
+[Gambar: paper/images/IdSarcasm_-_Benchmarking_and_Evaluating_Language_Mode_8a1d32/hal-0008-15.png]
 
 **TABLE 7.** Zero-shot prompt templates for multilingual large language models. 
 
-[Gambar: paper/images/IdSarcasm_-_Benchmarking_and_Evaluating_Language_Models_for_Indonesian_Sarcasm_Detection/IdSarcasm_-_Benchmarking_and_Evaluating_Language_Models_for_Indonesian_Sarcasm_Detection.pdf-0008-17.png]
+[Gambar: paper/images/IdSarcasm_-_Benchmarking_and_Evaluating_Language_Mode_8a1d32/hal-0008-17.png]
 
 ### **APPENDIX B** 
 
@@ -281,11 +278,11 @@ We provide five zero-shot prompt templates used in our zeroshot inference experi
 
 Inspired by NusaWrites [23], we analyzed the frequency and proportion of common Indonesian local words in both Reddit and Twitter sarcasm detection datasets in Table 8. The same 
 
-[Gambar: paper/images/IdSarcasm_-_Benchmarking_and_Evaluating_Language_Models_for_Indonesian_Sarcasm_Detection/IdSarcasm_-_Benchmarking_and_Evaluating_Language_Models_for_Indonesian_Sarcasm_Detection.pdf-0009-01.png]
+[Gambar: paper/images/IdSarcasm_-_Benchmarking_and_Evaluating_Language_Mode_8a1d32/hal-0009-01.png]
 
 **TABLE 8.** Common indonesian local words and their frequency and proportion in both reddit and twitter sarcasm detection datasets. 
 
-[Gambar: paper/images/IdSarcasm_-_Benchmarking_and_Evaluating_Language_Models_for_Indonesian_Sarcasm_Detection/IdSarcasm_-_Benchmarking_and_Evaluating_Language_Models_for_Indonesian_Sarcasm_Detection.pdf-0009-03.png]
+[Gambar: paper/images/IdSarcasm_-_Benchmarking_and_Evaluating_Language_Mode_8a1d32/hal-0009-03.png]
 
 list of words is taken from the corresponding NusaWrites corpus analysis. 
 

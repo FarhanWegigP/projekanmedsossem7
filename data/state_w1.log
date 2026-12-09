@@ -1,0 +1,7 @@
+Set query: fromusers4_000
+Jendela: 1 x 360 jam (2026-10-20 00:00 s.d. 2026-11-04 00:00 WIB)
+Pekerjaan: 1 total, 1 belum selesai, max 15 hal/jendela
+  [search_tambahan/fromusers4_000_20261020T0000] hal 1: 6 item | ledger 292.899
+  ! HTTP 429, retry 1 dalam 10s
+  [search_tambahan/fromusers4_000_20261020T0000] hal 2: 0 item | ledger 292.914
+Selesai. Ledger: 292.914 kredit.

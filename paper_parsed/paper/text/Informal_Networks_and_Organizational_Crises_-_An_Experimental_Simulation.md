@@ -1,5 +1,5 @@
 ---
-sumber: paper/Informal Networks and Organizational Crises - An Experimental Simulation.pdf
+sumber: paper\Informal Networks and Organizational Crises - An Experimental Simulation.pdf
 doi: -
 ---
 

@@ -1,5 +1,5 @@
 ---
-sumber: paper/Community detection in networks - A user guide.pdf
+sumber: paper\Community detection in networks - A user guide.pdf
 doi: -
 ---
 
@@ -57,11 +57,11 @@ Most networks of interest display _community structure_ , i. e., their vertices 
 
 > 1 There may be connections between three vertices or more. In this case one speaks of _hyperedges_ and the network is a _hypergraph_ . 
 
-[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/Community_detection_in_networks_-_A_user_guide.pdf-0002-01.png]
+[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/hal-0002-01.png]
 
 FIG. 1 Internet network. Reprinted figure with permission from www.opte.org. 
 
-[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/Community_detection_in_networks_-_A_user_guide.pdf-0002-03.png]
+[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/hal-0002-03.png]
 
 <!-- Start of picture text -->
 Agent-based<br>Models<br>Mathematical<br>Ecology<br>Statistical Physics<br>Structure of RNA<br><!-- End of picture text -->
@@ -86,7 +86,7 @@ The contents are organised in three main sections. Section II deals with the con
 
 We start with a subgraph _C_ of a graph _G_ . The number of vertices and edges are _n_ , _m_ for _G_ and _nC_ , _mC_ for _C_ , respectively. The adjacency matrix of _G_ is _A_ , its element _Aij_ equals 1 if vertices _i_ and _j_ are neighbours, otherwise it equals 0. We assume that the subgraph is connected because communities usually are<sup>2</sup> . Other types of group structures do not require connectedness (Section II.C). The subgraph is schematically illustrated in Fig. 3. Its 
 
-[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/Community_detection_in_networks_-_A_user_guide.pdf-0003-04.png]
+[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/hal-0003-04.png]
 
 FIG. 3 Schematic picture of a connected subgraph. 
 
@@ -108,7 +108,7 @@ The first class comprises measures based on internal connectedness, i. e., on ho
 
 - _Internal edge density δC_<sup>_int_.Theratiobetweenthe</sup> number of internal edges of _C_ and the number of all possible internal edges: 
 
-[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/Community_detection_in_networks_-_A_user_guide.pdf-0003-15.png]
+[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/hal-0003-15.png]
 
 <!-- Start of picture text -->
 δC int = nC ( nkC int C − 1) . (1)<br><!-- End of picture text -->
@@ -123,7 +123,7 @@ The second class includes measures based on external connectedness, i. e., on ho
 
 - _External edge density_ , or _cut ratio_ , _δC_<sup>_ext_.Theratio</sup> between the number of external edges of _C_ and the number of all possible external edges: 
 
-[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/Community_detection_in_networks_-_A_user_guide.pdf-0003-21.png]
+[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/hal-0003-21.png]
 
 <!-- Start of picture text -->
 δC ext = nC ( nkC ext  − nC ) . (2)<br><!-- End of picture text -->
@@ -140,13 +140,16 @@ Finally, we have hybrid measures, combining internal and external connectedness.
 |**d netwo**|Symbol|_kint_<br>_i_|_kext_<br>_i_|_ki_|_ξi_|_µi_|d and w|**d netwo**|Symbol|_kint_<br>_C_|_kavg_-_int_<br>_C_|_δint_<br>_C_|_kext_<br>_C_|_kavg_-_ext_<br>_C_|_δext_<br>_C_|_kC_|_kavg_<br>_C_|_CC_|d weight<br>f the gra|
 |**Unweighte**|Name<br>|Internal degree|External degree|Degree|Embeddedness|Mixing parameter|TABLE I Basic vertex community variables, for unweighte|**Unweighte**|Name|Internal degree<br>al|Average internal degree<br>tern|In<br>Internal edge density|External degree<br>al|Average external degree<br>xtern|E<br>External edge density|Total degree<br>l|Average degree<br>Tota|Conductance|TABLE II Basic community variables, for unweighted an<br>vertices of the community, _n_ the total number of vertices o|
 
+<!-- teks mentah halaman 4: sebagian isi halaman ini tidak tertangkap parser -->
+4 Unweighted networks Weighted networks Name Symbol Deﬁnition Name Symbol Deﬁnition Internal degree kint i P j∈C Aij Internal strength wint i P j∈C Wij External degree kext i P j /∈C Aij External strength wext i P j /∈C Wij Degree ki P j Aij Strength wi P j Wij Embeddedness ξi kint i ki Weighted embeddedness ξw i wint i wi Mixing parameter µi kext i ki Weighted mixing parameter µw i wext i wi TABLE I Basic vertex community variables, for unweighted and weighted networks. A and W are the adjacency and the weight matrix, respectively. Unweighted networks Weighted networks Name Symbol Deﬁnition Name Symbol Deﬁnition Internal degree kint C P i,j∈C Aij Internal strength wint C P i,j∈C Wij Average internal degree kavg-int C kint C nC Average internal strength wavg-int C wint C nC Internal Internal edge density δint C kint C nC(nC−1) Internal weight density δint w,C wint C ¯ wnC(nC−1) External degree kext C P i∈C,j /∈C Aij External strength wext C P i∈C,j /∈C Wij Average external degree kavg-ext C kext C nC Average external strength wavg-ext C wext C nC External External edge density δext C kext C nC(n−nC) External weight density δext w,C wext C ¯ wnC(n−nC) Total degree kC P i∈C,j Aij Total strength wC P i∈C,j Wij Average degree kavg C kC nC Average strength wavg C wC nC Total Conductance CC kext C kC Weighted conductance Cw,C wext C wC TABLE II Basic community variables, for unweighted and weighted networks. A and W are the adjacency and the weight matrix, respectively, nC the number of vertices of the community, n the total number of vertices of the graph, ¯w the average weight of the network edges.
+
 - _Total degree_ , or _volume_ , _kC_ . The sum of the degrees of the vertices of _C_ . Naturally, _kC_ = _kC_<sup>_int_</sup> + _kC_<sup>_ext_.</sup> In matrix form, _kC_ =<sup>�</sup> _i∈C,j_<sup>_Aij_.</sup> 
 
 - _Average degree kC_<sup>_avg_.Averagedegreeofverticesof</sup> _C_ : _kC_<sup>_avg_</sup> = _kC/nC_ . 
 
 - _Conductance CC_ . The ratio between the external degree and the total degree of _C_ : 
 
-[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/Community_detection_in_networks_-_A_user_guide.pdf-0005-04.png]
+[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/hal-0005-04.png]
 
 <!-- Start of picture text -->
 C<br>CC = kext . (3)<br>kC<br><!-- End of picture text -->
@@ -159,13 +162,13 @@ Figure 4 shows how scholars usually envision community structure. The network ha
 
 vertices belong to their communities with equal strength, or _fuzzy_ , when the strength of their membership can be different in different clusters<sup>4</sup> . 
 
-[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/Community_detection_in_networks_-_A_user_guide.pdf-0005-09.png]
+[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/hal-0005-09.png]
 
 FIG. 4 Classic view of community structure. Schematic picture of a network with three communities. 
 
 The oldest definitions of community-like objects were proposed by social network analysts and focused on the internal cohesion among vertices of a subgraph (Moody and White, 2003; Scott, 2000; Wasserman and Faust, 
 
-[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/Community_detection_in_networks_-_A_user_guide.pdf-0005-12.png]
+[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/hal-0005-12.png]
 
 FIG. 5 Overlapping communities. A network is divided in four communities, enclosed by the dashed contours. Three of them share boundary vertices, indicated by the blue dots. 
 
@@ -185,7 +188,7 @@ A drawback of these definitions is that one separates the subgraph at study from
 
 more strongly attached to the vertices of _C_ than to the vertices of any other subgraph. This concept, proposed by Hu et al. (Hu _et al._ , 2008), is more in line (though not entirely) with the modern idea of community that we discuss in the following section. It has generated two alternative definitions of strong and weak community. A subgraph _C_ is a strong community if the internal degree of any vertex within _C_ exceeds the internal degree of the vertex within any other subgraph, i. e., the number of edges joining the vertex to those of the subgraph; likewise, a community is weak if its internal degree exceeds the (total) internal degree of its vertices within every other community. A strong (weak) community `a la Radicchi et al. is a strong (weak) community also in the sense of Hu et al.. The opposite is not true, in general (Fig. 6). In particular, a subgraph can be a strong community in the sense of Hu et al. even though all of its vertices have internal degree smaller than their respective external degree. 
 
-[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/Community_detection_in_networks_-_A_user_guide.pdf-0006-08.png]
+[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/hal-0006-08.png]
 
 FIG. 6 Strong and weak communities. The four subgraphs enclosed in the contours are weak communities according to the definitions of Radicchi et al. (Radicchi _et al._ , 2004) and Hu et al. (Hu _et al._ , 2008). They are also strong communities according to Hu et al., as the internal degree of each vertex exceeds the number of edges joining the vertex with the vertices of every other subgraph. However, three of the subgraphs are not strong communities according to Radicchi et al., as some vertices (indicated in blue) have external degree larger than their internal degree (the internal and external edges of these vertices are coloured in yellow and magenta, respectively). 
 
@@ -209,7 +212,7 @@ Now we can see why the former definitions of strong and weak community (Hu _et a
 
 > 7 Since we are comparing average probabilities, which come with a standard error, the definition of weak community should not rely on the simple numeric inequality between the averages, but on the statistical significance of their difference. Significance will be discussed in Section IV.I. 
 
-[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/Community_detection_in_networks_-_A_user_guide.pdf-0007-10.png]
+[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/hal-0007-10.png]
 
 <!-- Start of picture text -->
 A B<br>po<br>pin<br>pin<br>po<br><!-- End of picture text -->
@@ -222,11 +225,11 @@ How can we compute the edge probabilities between vertices? This is still an ill
 
 > 8 The number of possible community neighbours should actually be _nA −_ 1, but for simplicity one allows for the formation of selfedges, from a vertex to itself. Results obtained with and without self-edges are basically undistinguishable, when community sizes are much larger than one. We shall stick to this setup throughout the paper. 
 
-[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/Community_detection_in_networks_-_A_user_guide.pdf-0008-01.png]
+[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/hal-0008-01.png]
 
-[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/Community_detection_in_networks_-_A_user_guide.pdf-0008-02.png]
+[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/hal-0008-02.png]
 
-[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/Community_detection_in_networks_-_A_user_guide.pdf-0008-03.png]
+[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/hal-0008-03.png]
 
 <!-- Start of picture text -->
 (a) Community structure (b) Disassortative structure<br>(c) Core-periphery structure (d) Random graph<br><!-- End of picture text -->
@@ -267,7 +270,7 @@ The principle underneath stochastic block models (Section II.C) has inspired man
 
 > 12 Graph partitioning means dividing a graph in subgraphs, such to minimise the number of edges joining the subgraphs to each other. It is related to community detection, as it aims at finding the minimum separation between the parts. However, it usually does not consider how cohesive the parts are (number or density of internal edges), except when special measures are used, like conductance [Eq. (3)]. 
 
-[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/Community_detection_in_networks_-_A_user_guide.pdf-0010-01.png]
+[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/hal-0010-01.png]
 
 FIG. 9 Benchmark of Girvan and Newman. The three networks correspond to realisations of the model for _⟨kout⟩_ = 1 (a), _⟨kout⟩_ = 5 (b) and _⟨kout⟩_ = 8 (c). In (c) the four groups are hardly distinguishable by eye and methods fail to assign many vertices to their groups. Reprinted figure with permission from Ref. (Guimer`a and Amaral, 2005). _⃝_ c 2005, by the Nature Publishing Group. 
 
@@ -279,7 +282,7 @@ Performance plots of clustering algorithms typically have, on the horizontal axi
 
 The benchmark by Girvan and Newman, however, is not a good proxy of real networks with community structure. For one thing, all vertices have equal degree, whereas the degree distribution of real networks is usually highly heterogeneous (Albert _et al._ , 1999). In addition, most clustering techniques find skewed distributions of community sizes (Clauset _et al._ , 2004; Danon _et al._ , 2007; Lancichinetti _et al._ , 2010; Newman, 2004a; Palla _et al._ , 2005; Radicchi _et al._ , 2004). For this reason, Lancichinetti, Fortunato and Radicchi proposed the _LFR benchmark_ , having power-law distributions of degree and community size (Lancichinetti _et al._ , 2008) (Fig. 10). 
 
-[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/Community_detection_in_networks_-_A_user_guide.pdf-0010-07.png]
+[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/hal-0010-07.png]
 
 FIG. 10 LFR benchmark. Vertex degree and community size are power-law distributed, to account for the heterogeneity observed in real networks with community structure. 
 
@@ -313,7 +316,7 @@ In Section II.C we have shown why random graphs cannot have a meaningful group s
 
 > 18 Here we refer to random graphs where the edge probabilities do not depend on their membership in groups. Examples are Erd˝os and R´enyi random graphs, the configuration model, etc.. 
 
-[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/Community_detection_in_networks_-_A_user_guide.pdf-0012-01.png]
+[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/hal-0012-01.png]
 
 <!-- Start of picture text -->
 (a) Grow / Shrink<br>t=0 t=τ/4 t=τ/2 t=3τ/4 t=τ<br>(b) Merge / Split<br>t=0 t=τ/2 t=τ<br>(c) Mixed<br>t=0 t=τ/4 t=τ/2 t=3τ/4 t=τ<br><!-- End of picture text -->
@@ -332,14 +335,14 @@ Most similarity measures can be divided in three categories: measures based on _
 
 Pair counting means computing the number of pairs of vertices which are classified in the same (different) clusters in the two partitions. Let _a_ 11 indicate the number of pairs of vertices which are in the same community in both partitions, _a_ 01 ( _a_ 10) the number of pairs of elements which are in the same community in _X_ ( _Y_ ) and in different communities in _Y_ ( _X_ ) and _a_ 00 the number of pairs of vertices that are in different communities in both partitions. Several measures can be defined by combining the above numbers in various ways. A famous example is the _Rand index_ (Rand, 1971) 
 
-[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/Community_detection_in_networks_-_A_user_guide.pdf-0012-09.png]
+[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/hal-0012-09.png]
 
 <!-- Start of picture text -->
 a 11 +  a 00<br>R ( X , Y ) = , (4)<br>a 11 +  a 01 +  a 10 +  a 00<br><!-- End of picture text -->
 
 which is the ratio of the number of vertex pairs correctly classified in both partitions (i. e. either in the same or in different clusters), by the total number of pairs. Another notable option is the _Jaccard index_ (Ben-Hur _et al._ , 2001), 
 
-[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/Community_detection_in_networks_-_A_user_guide.pdf-0012-11.png]
+[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/hal-0012-11.png]
 
 <!-- Start of picture text -->
 a 11<br>J ( X , Y ) = , (5)<br>a 11 +  a 01 +  a 10<br><!-- End of picture text -->
@@ -348,16 +351,13 @@ which is the ratio of the number of vertex pairs classified in the same cluster 
 
 If we denote with _XC_ and _YC_ the sets of vertex pairs with are members of the same community in partitions _X_ and _Y_ , respectively, the Jaccard index is just the ratio between the intersection and the union of _XC_ and _YC_ . Such concept can be used as well to determine the similarity between two clusters _A_ and _B_ 
 
-[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/Community_detection_in_networks_-_A_user_guide.pdf-0012-14.png]
-
-<!-- Start of picture text -->
-JAB = |A � B| (6)<br>|A � B| .<br><!-- End of picture text -->
+[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/hal-0012-14.png]
 
 The score _JAB_ is also called Jaccard index and is the most general definition of the score, for any two sets _A_ and _B_ (Jaccard, 1901). Measuring the similarity between communities is very important to determine, given different partitions, which cluster of a partition corresponds to which cluster(s) of the other(s). For instance, the cluster _Yj_ of _Y_ corresponding to cluster _Xi_ of _Y_ is the one maximising the similarity between _Xi_ and _Yj_ , e. g., _JXiYj_ . This strategy is also used to track down the evolution of communities in temporal networks (Lancichinetti and Fortunato, 2012; Palla _et al._ , 2007). 
 
 The Rand and the Jaccard indices, as defined in Eqs. (5) and (6), have the disturbing feature that they do not take values in the entire range [0 _,_ 1]. For this reason, 
 
-[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/Community_detection_in_networks_-_A_user_guide.pdf-0013-01.png]
+[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/hal-0013-01.png]
 
 <!-- Start of picture text -->
 C C' C''<br><!-- End of picture text -->
@@ -368,7 +368,7 @@ adjusted versions of both indices exist, in that a baseline is introduced, yield
 
 A better option is to use _standardised indices_ (Brennan and Light, 1974): for a given score _Si_ the value of the null model term _µi_ is computed along with its standard deviation _σi_ over many different randomisations of the partitions _X_ and _Y_ . By computing the _z_ -score 
 
-[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/Community_detection_in_networks_-_A_user_guide.pdf-0013-05.png]
+[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/hal-0013-05.png]
 
 <!-- Start of picture text -->
 zi = Si − µi , (7)<br>σi<br><!-- End of picture text -->
@@ -379,7 +379,7 @@ tistically equivalent. Since the actual values _Si_ of these indices differ for 
 
 Cluster matching aims at establishing a correspondence between pairs of clusters of different partitions based on the size of their overlap. A popular measure is the _fraction of correctly detected vertices_ , introduced by Girvan and Newman (Girvan and Newman, 2002). A vertex is correctly classified if it is in the same cluster as at least half of the other vertices in its cluster in the planted partition. If the detected partition has clusters given by the merger of two or more groups of the planted partition, all vertices of those clusters are considered incorrectly classified. The number of correctly classified vertices is then divided by the number _n_ of vertices of the graph, yielding a number between 0 and 1. The recipe to label vertices as correctly or incorrectly classified is somewhat arbitrary. The fraction of correctly detected vertices is similar to 
 
-[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/Community_detection_in_networks_-_A_user_guide.pdf-0013-09.png]
+[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/hal-0013-09.png]
 
 <!-- Start of picture text -->
 H ( X , Y ) = n 1 � nkk′, (8)<br>k ′ =match( k )<br><!-- End of picture text -->
@@ -390,7 +390,7 @@ flected in a lower similarity score.
 
 Similarity can be also estimated by computing, given a partition, the additional amount of information that one needs to have to infer the other partition. If partitions are similar, little information is needed to go from one to the other. Such extra information can be used as a measure of dissimilarity. To evaluate the Shannon information content (Mackay, 2003) of a partition, we start from the community assignments _{xi}_ and _{yi}_ , where _xi_ and _yi_ indicate the cluster labels of vertex _i_ in partition _X_ and _Y_ , respectively. The labels _x_ and _y_ are the values of two random variables _X_ and _Y_ , with joint distribution _P_ ( _x, y_ ) = _P_ ( _X_ = _x, Y_ = _y_ ) = _nxy/n_ , so that _P_ ( _x_ ) = _P_ ( _X_ = _x_ ) = _n_<sup>_X_</sup> _x_<sup>_/n_and</sup><sup>_P_(</sup><sup>_y_)=</sup><sup>_P_(</sup><sup>_Y_=</sup> _y_ ) = _n_<sup>_Y_</sup> _y_<sup>_/n_.</sup> The _mutual information I_ ( _X, Y_ ) of two random variables is _I_ ( _X, Y_ ) = _H_ ( _X_ ) _− H_ ( _X|Y_ ), where _H_ ( _X_ ) = _−_<sup>�</sup> _x_<sup>_P_(</sup><sup>_x_) log</sup><sup>_P_(</sup><sup>_x_)istheShannonentropyof</sup> _X_ and _H_ ( _X|Y_ ) = _−_<sup>�</sup> _x,y_<sup>_P_(</sup><sup>_x, y_) log</sup><sup>_P_(</sup><sup>_x|y_) is the condi-</sup> tional entropy of _X_ given _Y_ . The mutual information is not ideal as a similarity measure: for a given partition _X_ , all partitions derived from _X_ by splitting (some of) its clusters would all have the same mutual information with _X_ , even though they could be very different from each other. In this case the mutual information equals the entropy _H_ ( _X_ ), because the conditional entropy is zero. It is then necessary to introduce an explicit dependence on the other partition, that persists even in those special cases. This has been achieved by introducing the _normalized mutual information_ (NMI), obtained by dividing the mutual information by the arithmetic average<sup>19</sup> of the entropies of _X_ and _Y_ (Fred and Jain, 2003) 
 
-[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/Community_detection_in_networks_-_A_user_guide.pdf-0014-03.png]
+[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/hal-0014-03.png]
 
 <!-- Start of picture text -->
 2 I ( X, Y )<br>Inorm ( X , Y ) = (9)<br>H ( X ) +  H ( Y  ) .<br><!-- End of picture text -->
@@ -399,7 +399,7 @@ The NMI equals 1 if and only if the partitions are identical, whereas it has an 
 
 A more promising measure, proposed by Meil˘a (Meil˘a, 2007) is the _variation of information_ (VI) 
 
-[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/Community_detection_in_networks_-_A_user_guide.pdf-0014-06.png]
+[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/hal-0014-06.png]
 
 <!-- Start of picture text -->
 V  ( X , Y ) =  H ( X|Y  ) +  H ( Y |X ) . (10)<br><!-- End of picture text -->
@@ -412,14 +412,14 @@ and triangle inequality). It is a local measure: the VI of partitions differing 
 
 So far we discussed of comparing partitions. What about covers? Extensions of the measures we have presented to the case of overlapping communities are usually not straightforward. The _Omega index_ (Collins and Dent, 1988) is an extension of the Adjusted Rand index (Hubert and Arabie, 1985). Let _X_ and _Y_ be covers of the same graph to be compared. We denote with _ajj_ the number of pairs of vertices occurring together in exactly _j_ communities in both covers. It is a natural generalisation of the variables _a_ 00 and _a_ 11 we have seen above, where _j_ can also be larger than 1 since a pair of vertices can now belong simultaneously to multiple communities. The variable 
 
-[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/Community_detection_in_networks_-_A_user_guide.pdf-0014-11.png]
+[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/hal-0014-11.png]
 
 <!-- Start of picture text -->
 2<br>o ( X , Y ) = � ajj (11)<br>n ( n − 1)<br>j<br><!-- End of picture text -->
 
 is the fraction of pairs of vertices belonging to the same number of communities in both covers (including the case _j_ = 0, which refers to the pairs not being in any community together). The Omega index is defined as 
 
-[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/Community_detection_in_networks_-_A_user_guide.pdf-0014-13.png]
+[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/hal-0014-13.png]
 
 <!-- Start of picture text -->
 Ω( X , Y ) = o ( X , Y )  − oe ( X , Y ) , (12)<br>1  − oe ( X , Y )<br><!-- End of picture text -->
@@ -442,7 +442,7 @@ One should keep in mind that the choice of one similarity index or another is a 
 
 by Lancichinetti, Fortunato and Kert´esz (Lancichinetti _et al._ , 2009) (left diagram) and with the Omega index [Eq. (12)] (right diagram). From the left plot one would think that Ganxis clearly outperforms LinkCommunities, whereas from the right plot Ganxis still prevails for _µ_ until about 0 _._ 5 (though the curves are closer to each other than in the NMI plot) and LinkCommunities is better for larger values of _µ_ . 
 
-[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/Community_detection_in_networks_-_A_user_guide.pdf-0015-08.png]
+[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/hal-0015-08.png]
 
 <!-- Start of picture text -->
 1.0 1.0<br>Ganxis<br>0.8 0.8 LinkCommunities<br>0.6 0.6<br>0.4 0.4<br>0.2 0.2<br>0.0 0.0<br>0.2 0.4 0.6 0.8 0.2 0.4 0.6 0.8<br>Mixing parameter µ Mixing parameter µ<br>NMI<br>Omega<br><!-- End of picture text -->
@@ -461,12 +461,12 @@ the edge probability: _pin_ for pairs of vertices in the same group and _pout_ f
 
 In principle, dealing with the issue of detectability involves examining all conceivable clustering techniques, which is clearly impossible. Fortunately, it is not necessary, because we know what model has generated the communities of the graphs we are considering. The most effective technique to infer the groups is then fitting the stochastic block model on the data ( _a posteriori block modelling_ ). This can be done via the maximum likelihood method (Gelman _et al._ , 2014). In recent work (Decelle _et al._ , 2011), Decelle et al. have shown that, in the limit of infinite graph size, the partition obtained this way is correlated with the planted partition whenever 
 
-[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/Community_detection_in_networks_-_A_user_guide.pdf-0016-03.png]
+[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/hal-0016-03.png]
 
 <!-- Start of picture text -->
 ⟨kin⟩− ⟨kout⟩ � ⟨kin⟩ +  ⟨kout⟩, (13)<br>q − 1 ><br><!-- End of picture text -->
 
-[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/Community_detection_in_networks_-_A_user_guide.pdf-0016-04.png]
+[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/hal-0016-04.png]
 
 <!-- Start of picture text -->
 1.00<br>0.75<br>Louvain<br>0.50 OSLOM<br>Infomap<br>0.25<br>0.00<br>0 2 4 6 8 10 12 14<br>Average external degree  < kout ><br>detected vertices<br>Fraction of correctly<br><!-- End of picture text -->
@@ -475,10 +475,7 @@ FIG. 14 Detectability of communities. Performances of three popular algorithms o
 
 which implies 
 
-[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/Community_detection_in_networks_-_A_user_guide.pdf-0016-07.png]
-
-<!-- Start of picture text -->
-⟨kin⟩ > ⟨kout⟩ 1 + 1 + 4 q⟨kout⟩ . (14)<br>q − 1 + 2 1 � � q − 1 �<br><!-- End of picture text -->
+[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/hal-0016-07.png]
 
 So, given a value of _⟨kout⟩_ , when _⟨kin⟩_ is in the range � _<u>⟨kqout−</u>_ 1 _<u>⟩</u>_<sup>_,_</sup><sup>_<u>⟨k</u>_</sup> _q_<sup>_out_</sup> _−_ 1<sup>_<u>⟩</u>_+</sup><sup><u>1</u></sup> 2 �1 + ~~�~~ 1 +<sup>4</sup><sup>_<u>q</u>_</sup> _q_<sup>_<u>⟨k</u>_</sup> _−_<sup>_out_</sup> 1<sup>_<u>⟩</u>_</sup> <u>��</u> the probability _pc_ of classifying a vertex correctly is not larger than the probability 1 _/q_ of assigning the vertex to a randomly chosen group, although the groups are communities, according to the model. We stress that this result only holds when the graphs are sparse: if _pin_ and _pout_ remain non-zero in the large-n limit (dense graph), the classic detectability threshold _pin > pout_ is correct. 
 
@@ -504,7 +501,7 @@ In Fig. 15 we show the most popular of such benchmark graphs, Zachary karate clu
 
 Most algorithms of community detection have been tested on this network, as well as others, e. g., the American college football network (Evans, 2010; Girvan and Newman, 2002) or Lusseau’s network of bottlenose dolphins (Lusseau, 2003). The idea is that the method doing the best job at recovering groups with identical annotations would also be the most reliable in applications. 
 
-[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/Community_detection_in_networks_-_A_user_guide.pdf-0017-08.png]
+[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/hal-0017-08.png]
 
 <!-- Start of picture text -->
 23 10<br>16<br>13<br>20<br>19 31 4<br>14<br>15 34 22<br>5<br>21 9 2 6<br>33 3 1 17<br>27 29 7<br>30 11<br>24 28 32 18 12<br>8<br>26<br>25<br><!-- End of picture text -->
@@ -515,7 +512,7 @@ Such idea, however, is based on a questionable principle, i. e., that the groups
 
 Indeed, for some small networks like Zachary’s karate club this seems to be the case. But for quite some time scholars could not test this hypothesis, due to the limited number of suitable data sets. Over the past few years this has finally become possible, due to the availability of several large network data sets with annotated vertices (Hric _et al._ , 2014; Yang and Leskovec, 2012a, 2013, 2014). It turns out that the alignment between the communities found by standard clustering algorithms and the annotated groups is not good, in general. In Fig. 16 we show the similarity between the topological partitions found by different methods and the annotated partitions, for several social, information and technological networks (Hric _et al._ , 2014). The heights of the vertical bars are the values of the normalised mutual information (NMI) (Lancichinetti _et al._ , 2009). Groups of contiguous bars represent the scores for a given data set. To the left of the vertical dashed line we see the results for classic benchmarks, like LFR graphs (Section III.A) (Lancichinetti _et al._ , 2008), Zachary karate club, etc., and the scores are generally good. But for the large data sets to the right of the line the scores are rather low, signalling a significant mismatch between topological and annotated communities. For Amazon co-purchasing network (Yang and Leskovec, 2012b), in which vertices are products and edges are set between products often purchased by the same customer(s), the similarity is quite a 
 
-[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/Community_detection_in_networks_-_A_user_guide.pdf-0018-01.png]
+[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/hal-0018-01.png]
 
 <!-- Start of picture text -->
 1.0<br>CD algorithms<br>CliquePerc<br>Conclude<br>0.8 Copra<br>Demon<br>Ganxis<br>GreedyCliqueExp<br>0.6 Infomap<br>InfomapSingle<br>LinkCommunities<br>Louvain<br>0.4 Oslom<br>0.2<br>0.0<br>lfr karate footballpolbooks polblogs dpd as-caida fb100 pgp anobii dblp amazon flickr orkutlj-backstromlj-mislove<br>NMI<br><!-- End of picture text -->
@@ -536,7 +533,7 @@ The right thing to do is using structure _along with_ the annotations, instead o
 
 tion very close to the searched optimum (Good _et al._ , 2010). The algorithm will return one (or some) of them, but the others are comparably good solutions. 
 
-[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/Community_detection_in_networks_-_A_user_guide.pdf-0019-01.png]
+[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/hal-0019-01.png]
 
 <!-- Start of picture text -->
 Metadata, T<br>Data, A<br><!-- End of picture text -->
@@ -559,7 +556,7 @@ A seemingly robust feature of communities in real networks is the heterogeneity 
 
 Another interesting question is how the quality of communities depends on their size. Leskovec et al. (Leskovec _et al._ , 2009) carried out a systematic analysis of clusters in many large networks, including traditional and on-line social networks, technological, information networks and web graphs. Instead of considering partitions, they focused on individual communities, which are derived by optimising conductance (Section II.A) around seed ver- 
 
-[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/Community_detection_in_networks_-_A_user_guide.pdf-0020-01.png]
+[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/hal-0020-01.png]
 
 <!-- Start of picture text -->
 Communication Internet Information<br>10-2 10-2 10-2<br>10-4 10-4 10-4<br>1010-6-8 Wiki TalkEmail 1010-6-8 AS-caidaAS-dimes 1010-6-8 web-GArxivAmazonweb-BS<br>10-10 100 101 102 103 104 105 100 101 102 103 104 100 101 102 103<br>Biological Social<br>Dmela Live J<br>10-1 YeastHuman 10-2 EpinionLast FM s<br>10-2 10-4 Slashdot<br>10-3 10-6<br>10-4 10-8<br>10-5100 101 102 10-10 100 101 102 103 104 105<br>Module Size s<br>P(s)<br>P(s)<br><!-- End of picture text -->
@@ -580,7 +577,7 @@ The main problem of working with NCPs is that they are based on extreme statisti
 
 > 24 If all vertices of a subgraph have mixing parameter equal to _µ_ , it can be easily shown that the conductance of the subgraph is exactly equal to _µ_ . 
 
-[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/Community_detection_in_networks_-_A_user_guide.pdf-0021-01.png]
+[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/hal-0021-01.png]
 
 FIG. 19 Core-periphery structure of real networks. (Left) Schematic shape of the network community profile (NCP), showing how the minimum conductance of subgraphs of size _k_ varies with _k_ . This pattern is very common in large social and information networks. The “best” communities in terms of conductance have a size of about 100 vertices (minimum of the curve), whereas communities of larger sizes have lower quality. The curve labeled _Rewired network_ is the NCP of a randomised version of the network, where edges are randomly rewired by keeping the degree distribution; the one labeled _Bag of whiskers_ gives the minimum conductance scores of communities composed of disconnected pieces. (Right) Scheme of the core-periphery structure in large social and information networks associated to the NCP above. Most vertices are in a central core, where large communities are blended together, whereas the best communities, which are rather small, are weakly connected to the core. Reprinted figure with permission from Ref. (Leskovec _et al._ , 2009). _⃝_ c 2009, by Taylor and Francis. 
 
@@ -590,15 +587,15 @@ That notwithstanding, we strongly encourage analyses like the one by Leskovec et
 
 Another approach to infer properties of clusters of real networks is using annotations. While we have shown that annotated clusters do not necessarily coincide with structural ones (Section III.D), general features can be still derived, provided they are consistently found across different data sets and annotations. A recent analysis by Yang and Leskovec has questioned the common picture of networks with overlapping communities (Yang and Leskovec, 2014). Scholars usually assume that clusters overlap at their boundaries, hence edge density should be larger in the non-overlapping parts (Fig. 5). Instead, by analysing the overlaps of annotated clusters in large social and information networks, Yang and Leskovec found that the probability that two vertices are connected is larger in the overlaps, and grows with the number of communities sharing that pair of vertices. In addition, _connector vertices_ , i. e., vertices with the largest number of neighbours within a community, are more likely to be found in the overlaps. These findings suggest that the overlaps may play an important role in the community structure of networks. In Fig. 20 we compare the conventional view with the one resulting from the analysis. The _Community-Affiliation Graph Model_ (AGM) (Yang and Leskovec, 2014) and the _Cluster Affiliation Model for Big Networks_ (BIGCLAM) (Yang and Leskovec, 2013) are clustering techniques based on generative models of networks featuring communities with dense overlaps. The models are based on the principle that vertices are more likely to be neighbours the more the communities sharing them, in line with the empirical finding of (Yang and Leskovec, 2014). 
 
-[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/Community_detection_in_networks_-_A_user_guide.pdf-0022-01.png]
+[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/hal-0022-01.png]
 
-[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/Community_detection_in_networks_-_A_user_guide.pdf-0022-02.png]
+[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/hal-0022-02.png]
 
-[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/Community_detection_in_networks_-_A_user_guide.pdf-0022-03.png]
+[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/hal-0022-03.png]
 
-[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/Community_detection_in_networks_-_A_user_guide.pdf-0022-04.png]
+[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/hal-0022-04.png]
 
-[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/Community_detection_in_networks_-_A_user_guide.pdf-0022-05.png]
+[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/hal-0022-05.png]
 
 <!-- Start of picture text -->
 (a) No overlaps (b) Sparse overlaps<br>(c) Dense overlaps (d) Adjacency matrix of (c)<br><!-- End of picture text -->
@@ -619,7 +616,7 @@ Among all the possible pre-detection inputs, the number _q_ of clusters plays a 
 
 We see that the accuracy improves considerably when _q_ is known. This is particularly striking in the case of modularity optimisation, which is known to have a limited resolution, preventing the method from identifying the correct scale of the communities, even when the latter are very pronounced (Fortunato and Barth´elemy, 2007; Good _et al._ , 2010) (Section IV.F). Knowing _q_ and con- 
 
-[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/Community_detection_in_networks_-_A_user_guide.pdf-0023-01.png]
+[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/hal-0023-01.png]
 
 <!-- Start of picture text -->
 1.0<br>0.8<br>0.6<br>0.4<br>Mod<br>Mod+q<br>0.2 APM<br>APM+q<br>0.0<br>0 1 2 3 4 5 6 7 8<br>Average external degree  < kout ><br>detected vertices<br>Fraction of correctly<br><!-- End of picture text -->
@@ -630,14 +627,14 @@ straining the optimisation of the measure to partitions with fixed _q_ , the pro
 
 But how do we know how many clusters there are? Here we briefly discuss some heuristic techniques, for statistically principled methods we defer the reader to Section IV.E. It has been recently shown that in the planted partition model _q_ can be correctly inferred all the way up to the detectability limit from the spectra of two matrices: the _non-backtracking matrix_ **B** (Krzakala _et al._ , 2013) and the _flow matrix_ **F** (Newman, 2013). They are 2 _m ×_ 2 _m_ matrices, where _m_ is the number of edges of the graph. Each edge is considered in both directions, yielding 2 _m_ directed edges and indicated with the notation _i → j_ , meaning that the edge goes from vertex _i_ to vertex _j_ . Their elements read 
 
-[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/Community_detection_in_networks_-_A_user_guide.pdf-0023-05.png]
+[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/hal-0023-05.png]
 
 <!-- Start of picture text -->
 Bi→j,r→s =  δis (1  − δjr ) (15)<br><!-- End of picture text -->
 
 and 
 
-[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/Community_detection_in_networks_-_A_user_guide.pdf-0023-07.png]
+[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/hal-0023-07.png]
 
 <!-- Start of picture text -->
 Fi→j,r→s = δis (1  − δjr ) . (16)<br>ki − 1<br><!-- End of picture text -->
@@ -680,7 +677,7 @@ A promising approach is combining the information of the different outputs into 
 
 # Consensus Matrix 
 
-[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/Community_detection_in_networks_-_A_user_guide.pdf-0024-12.png]
+[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/hal-0024-12.png]
 
 <!-- Start of picture text -->
 (I) Dij = 1<br>Dij = 3/4<br>Dij = 2/4<br>(II)<br>Dij = 1/4<br>(III)<br>(IV)<br><!-- End of picture text -->
@@ -735,7 +732,7 @@ To shed some light on the situation, we performed the following test. We took so
 
 with OSLOM (Lancichinetti _et al._ , 2011). We applied OSLOM on the original graphs and on their line graphs. The covers found on the line graphs were turned into covers of the vertices of _G_ , by replacing each vertex of _L_ ( _G_ ) with the pair of vertices of the corresponding edge of _G_ . 
 
-[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/Community_detection_in_networks_-_A_user_guide.pdf-0026-07.png]
+[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/hal-0026-07.png]
 
 FIG. 23 Comparison between edge communities and vertex communities. The diagram shows the similarity between the covers of annotated vertices of five social networks and the topological covers found by OSLOM on them (left bar of each pair) and on their line graphs (right bar). The networks represent FaceBook friendships between students of US universities (Traud _et al._ , 2012). There are several annotations for each student, we selected those which are more closely related to topological groups: year of study and dormitory. The similarity was computed by using the normalised mutual information (NMI), in the version for covers proposed by Lancichinetti, Fortunato and Kert´esz (Lancichinetti _et al._ , 2009). Vertex communities detected in the original graphs are overall better correlated with the annotated clusters than edge communities. 
 
@@ -747,17 +744,11 @@ Still we believe that our tests provide some evidence that edge clustering is no
 
 Statistical inference provides a powerful set of tools to tackle the problem of community detection. The standard approach is to fit a generative network model on the data (Ball _et al._ , 2011; Guimer`a and Sales-Pardo, 2009; Hastings, 2006; Karrer and Newman, 2011; Newman and Leicht, 2007; Peixoto, 2014). The stochastic block model (SBM) is by far the most used generative model of graphs with communities (see Section II.C and references therein). We have seen that it can describe other types of group structure, like disassortative and core-periphery structure (Fig. 8). The unnormalised maximum log-likelihood that a given partition _g_ in _q_ groups of the network _G_ is reproduced by the standard SBM reads (Karrer and Newman, 2011) 
 
-[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/Community_detection_in_networks_-_A_user_guide.pdf-0027-03.png]
-
-<!-- Start of picture text -->
-q<br>LS ( G|g ) = � ers  log , (17)<br>� nerrsns �<br>r,s =1<br><!-- End of picture text -->
+[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/hal-0027-03.png]
 
 where _ers_ is the number of edges running from group _r_ to group _s_ , _nr_ ( _ns_ ) the number of vertices in _r_ ( _s_ ) and the sum runs over all pairs of groups (including when _r_ = _s_ ). This version of the model, however, does not account for the degree heterogeneity of most real networks, so it does a poor job at describing the group structure of many of them. Therefore, Karrer and Newman proposed the _degree-corrected stochastic block model_ (DCSBM) (Karrer and Newman, 2011), in which the degrees of the vertices are kept constant, on average, via the introduction of additional suitable parameters<sup>33</sup> . The unnormalised maximum log-likelihood for the DCSBM is 
 
-[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/Community_detection_in_networks_-_A_user_guide.pdf-0027-05.png]
-
-<!-- Start of picture text -->
-q<br>LDC ( G|g ) = � ers  log , (18)<br>� eerrses �<br>r,s =1<br><!-- End of picture text -->
+[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/hal-0027-05.png]
 
 where _er_ ( _es_ ) is the sum of the degrees of the vertices in _r_ ( _s_ ). 
 
@@ -779,7 +770,7 @@ Optimisation techniques have received the greatest attention in the literature. 
 
 The most popular quality function is the _modularity_ by Newman and Girvan (Newman and Girvan, 2004). It estimates the quality of a partition of the network in communities. The general expression of modularity is 
 
-[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/Community_detection_in_networks_-_A_user_guide.pdf-0027-16.png]
+[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/hal-0027-16.png]
 
 <!-- Start of picture text -->
 1<br>Q  = 2 m � ( Aij − Pij )  δ ( Ci, Cj ) , (19)<br>ij<br><!-- End of picture text -->
@@ -788,19 +779,13 @@ where _m_ is the number of edges of the network, the sum runs over all pairs of 
 
 The concept was inspired by the idea that by randomising the network structure communities are destroyed, so the comparison between the actual structure and its randomisation reveals how non-random the group structure is. A standard choice is _Pij_ = _kikj/_ 2 _m_ , _ki_ and _kj_ being the degrees of _i_ and _j_ , and corresponds to the expected number of edges joining vertices _i_ and _j_ if the edges of the network were rewired such to preserve the degree of all vertices, on average. This yields the classic form of modularity 
 
-[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/Community_detection_in_networks_-_A_user_guide.pdf-0028-02.png]
-
-<!-- Start of picture text -->
-1<br>Q  = 2 m � � Aij − k 2 i m kj � δ ( Ci, Cj ) . (20)<br>ij<br><!-- End of picture text -->
+[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/hal-0028-02.png]
 
 Other choices of the null model term allow us to incorporate specific features of network structure, like bipartiteness (Barber, 2007), correlations (MacMahon and Garlaschelli, 2015), signed edges (Traag and Bruggeman, 2009), space embeddedness (Expert _et al._ , 2011), etc.. The extension of Eq. (20) and of its variants to the case of weighted networks is straightforward (Newman, 2004). For simplicity we focus on unweighted graphs here, but the issues we discuss are general. 
 
 Because of the delta, the only contributions to the sum come from vertex pairs belonging to the same cluster, so we can group these contributions together and rewrite the sum over the vertex pairs as a sum over the clusters<sup>34</sup> 
 
-[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/Community_detection_in_networks_-_A_user_guide.pdf-0028-05.png]
-
-<!-- Start of picture text -->
-Q  = � C � lmC − � 2 kmC �2 � . (21)<br><!-- End of picture text -->
+[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/hal-0028-05.png]
 
 Here _lC_ the total number of edges joining vertices of community _C_ and _kC_ the sum of the degrees of the vertices of _C_ (Section II.A). The first term of each summand in Eq. (21) is the fraction of edges of the graph falling within community _C_ , whereas the second term is the expected fraction of edges that would fall inside _C_ if the graph were taken from the ensemble of random graphs preserving the degree of each vertex of the original network, on average. The difference in the summand would then indicate how “non-random” subgraph _C_ is. The larger the difference the more confident we can be that the placement of edges within _C_ is not random (Fig. 24). Large values of _Q_ are then supposed to indicate partitions with high quality. 
 
@@ -808,7 +793,7 @@ Modularity maximisation is NP-hard (Brandes _et al._ , 2008). Therefore one can 
 
 > 34 A partition quality function that can be formulated as a sum over the clusters is called _additive_ . 
 
-[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/Community_detection_in_networks_-_A_user_guide.pdf-0028-09.png]
+[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/hal-0028-09.png]
 
 FIG. 24 Modularity by Newman and Girvan. The network on the left has a visible community structure, with two clusters, whose vertices are highlighted in blue and red, respectively. Modularity measures how different the clusters of the partition are from the corresponding clusters of the ensemble of random graphs obtained by randomly joining the vertices, such to preserve their degrees, on average. The picture on the right shows the result of one such randomisation. The internal edges are coloured in blue and red. They are just a handful compared to the number of edges joining the same groups of vertices in the original network (blue and red lines in the left picture), while there are now many more edges running between the subgraphs (black lines): the randomisation has destroyed the community structure of the graph, as expected. The value of modularity for the bipartition on the left is expected to be large. 
 
@@ -818,7 +803,7 @@ However, it became quickly clear that the measure is not as good as it looks. Fo
 
 is indicated by the distance of _Qmax_ from the null model average _⟨Qrand⟩_ in units of the standard deviation _σQ_<sup>_rand_</sup> , i. e., by the _z_ -score 
 
-[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/Community_detection_in_networks_-_A_user_guide.pdf-0029-02.png]
+[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/hal-0029-02.png]
 
 <!-- Start of picture text -->
 z = Qmax − ⟨Qrand⟩ . (22)<br>σ rand<br>Q<br><!-- End of picture text -->
@@ -831,7 +816,7 @@ This is due to the fact that _Q_ has a preferential scale for the communities, d
 
 Many attempts have been made to mitigate the consequences of this disturbing feature. One approach consists in introducing a resolution parameter _γ_ into modularity’s formula (Arenas _et al._ , 2008b; Reichardt and Bornholdt, 2006). By tuning _γ_ it is possible to arbitrarily vary the resolution scale of the method, going from very large to 
 
-[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/Community_detection_in_networks_-_A_user_guide.pdf-0029-07.png]
+[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/hal-0029-07.png]
 
 FIG. 25 Resolution limit of modularity optimisation. The network in the figure is made of cliques of four vertices, arranged such to form a ring-like structure, with each clique joined to two other cliques by a single edge. The na¨ıve expectation is that modularity would reach its maximum for the partition whose communities are the cliques, which appears to be the natural partition of the network. However, it turns out that there are partitions with higher modularity, whose clusters are combinations of cliques, like the partition indicated by the dashed contours. 
 
@@ -849,7 +834,7 @@ Moreover, the modularity landscape is characterised by a larger than exponential
 
 > 36 Exponential in the number _n_ of graph vertices. 
 
-[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/Community_detection_in_networks_-_A_user_guide.pdf-0030-06.png]
+[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/hal-0030-06.png]
 
 <!-- Start of picture text -->
 N=1000, S     N=1000, B<br>N=5000, S     N=5000, B<br><!-- End of picture text -->
@@ -884,7 +869,7 @@ The first class of techniques consists in using random walk dynamics to estimate
 
 > 40 A related method is the _Markov Cluster Algorithm_ 
 
-[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/Community_detection_in_networks_-_A_user_guide.pdf-0032-01.png]
+[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/hal-0032-01.png]
 
 <!-- Start of picture text -->
 A B 01011 C 001 D<br>0110 01<br>0011 110<br>1111100 1100 10111 0000 11 011 111<br>1001 00<br>10000 11011 0100 100 101 111 0<br>111111 11010 1010 100<br>0111 111<br>10001 000<br>10110 010<br>00010 1100<br>1110 10<br>1111101 0010 10<br>10101 00<br>01010 1101<br>0000 011<br>10100 0010 11110 010 11 10 110<br>00011 111 0001 0 1011 011<br>10 0001 110 000<br>1111100 1100 0110 11011 10000 11011 0110 0011 10111 1001 0011 111 0000 11 01 101 100 101 01 0001 0 110 011 00 110 00 111 1011 10 111 0000 11 01 101 100 101 01 0001 0 110 011 00 110 00 111 1011 10<br>1001 0100 0111 10001 1110 0111 10001 0111 1110 0000 1110 10001 111 000 10 111 000 111 10 011 10 000 111 10 111 10 0010 10 011 010 111 000 10 111 000 111 10 011 10 000 111 10 111 10 0010 10 011 010<br>0111 1110 0111 1110 1111101 1110 0000 10100 0000 1110 10001 0111 011 10 000 111 0001 0 111 010 100 011 00 111 00 011 00 111 00 111 011 10 000 111 0001 0 111 010 100 011 00 111 00 011 00 111 00 111<br>0100 10110 11010 10111 1001 0100 1001 10111 1001 0100 1001 0100 110 111 110 1011 111 01 101 01 0001 0 110 111 00 011 110 111 1011 110 111 110 1011 111 01 101 01 0001 0 110 111 00 011 110 111 1011<br>0011 0100 0011 0110 11011 0110 0011 0100 1001 10111 0011 0100 10 111 000 10 000 111 0001 0 111 010 1010 010 1011 110 00 10 011 10 111 000 10 000 111 0001 0 111 010 1010 010 1011 110 00 10 011<br>0111 10001 1110 10001 0111 0100 10110 111111 10110 10101 11110<br>00011<br><!-- End of picture text -->
@@ -911,7 +896,7 @@ Spin dynamics (Baxter, 2007) are also regularly used in network clustering. The 
 
 nalising edges between vertices of different clusters, along with non-edges between vertices in the same cluster. This way, if the edge density within communities is appreciably larger than the edge density between communities, as it often happens, having equal spin values for vertices in the same cluster would considerably lower the energy of the configuration. On the other hand, to bring the energy further down the spins of vertices in different clusters should be different, as many such vertices would be disjoint from each other, and such non-edges would increase the energy of the system if the corresponding spin variables were equal. A general expression for the Hamiltonian along these lines is (Reichardt and Bornholdt, 2006) 
 
-[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/Community_detection_in_networks_-_A_user_guide.pdf-0033-06.png]
+[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/hal-0033-06.png]
 
 <!-- Start of picture text -->
 H ( {s} ) =  − �[ aijAij − bij (1  − Aij )] δ ( si, sj )  , (23)<br>ij<br><!-- End of picture text -->
@@ -920,14 +905,14 @@ where _Aij_ is the element of the adjacency matrix, _aij, bij ≥_ 0 are arbitra
 
 A popular model is obtained by setting _aij_ = 1 _− bij_ and _bij_ = _γPij_ , where _γ_ is a tunable parameter and _Pij_ a null model term, expressing the expected number of edges running between vertices _i_ and _j_ under a suitable randomisation of the graph structure. The resulting Hamiltonian is (Reichardt and Bornholdt, 2006) 
 
-[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/Community_detection_in_networks_-_A_user_guide.pdf-0033-09.png]
+[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/hal-0033-09.png]
 
 <!-- Start of picture text -->
 HRB ( {s} ) =  − �( Aij − γPij ) δ ( si, sj )  . (24)<br>ij<br><!-- End of picture text -->
 
 If _γ_ = 1 and _Pij_ = _kikj/_ 2 _m_ , _ki_ ( _kj_ ) being the degree of _i_ ( _j_ ) and _m_ the total number of graph edges, the Hamiltonian of Eq. (24) coincides with the modularity by Newman and Girvan [Eq. (20)], up to an irrelevant multiplicative constant. Consequently, modularity can be interpreted as the Hamiltonian of a spin glass as well. By setting _aij_ = 1 and _bij_ = _γ_ we obtain the _Absolute Potts Model_ (APM) (Ronhovde and Nussinov, 2010), whose Hamiltonian reads 
 
-[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/Community_detection_in_networks_-_A_user_guide.pdf-0033-11.png]
+[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/hal-0033-11.png]
 
 <!-- Start of picture text -->
 HAP M ( {s} ) =  − �[ Aij − γ (1  − Aij )] δ ( si, sj )  . (25)<br>ij<br><!-- End of picture text -->
@@ -956,7 +941,7 @@ Consensus clustering (Section IV.B) is a natural approach to find stable dynamic
 
 change is (typically) smooth. In order to have exactly _w_ frames, each of them has to be shifted by an interval _δt_ = ( _tm − t_ 0) _/w_ with respect to the previous one. So we obtain the windows [ _t_ 0 _, t_ 0 + ∆ _t_ ], [ _t_ 0 + _δt, t_ 0 + ∆ _t_ + _δt_ ], [ _t_ 0 +2 _δt, t_ 0 +∆ _t_ +2 _δt_ ], ..., [ _tm −_ ∆ _t, tm_ ]. The community structure of each snapshot can be found via any reliable static clustering technique. Next, the consensus partition from the clusterings of _r_ consecutive snapshots, with _r_ suitably chosen, is derived (Lancichinetti and Fortunato, 2012). Again, one could consider sliding windows: for instance, the first window could consist of the first _r_ snapshots, the second one by those from 2 to _r_ + 1, and so on until the interval spanned by the last _r_ snapshots. In Fig. 28 we show an application of this procedure on the citation network of papers published in journals of the American Physical Society (APS). 
 
-[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/Community_detection_in_networks_-_A_user_guide.pdf-0035-02.png]
+[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/hal-0035-02.png]
 
 <!-- Start of picture text -->
 Granular Packing<br>Noise  Materials<br>Self  Resonance<br>Organized  Neural Cell Semiflexible<br>Percolation  Criticality  Polymer<br>Random  Sandpiles Microrheology<br>Fractal  Prisoner's Dilemma Noise Resonance Induced Excitable Network Coherence System Cell Stochastic Oscillatory Spatially Diversity Correlated Neural Med■um , year: 2002.5<br>Elastic<br>Synchronization<br>Oscillators<br>Social Clustering<br>Community<br>Modularity<br>Complex Spreading<br>Percolation  Epidemics<br>Conductivity<br>Critical  Random Boolean<br>Threshold Fractal  Cellular Automaton<br>Aggregation  Small World Scale Free Feedback Noise<br>Growth  Delay Stochastic<br>Diffusion Coloring<br>Satisfiability Code<br>1970 - 1975 1980 - 1985 1990 - 1995 2000 - 2005 2007 - 2008<br><!-- End of picture text -->
@@ -977,7 +962,7 @@ In Fig. 29 (top left) we show the adjacency matrix of the random graph ´a la Er
 
 The lesson we learn from this example is that it is not sufficient to identify groups in the network, but one should also ask _how significant_ , or non-random, they are. Unfortunately, most clustering algorithms are not able to assess the significance of their results. If the groups are compatible with random fluctuations, they are not proper groups and should be disregarded. The lower the chance that they are generated by randomness, the more confident we can be that the blocks reflect some actual group structure. Naturally, this can be done only if one has a reliable _null model_ , describing how the structure of the network at study can be randomised and allowing us to estimate how likely it is that the candidate group structure is generated this way. The configuration model (Bollob´as, 1980; Molloy and Reed, 1995) is a popular null model in the literature. It generates all possible configurations preserving the number of vertices and edges of the network at study, and the degrees of its vertices. One may compute some variables of the origi- 
 
-[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/Community_detection_in_networks_-_A_user_guide.pdf-0036-01.png]
+[Gambar: paper/images/Community_detection_in_networks_-_A_user_guide/hal-0036-01.png]
 
 <!-- Start of picture text -->
 5000 5000<br>4000 4000<br>3000 3000<br>2000 2000<br>1000 1000<br>0 0<br>0 1000 2000 3000 4000 5000 0 1000 2000 3000 4000 5000<br>Vertex Vertex<br>5000 5000<br>4000 4000<br>3000 3000<br>2000 2000<br>1000 1000<br>0 0<br>0 1000 2000 3000 4000 5000 0 1000 2000 3000 4000 5000<br>Vertex Vertex<br>Vertex Vertex<br>Vertex Vertex<br><!-- End of picture text -->

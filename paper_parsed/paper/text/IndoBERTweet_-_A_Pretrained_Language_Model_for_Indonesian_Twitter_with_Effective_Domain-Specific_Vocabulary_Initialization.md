@@ -1,5 +1,5 @@
 ---
-sumber: paper/IndoBERTweet - A Pretrained Language Model for Indonesian Twitter with Effective Domain-Specific Vocabulary Initialization.pdf
+sumber: paper\IndoBERTweet - A Pretrained Language Model for Indonesian Twitter with Effective Domain-Specific Vocabulary Initialization.pdf
 doi: -
 ---
 
@@ -71,7 +71,7 @@ To initialize the domain-specific vocabulary, we use INDOBERT embeddings for the
 
 For the linear projection strategy (Method 3), we train 300d fastText embeddings (Bojanowski et al., 2017) over the tokenized Indonesian Twitter corpus. Following Poerner et al. (2020), we use the shared types (VIB _∩_ VIBT) to train a linear transformation from fastText embeddings EFT to INDOBERT embeddings EIB as follows: 
 
-[Gambar: paper/images/IndoBERTweet_-_A_Pretrained_Language_Model_for_Indonesian_Twitter_with_Effective_Domain-Specific_Vocabulary_Initialization/IndoBERTweet_-_A_Pretrained_Language_Model_for_Indonesian_Twitter_with_Effective_Domain-Specific_Vocabulary_Initialization.pdf-0002-19.png]
+[Gambar: paper/images/IndoBERTweet_-_A_Pretrained_Language_Model_for_Indone_40ba57/hal-0002-19.png]
 
 <!-- Start of picture text -->
 argmin � ∥ EFT( x )  W  − EIB( x ) ∥ 2 2<br>W<br>x∈ VIB ∩ VIBT<br><!-- End of picture text -->
@@ -91,7 +91,7 @@ Table 1: Summary of Indonesian Twitter datasets used in our experiments.
 
 (Method 4), we compute: 
 
-[Gambar: paper/images/IndoBERTweet_-_A_Pretrained_Language_Model_for_Indonesian_Twitter_with_Effective_Domain-Specific_Vocabulary_Initialization/IndoBERTweet_-_A_Pretrained_Language_Model_for_Indonesian_Twitter_with_Effective_Domain-Specific_Vocabulary_Initialization.pdf-0003-03.png]
+[Gambar: paper/images/IndoBERTweet_-_A_Pretrained_Language_Model_for_Indone_40ba57/hal-0003-03.png]
 
 <!-- Start of picture text -->
 1<br>EIBT( x ) = � EIB( y )<br>| TIB( x ) |<br>y∈ TIB( x )<br><!-- End of picture text -->
@@ -180,7 +180,7 @@ Lastly, we argue that the different tokenization settings between INDOBERTWEET a
 
 > 11https://spacy.io/ 
 
-[Gambar: paper/images/IndoBERTweet_-_A_Pretrained_Language_Model_for_Indonesian_Twitter_with_Effective_Domain-Specific_Vocabulary_Initialization/IndoBERTweet_-_A_Pretrained_Language_Model_for_Indonesian_Twitter_with_Effective_Domain-Specific_Vocabulary_Initialization.pdf-0005-08.png]
+[Gambar: paper/images/IndoBERTweet_-_A_Pretrained_Language_Model_for_Indone_40ba57/hal-0005-08.png]
 
 <!-- Start of picture text -->
 BERTweet (ours) IndoBERTweet<br>12500<br>10000<br>7500<br>5000<br>2500<br>0<br>1 2 3 4 5 6 7 8 9 10 >10<br>#subword of a new type (vocabulary)<br><!-- End of picture text -->
@@ -195,4 +195,21 @@ We present the first large-scale pretrained model for Indonesian Twitter. We exp
 
 ## **Acknowledgements** 
 
-We are grateful to the anonymous reviewers for their helpful feedback and suggestions. The first author is supported by the Australia Awards Scholarship (AAS), funded by the Department of Foreign Affairs and Trade (DFAT), Australia. This research was undertaken using the LIEF HPC-GPGPU Facility hosted at The University of Melbourne. This facility was established with the assistance of LIEF Grant LE170100200.
+We are grateful to the anonymous reviewers for their helpful feedback and suggestions. The first author is supported by the Australia Awards Scholarship (AAS), funded by the Department of Foreign Affairs and Trade (DFAT), Australia. This research was undertaken using the LIEF HPC-GPGPU Facility hosted at The University of Melbourne. This facility was established with the assistance of LIEF Grant LE170100200. 
+
+## **A Results with English BERTWEET** 
+
+|**Model**|**POS**|**Taggin**|**g**|**SemEval2017**|**SemEval2018**|**NE**|**R**|**Avg.**|
+|---|---|---|---|---|---|---|---|---|
+||**Ritter11**|**ARK**|**TB-v2**|**Sentiment an.**|**Irony det.**|**WNUT2016**|**WNUT2017**||
+|ROBERTA|88.6|91.0|93.4|70.8|71.6|45.5|49.9|72.9|
+|BERTWEET|**90.5**|**93.2**|94.8|**72.6**|**75.5**|**51.9**|**55.9**|**76.3**|
+|steps = 0|||||||||
+|ROBERTAw/|87.7|90.2|92.5|65.7|66.1|39.2|39.2|68.7|
+|BERTWEET<br>tokenizer|||||||||
+|ROBERTAw/ new|87.4|89.6|92.8|66.5|70.7|42.5|42.4|70.3|
+|tokenizer|||||||||
+|steps = 200K|||||||||
+|ROBERTAw/ new<br>tokenizer|90.1|90.9|**94.9**|72.1|73.3|47.2|50.0|74.1|
+
+Table 4: English Results (%) over the test sets. All data, metrics, and splits are based off the experiments of Nguyen et al. (2020). We re-ran all experiments and found slightly lower performance for some models as compared to BERTWEET. For evaluation, the POS tagging datasets (Ritter et al., 2011; Gimpel et al., 2011; Liu et al., 2018) use accuracy, SemEval2017 (Rosenthal et al., 2017) uses AvgRec, SemEval2018 (Van Hee et al., 2018) uses F1pos, and NER (Strauss et al., 2016; Derczynski et al., 2017) uses F1entity.

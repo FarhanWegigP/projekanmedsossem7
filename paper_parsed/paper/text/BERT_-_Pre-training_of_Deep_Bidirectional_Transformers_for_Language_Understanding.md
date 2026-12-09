@@ -1,5 +1,5 @@
 ---
-sumber: paper/BERT - Pre-training of Deep Bidirectional Transformers for Language Understanding.pdf
+sumber: paper\BERT - Pre-training of Deep Bidirectional Transformers for Language Understanding.pdf
 doi: -
 ---
 
@@ -51,7 +51,7 @@ As with the feature-based approaches, the first works in this direction only pre
 
 More recently, sentence or document encoders which produce contextual token representations have been pre-trained from unlabeled text and fine-tuned for a supervised downstream task (Dai and Le, 2015; Howard and Ruder, 2018; Radford et al., 2018). The advantage of these approaches is that few parameters need to be learned from scratch. At least partly due to this advantage, OpenAI GPT (Radford et al., 2018) achieved previously state-of-the-art results on many sentencelevel tasks from the GLUE benchmark (Wang et al., 2018a). Left-to-right language model- 
 
-[Gambar: paper/images/BERT_-_Pre-training_of_Deep_Bidirectional_Transformers_for_Language_Understanding/BERT_-_Pre-training_of_Deep_Bidirectional_Transformers_for_Language_Understanding.pdf-0003-00.png]
+[Gambar: paper/images/BERT_-_Pre-training_of_Deep_Bidirectional_Transformer_b0a4c4/hal-0003-00.png]
 
 <!-- Start of picture text -->
 NSP Mask LM Mask LM MNLI NER SQuAD Start/End Span<br>C T1 ... TN T[SEP] T1’ ... TM’ C T1 ... TN T[SEP] T1’ ... TM’<br>BERT BERT BERT<br>E[CLS] E1 ... EN  E[SEP] E1’ ... EM’ E[CLS] E1 ... EN  E[SEP] E1’ ... EM’<br>[CLS] Tok 1 ... Tok N  [SEP] Tok 1 ... TokM [CLS] Tok 1 ... Tok N  [SEP] Tok 1 ... TokM<br>Masked Sentence A Masked Sentence B Question Paragraph<br>Unlabeled Sentence A and B Pair  Question Answer Pair<br>Pre-training Fine-Tuning<br><!-- End of picture text -->
@@ -114,7 +114,7 @@ Many important downstream tasks such as Question Answering (QA) and Natural Lang
 
 > 6The vector _C_ is not a meaningful sentence representation without fine-tuning, since it was trained with NSP. 
 
-[Gambar: paper/images/BERT_-_Pre-training_of_Deep_Bidirectional_Transformers_for_Language_Understanding/BERT_-_Pre-training_of_Deep_Bidirectional_Transformers_for_Language_Understanding.pdf-0005-00.png]
+[Gambar: paper/images/BERT_-_Pre-training_of_Deep_Bidirectional_Transformer_b0a4c4/hal-0005-00.png]
 
 <!-- Start of picture text -->
 Input [CLS] my dog is cute [SEP] he likes play ##ing [SEP]<br>Token<br>Embeddings E[CLS] Emy Edog Eis Ecute E[SEP] Ehe Elikes Eplay E##ing E[SEP]<br>Segment<br>Embeddings EA EA EA EA EA EA EB EB EB EB EB<br>Position<br>Embeddings E0 E1 E2 E3 E4 E5 E6 E7 E8 E9 E10<br><!-- End of picture text -->
@@ -337,4 +337,190 @@ Results are presented in Table 7. BERTLARGE performs competitively with state-of
 
 Table 6: Ablation over BERT model size. #L = the number of layers; #H = hidden size; #A = number of attention heads. “LM (ppl)” is the masked LM perplexity of held-out training data. 
 
-Recent empirical improvements due to transfer learning with language models have demonstrated that rich, unsupervised pre-training is an integral part of many language understanding systems. In particular, these results enable even low-resource tasks to benefit from deep unidirectional architectures. Our major contribution is further generalizing these findings to deep _bidirectional_ architectures, allowing the same pre-trained model to successfully tackle a broad set of NLP tasks.
+Recent empirical improvements due to transfer learning with language models have demonstrated that rich, unsupervised pre-training is an integral part of many language understanding systems. In particular, these results enable even low-resource tasks to benefit from deep unidirectional architectures. Our major contribution is further generalizing these findings to deep _bidirectional_ architectures, allowing the same pre-trained model to successfully tackle a broad set of NLP tasks. 
+
+## **Appendix for “BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding”** 
+
+We organize the appendix into three sections: 
+
+- Additional implementation details for BERT are presented in Appendix A; 
+
+- Additional details for our experiments are presented in Appendix B; and 
+
+- Additional ablation studies are presented in Appendix C. 
+
+We present additional ablation studies for BERT including: 
+
+- Effect of Number of Training Steps; and 
+
+- Ablation for Different Masking Procedures. 
+
+## **A Additional Details for BERT** 
+
+### **A.1 Illustration of the Pre-training Tasks** 
+
+We provide examples of the pre-training tasks in the following. 
+
+**Masked LM and the Masking Procedure** Assuming the unlabeled sentence is my dog is hairy, and during the random masking procedure we chose the 4-th token (which corresponding to hairy), our masking procedure can be further illustrated by 
+
+- 80% of the time: Replace the word with the [MASK] token, e.g., my dog is hairy _→_ my dog is [MASK] 
+
+- 10% of the time: Replace the word with a random word, e.g., my dog is hairy _→_ my dog is apple 
+
+- 10% of the time: Keep the word unchanged, e.g., my dog is hairy _→_ my dog is hairy. The purpose of this is to bias the representation towards the actual observed word. 
+
+The advantage of this procedure is that the Transformer encoder does not know which words it will be asked to predict or which have been replaced by random words, so it is forced to keep a distributional contextual representation of _every_ input token. Additionally, because random replacement only occurs for 1.5% of all tokens (i.e., 10% of 15%), this does not seem to harm the model’s language understanding capability. In Section C.2, we evaluate the impact this procedure. 
+
+Compared to standard langauge model training, the masked LM only make predictions on 15% of tokens in each batch, which suggests that more pre-training steps may be required for the model 
+
+[Gambar: paper/images/BERT_-_Pre-training_of_Deep_Bidirectional_Transformer_b0a4c4/hal-0013-00.png]
+
+<!-- Start of picture text -->
+BERT (Ours) OpenAI GPT ELMo<br> T1 T2 ... TN  T1 T2 ...  TN  T1 T2 ...  TN<br>Trm Trm ... Trm Trm Trm ... Trm<br>Lstm Lstm ... Lstm Lstm Lstm ... Lstm<br>Trm Trm ... Trm Trm Trm ... Trm<br>Lstm Lstm ... Lstm Lstm Lstm ... Lstm<br> E1 E2 ...  EN  E1 E2 ...  EN  E1 E2 ...  EN<br><!-- End of picture text -->
+
+Figure 3: Differences in pre-training model architectures. BERT uses a bidirectional Transformer. OpenAI GPT uses a left-to-right Transformer. ELMo uses the concatenation of independently trained left-to-right and right-toleft LSTMs to generate features for downstream tasks. Among the three, only BERT representations are jointly conditioned on both left and right context in all layers. In addition to the architecture differences, BERT and OpenAI GPT are fine-tuning approaches, while ELMo is a feature-based approach. 
+
+to converge. In Section C.1 we demonstrate that MLM does converge marginally slower than a leftto-right model (which predicts every token), but the empirical improvements of the MLM model far outweigh the increased training cost. 
+
+**Next Sentence Prediction** The next sentence prediction task can be illustrated in the following examples. 
+
+Input = [CLS] the man went to [MASK] store [SEP] he bought a gallon [MASK] milk [SEP] 
+
+Label = IsNext 
+
+Input = [CLS] the man [MASK] to the store [SEP] 
+
+penguin [MASK] are flight ##less birds [SEP] 
+
+Label = NotNext 
+
+### **A.2 Pre-training Procedure** 
+
+To generate each training input sequence, we sample two spans of text from the corpus, which we refer to as “sentences” even though they are typically much longer than single sentences (but can be shorter also). The first sentence receives the A embedding and the second receives the B embedding. 50% of the time B is the actual next sentence that follows A and 50% of the time it is a random sentence, which is done for the “next sentence prediction” task. They are sampled such that the combined length is _≤_ 512 tokens. The LM masking is applied after WordPiece tokenization with a uniform masking rate of 15%, and no special consideration given to partial word pieces. 
+
+We train with batch size of 256 sequences (256 sequences * 512 tokens = 128,000 tokens/batch) for 1,000,000 steps, which is approximately 40 
+
+epochs over the 3.3 billion word corpus. We use Adam with learning rate of 1e-4, _β_ 1 = 0 _._ 9, _β_ 2 = 0 _._ 999, L2 weight decay of 0 _._ 01, learning rate warmup over the first 10,000 steps, and linear decay of the learning rate. We use a dropout probability of 0.1 on all layers. We use a gelu activation (Hendrycks and Gimpel, 2016) rather than the standard relu, following OpenAI GPT. The training loss is the sum of the mean masked LM likelihood and the mean next sentence prediction likelihood. 
+
+Training of BERTBASE was performed on 4 Cloud TPUs in Pod configuration (16 TPU chips total).<sup>13</sup> Training of BERTLARGE was performed on 16 Cloud TPUs (64 TPU chips total). Each pretraining took 4 days to complete. 
+
+Longer sequences are disproportionately expensive because attention is quadratic to the sequence length. To speed up pretraing in our experiments, we pre-train the model with sequence length of 128 for 90% of the steps. Then, we train the rest 10% of the steps of sequence of 512 to learn the positional embeddings. 
+
+### **A.3 Fine-tuning Procedure** 
+
+For fine-tuning, most model hyperparameters are the same as in pre-training, with the exception of the batch size, learning rate, and number of training epochs. The dropout probability was always kept at 0.1. The optimal hyperparameter values are task-specific, but we found the following range of possible values to work well across all tasks: 
+
+### • **Batch size** : 16, 32 
+
+> 13https://cloudplatform.googleblog.com/2018/06/CloudTPU-now-offers-preemptible-pricing-and-globalavailability.html 
+
+- **Learning rate (Adam)** : 5e-5, 3e-5, 2e-5 
+
+- **Number of epochs** : 2, 3, 4 
+
+We also observed that large data sets (e.g., 100k+ labeled training examples) were far less sensitive to hyperparameter choice than small data sets. Fine-tuning is typically very fast, so it is reasonable to simply run an exhaustive search over the above parameters and choose the model that performs best on the development set. 
+
+### **A.4 Comparison of BERT, ELMo ,and OpenAI GPT** 
+
+Here we studies the differences in recent popular representation learning models including ELMo, OpenAI GPT and BERT. The comparisons between the model architectures are shown visually in Figure 3. Note that in addition to the architecture differences, BERT and OpenAI GPT are finetuning approaches, while ELMo is a feature-based approach. 
+
+The most comparable existing pre-training method to BERT is OpenAI GPT, which trains a left-to-right Transformer LM on a large text corpus. In fact, many of the design decisions in BERT were intentionally made to make it as close to GPT as possible so that the two methods could be minimally compared. The core argument of this work is that the bi-directionality and the two pretraining tasks presented in Section 3.1 account for the majority of the empirical improvements, but we do note that there are several other differences between how BERT and GPT were trained: 
+
+- GPT is trained on the BooksCorpus (800M words); BERT is trained on the BooksCorpus (800M words) and Wikipedia (2,500M words). 
+
+- GPT uses a sentence separator ([SEP]) and classifier token ([CLS]) which are only introduced at fine-tuning time; BERT learns [SEP], [CLS] and sentence A/B embeddings during pre-training. 
+
+- GPT was trained for 1M steps with a batch size of 32,000 words; BERT was trained for 1M steps with a batch size of 128,000 words. 
+
+- GPT used the same learning rate of 5e-5 for all fine-tuning experiments; BERT chooses a task-specific fine-tuning learning rate which performs the best on the development set. 
+
+To isolate the effect of these differences, we perform ablation experiments in Section 5.1 which demonstrate that the majority of the improvements are in fact coming from the two pre-training tasks and the bidirectionality they enable. 
+
+### **A.5 Illustrations of Fine-tuning on Different Tasks** 
+
+The illustration of fine-tuning BERT on different tasks can be seen in Figure 4. Our task-specific models are formed by incorporating BERT with one additional output layer, so a minimal number of parameters need to be learned from scratch. Among the tasks, (a) and (b) are sequence-level tasks while (c) and (d) are token-level tasks. In the figure, _E_ represents the input embedding, _Ti_ represents the contextual representation of token _i_ , [CLS] is the special symbol for classification output, and [SEP] is the special symbol to separate non-consecutive token sequences. 
+
+## **B Detailed Experimental Setup** 
+
+### **B.1 Detailed Descriptions for the GLUE Benchmark Experiments.** 
+
+The GLUE benchmark includes the following datasets, the descriptions of which were originally summarized in Wang et al. (2018a): 
+
+**MNLI** Multi-Genre Natural Language Inference is a large-scale, crowdsourced entailment classification task (Williams et al., 2018). Given a pair of sentences, the goal is to predict whether the second sentence is an _entailment_ , _contradiction_ , or _neutral_ with respect to the first one. 
+
+**QQP** Quora Question Pairs is a binary classification task where the goal is to determine if two questions asked on Quora are semantically equivalent (Chen et al., 2018). 
+
+**QNLI** Question Natural Language Inference is a version of the Stanford Question Answering Dataset (Rajpurkar et al., 2016) which has been converted to a binary classification task (Wang et al., 2018a). The positive examples are (question, sentence) pairs which do contain the correct answer, and the negative examples are (question, sentence) from the same paragraph which do not contain the answer. 
+
+**SST-2** The Stanford Sentiment Treebank is a binary single-sentence classification task consisting of sentences extracted from movie reviews 
+
+[Gambar: paper/images/BERT_-_Pre-training_of_Deep_Bidirectional_Transformer_b0a4c4/hal-0015-00.png]
+
+<!-- Start of picture text -->
+Class  Class<br>Label Label<br>C T1 ... TN T[SEP] T1’ ... TM’ C T1  T2 ...  TN<br>BERT BERT<br>E[CLS] E1 ... EN  E[SEP] E1’ ... EM’ E[CLS] E1  E2 ...  EN<br>[CLS] Tok 1 ... Tok N  [SEP] Tok 1 ... TokM [CLS][CLS] Tok 1 Tok 2 ... Tok N<br>Sentence 1 Sentence 2 Single Sentence<br>Start/End Span O B-PER ... O<br>C T1 ... TN T[SEP] T1’ ... TM’ C T1  T2 ...  TN<br>BERT BERT<br>E[CLS] E1 ... EN  E[SEP] E1’ ... EM’ E[CLS] E1  E2 ...  EN<br>[CLS] Tok 1 ... Tok N  [SEP] Tok 1 ... TokM [CLS] Tok 1 Tok 2 ... Tok N<br>Question Paragraph Single Sentence<br><!-- End of picture text -->
+
+Figure 4: Illustrations of Fine-tuning BERT on Different Tasks. 
+
+with human annotations of their sentiment (Socher et al., 2013). 
+
+**CoLA** The Corpus of Linguistic Acceptability is a binary single-sentence classification task, where the goal is to predict whether an English sentence is linguistically “acceptable” or not (Warstadt et al., 2018). 
+
+**STS-B** The Semantic Textual Similarity Benchmark is a collection of sentence pairs drawn from news headlines and other sources (Cer et al., 2017). They were annotated with a score from 1 to 5 denoting how similar the two sentences are in terms of semantic meaning. 
+
+**RTE** Recognizing Textual Entailment is a binary entailment task similar to MNLI, but with much less training data (Bentivogli et al., 2009).<sup>14</sup> 
+
+**WNLI** Winograd NLI is a small natural language inference dataset (Levesque et al., 2011). The GLUE webpage notes that there are issues with the construction of this dataset,<sup>15</sup> and every trained system that’s been submitted to GLUE has performed worse than the 65.1 baseline accuracy of predicting the majority class. We therefore exclude this set to be fair to OpenAI GPT. For our GLUE submission, we always predicted the majority class. 
+
+**MRPC** Microsoft Research Paraphrase Corpus consists of sentence pairs automatically extracted from online news sources, with human annotations for whether the sentences in the pair are semantically equivalent (Dolan and Brockett, 2005). 
+
+> 14Note that we only report single-task fine-tuning results in this paper. A multitask fine-tuning approach could potentially push the performance even further. For example, we did observe substantial improvements on RTE from multitask training with MNLI. 
+
+15https://gluebenchmark.com/faq 
+
+## **C Additional Ablation Studies** 
+
+### **C.1 Effect of Number of Training Steps** 
+
+Figure 5 presents MNLI Dev accuracy after finetuning from a checkpoint that has been pre-trained for _k_ steps. This allows us to answer the following questions: 
+
+1. Question: Does BERT really need such a large amount of pre-training (128,000 words/batch * 1,000,000 steps) to achieve high fine-tuning accuracy? 
+
+   - Answer: Yes, BERTBASE achieves almost 1.0% additional accuracy on MNLI when trained on 1M steps compared to 500k steps. 
+
+2. Question: Does MLM pre-training converge slower than LTR pre-training, since only 15% of words are predicted in each batch rather than every word? 
+
+   - Answer: The MLM model does converge slightly slower than the LTR model. However, in terms of absolute accuracy the MLM model begins to outperform the LTR model almost immediately. 
+
+### **C.2 Ablation for Different Masking Procedures** 
+
+In Section 3.1, we mention that BERT uses a mixed strategy for masking the target tokens when pre-training with the masked language model (MLM) objective. The following is an ablation study to evaluate the effect of different masking strategies. 
+
+Note that the purpose of the masking strategies is to reduce the mismatch between pre-training 
+
+[Gambar: paper/images/BERT_-_Pre-training_of_Deep_Bidirectional_Transformer_b0a4c4/hal-0016-10.png]
+
+<!-- Start of picture text -->
+84<br>82<br>80<br>78<br>BERTBASE (Masked LM)<br>76 BERTBASE (Left-to-Right)<br>200 400 600 800 1 , 000<br>Pre-training Steps (Thousands)<br>MNLI Dev Accuracy<br><!-- End of picture text -->
+
+and fine-tuning, as the [MASK] symbol never appears during the fine-tuning stage. We report the Dev results for both MNLI and NER. For NER, we report both fine-tuning and feature-based approaches, as we expect the mismatch will be amplified for the feature-based approach as the model will not have the chance to adjust the representations. 
+
+|Ma|sking Ra|tes||Dev Set Results|
+|---|---|---|---|---|
+|MASK|SAME|RND|MNLI|NER|
+||||Fine-tune|Fine-tune Feature-based|
+|80%|10%|10%|84.2|95.4<br>94.9|
+|100%|0%|0%|84.3|94.9<br>94.0|
+|80%|0%|20%|84.1|95.2<br>94.6|
+|80%|20%|0%|84.4|95.2<br>94.7|
+|0%|20%|80%|83.7|94.8<br>94.6|
+|0%|0%|100%|83.6|94.9<br>94.6|
+
+Table 8: Ablation over different masking strategies. 
+
+The results are presented in Table 8. In the table, MASK means that we replace the target token with the [MASK] symbol for MLM; SAME means that we keep the target token as is; RND means that we replace the target token with another random token. 
+
+The numbers in the left part of the table represent the probabilities of the specific strategies used during MLM pre-training (BERT uses 80%, 10%, 10%). The right part of the paper represents the Dev set results. For the feature-based approach, we concatenate the last 4 layers of BERT as the features, which was shown to be the best approach in Section 5.3. 
+
+From the table it can be seen that fine-tuning is surprisingly robust to different masking strategies. However, as expected, using only the MASK strategy was problematic when applying the featurebased approach to NER. Interestingly, using only the RND strategy performs much worse than our strategy as well. 
+
+Figure 5: Ablation over number of training steps. This shows the MNLI accuracy after fine-tuning, starting from model parameters that have been pre-trained for _k_ steps. The x-axis is the value of _k_ .

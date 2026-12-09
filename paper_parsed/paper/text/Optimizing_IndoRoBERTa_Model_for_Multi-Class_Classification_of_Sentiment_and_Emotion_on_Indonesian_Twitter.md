@@ -1,5 +1,5 @@
 ---
-sumber: paper/Optimizing IndoRoBERTa Model for Multi-Class Classification of Sentiment and Emotion on Indonesian Twitter.pdf
+sumber: paper\Optimizing IndoRoBERTa Model for Multi-Class Classification of Sentiment and Emotion on Indonesian Twitter.pdf
 doi: 10.1109/ITIS64716.2024.10845566
 ---
 
@@ -45,15 +45,15 @@ enhance the quality of sentiment and emotion classification outcomes, surpassing
 
 For this research, we utilize text data from the Indonesian Twitter dataset. Data preprocessing, tokenization in accordance with RoBERTa principles, data splitting, and, at the very end, data training via IndoRoBERTa model optimization are the procedures that are retrieved. Fig. 1 shows the outline of the proposed model architecture. 
 
-[Gambar: paper/images/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classification_of_Sentiment_and_Emotion_on_Indonesian_Twitter/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classification_of_Sentiment_and_Emotion_on_Indonesian_Twitter.pdf-0002-09.png]
+[Gambar: paper/images/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classifi_24da42/hal-0002-09.png]
 
-[Gambar: paper/images/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classification_of_Sentiment_and_Emotion_on_Indonesian_Twitter/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classification_of_Sentiment_and_Emotion_on_Indonesian_Twitter.pdf-0002-10.png]
+[Gambar: paper/images/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classifi_24da42/hal-0002-10.png]
 
-[Gambar: paper/images/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classification_of_Sentiment_and_Emotion_on_Indonesian_Twitter/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classification_of_Sentiment_and_Emotion_on_Indonesian_Twitter.pdf-0002-11.png]
+[Gambar: paper/images/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classifi_24da42/hal-0002-11.png]
 
-[Gambar: paper/images/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classification_of_Sentiment_and_Emotion_on_Indonesian_Twitter/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classification_of_Sentiment_and_Emotion_on_Indonesian_Twitter.pdf-0002-12.png]
+[Gambar: paper/images/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classifi_24da42/hal-0002-12.png]
 
-[Gambar: paper/images/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classification_of_Sentiment_and_Emotion_on_Indonesian_Twitter/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classification_of_Sentiment_and_Emotion_on_Indonesian_Twitter.pdf-0002-13.png]
+[Gambar: paper/images/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classifi_24da42/hal-0002-13.png]
 
 Fig. 1. Architecture of proposed models. 
 
@@ -77,11 +77,11 @@ The first stage is used to convert words containing capital letters into lowerca
 
 The proposed models are adapted from the RoBERTa model published in [17]. Generally, the IndoRoBERTa model is the similar as IndoBERT, which is the BERT rule [25] and trained on the Indonesian language corpus, but with modifications such as training older models with a larger amount of data, removing next sentence prediction feature and training a longer set of sentences, with the aim of more optimal results compared to BERT. As shown in Figure 1, public tweets will be converted into tokens with a format called _RobertaTokenizer_ . Further details for the working process of the IndoRoBERTa model are described in Fig. 2. 
 
-[Gambar: paper/images/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classification_of_Sentiment_and_Emotion_on_Indonesian_Twitter/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classification_of_Sentiment_and_Emotion_on_Indonesian_Twitter.pdf-0003-02.png]
+[Gambar: paper/images/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classifi_24da42/hal-0003-02.png]
 
-[Gambar: paper/images/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classification_of_Sentiment_and_Emotion_on_Indonesian_Twitter/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classification_of_Sentiment_and_Emotion_on_Indonesian_Twitter.pdf-0003-03.png]
+[Gambar: paper/images/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classifi_24da42/hal-0003-03.png]
 
-[Gambar: paper/images/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classification_of_Sentiment_and_Emotion_on_Indonesian_Twitter/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classification_of_Sentiment_and_Emotion_on_Indonesian_Twitter.pdf-0003-04.png]
+[Gambar: paper/images/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classifi_24da42/hal-0003-04.png]
 
 Fig. 2. IndoRoBERTa for multi-class classification tasks. 
 
@@ -101,17 +101,17 @@ To assess and demonstrate that the suggested sentiment and emotion classificatio
 
 Our research uses a dataset taken from research [14] [15] to classify sentiment with 11000 data rows, research [26] to classify emotion with 4401 data rows, which is a collection of tweet text from Indonesian Twitter. The tweet data is then modified and scanned for data duplication, after which it is divided into two datasets, specifically, the sentiment classification dataset, which comprises three classes: NEG, NEU, and POS, and the emotion dataset, which comprises five classes: HAP, SAD, FEA, ANG, and LOV. Fig. 3 displays the distribution of the dataset for every sentiment and emotion class. 
 
-[Gambar: paper/images/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classification_of_Sentiment_and_Emotion_on_Indonesian_Twitter/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classification_of_Sentiment_and_Emotion_on_Indonesian_Twitter.pdf-0003-14.png]
+[Gambar: paper/images/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classifi_24da42/hal-0003-14.png]
 
-[Gambar: paper/images/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classification_of_Sentiment_and_Emotion_on_Indonesian_Twitter/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classification_of_Sentiment_and_Emotion_on_Indonesian_Twitter.pdf-0003-15.png]
+[Gambar: paper/images/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classifi_24da42/hal-0003-15.png]
 
-[Gambar: paper/images/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classification_of_Sentiment_and_Emotion_on_Indonesian_Twitter/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classification_of_Sentiment_and_Emotion_on_Indonesian_Twitter.pdf-0003-16.png]
+[Gambar: paper/images/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classifi_24da42/hal-0003-16.png]
 
-[Gambar: paper/images/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classification_of_Sentiment_and_Emotion_on_Indonesian_Twitter/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classification_of_Sentiment_and_Emotion_on_Indonesian_Twitter.pdf-0003-17.png]
+[Gambar: paper/images/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classifi_24da42/hal-0003-17.png]
 
-[Gambar: paper/images/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classification_of_Sentiment_and_Emotion_on_Indonesian_Twitter/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classification_of_Sentiment_and_Emotion_on_Indonesian_Twitter.pdf-0003-18.png]
+[Gambar: paper/images/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classifi_24da42/hal-0003-18.png]
 
-[Gambar: paper/images/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classification_of_Sentiment_and_Emotion_on_Indonesian_Twitter/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classification_of_Sentiment_and_Emotion_on_Indonesian_Twitter.pdf-0003-19.png]
+[Gambar: paper/images/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classifi_24da42/hal-0003-19.png]
 
 Fig. 3. Dataset distribution class of sentiment (left) and emotion (right). 
 
@@ -209,19 +209,19 @@ best results were obtained when using EP = 10, BS = 32, and LR = 1e-5, with 82.7
 
 _c)_ _<u>The Third Result:</u>_ the performance of each sentiment and emotion classification model was assessed using the confusion matrix for the training results of the most optimal fine-tuning, displayed in Fig. 4(a) for sentiment and Fig. 4(b) for emotion. 
 
-[Gambar: paper/images/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classification_of_Sentiment_and_Emotion_on_Indonesian_Twitter/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classification_of_Sentiment_and_Emotion_on_Indonesian_Twitter.pdf-0005-02.png]
+[Gambar: paper/images/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classifi_24da42/hal-0005-02.png]
 
-[Gambar: paper/images/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classification_of_Sentiment_and_Emotion_on_Indonesian_Twitter/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classification_of_Sentiment_and_Emotion_on_Indonesian_Twitter.pdf-0005-03.png]
+[Gambar: paper/images/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classifi_24da42/hal-0005-03.png]
 
-[Gambar: paper/images/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classification_of_Sentiment_and_Emotion_on_Indonesian_Twitter/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classification_of_Sentiment_and_Emotion_on_Indonesian_Twitter.pdf-0005-04.png]
+[Gambar: paper/images/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classifi_24da42/hal-0005-04.png]
 
-[Gambar: paper/images/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classification_of_Sentiment_and_Emotion_on_Indonesian_Twitter/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classification_of_Sentiment_and_Emotion_on_Indonesian_Twitter.pdf-0005-05.png]
+[Gambar: paper/images/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classifi_24da42/hal-0005-05.png]
 
-[Gambar: paper/images/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classification_of_Sentiment_and_Emotion_on_Indonesian_Twitter/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classification_of_Sentiment_and_Emotion_on_Indonesian_Twitter.pdf-0005-06.png]
+[Gambar: paper/images/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classifi_24da42/hal-0005-06.png]
 
-[Gambar: paper/images/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classification_of_Sentiment_and_Emotion_on_Indonesian_Twitter/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classification_of_Sentiment_and_Emotion_on_Indonesian_Twitter.pdf-0005-07.png]
+[Gambar: paper/images/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classifi_24da42/hal-0005-07.png]
 
-[Gambar: paper/images/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classification_of_Sentiment_and_Emotion_on_Indonesian_Twitter/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classification_of_Sentiment_and_Emotion_on_Indonesian_Twitter.pdf-0005-08.png]
+[Gambar: paper/images/Optimizing_IndoRoBERTa_Model_for_Multi-Class_Classifi_24da42/hal-0005-08.png]
 
 <!-- Start of picture text -->
 (a) Sentiment Classification (b) Emotion Classification<br><!-- End of picture text -->

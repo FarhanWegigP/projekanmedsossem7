@@ -1,5 +1,5 @@
 ---
-sumber: paper/Framing - Toward Clarification of a Fractured Paradigm.pdf
+sumber: paper\Framing - Toward Clarification of a Fractured Paradigm.pdf
 doi: -
 ---
 

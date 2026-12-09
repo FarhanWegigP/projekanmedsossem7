@@ -1,5 +1,5 @@
 ---
-sumber: paper/Maximizing the spread of influence through a social network.pdf
+sumber: paper\Maximizing the spread of influence through a social network.pdf
 doi: -
 ---
 
@@ -55,10 +55,7 @@ w neighbor of v
 
 as follows. Each node v chooses a _threshold_ θv uniformly at random from the interval [0, 1]; this represents the weighted fraction of v’s neighbors that must become active in order for v to become active. Given a random choice of thresholds, and an initial set of active nodes A0 (with all other nodes inactive), the diffusion process unfolds deterministically in discrete _steps_ : in step t, all nodes that were active in step t − 1 remain active, and we activate any node v for which the total weight of its active neighbors is at least θv: 
 
-[Gambar: paper/images/Maximizing_the_spread_of_influence_through_a_social_network/Maximizing_the_spread_of_influence_through_a_social_network.pdf-0002-07.png]
-
-<!-- Start of picture text -->
-� bv,w ≥ θv.<br><!-- End of picture text -->
+[Gambar: paper/images/Maximizing_the_spread_of_influence_through_a_social_network/hal-0002-07.png]
 
 w active neighbor of v 
 
@@ -90,7 +87,7 @@ Following the approximation and NP-hardness results, we describe in Section 3 th
 
 the same element to a superset of S. Formally, a submodular function satisfies 
 
-[Gambar: paper/images/Maximizing_the_spread_of_influence_through_a_social_network/Maximizing_the_spread_of_influence_through_a_social_network.pdf-0003-07.png]
+[Gambar: paper/images/Maximizing_the_spread_of_influence_through_a_social_network/hal-0003-07.png]
 
 <!-- Start of picture text -->
 f (S ∪{v}) − f (S) ≥ f (T ∪{v}) − f (T ),<br><!-- End of picture text -->
@@ -131,7 +128,7 @@ Consider the probability space in which each sample point specifies one possible
 
 T be two sets of nodes such that S ⊆ T , and consider the quantity σX (S ∪{v})−σX(S). This is the number of elements in R(v, X) that are not already in the union ∪u∈SR(u, X); it is at least as large as the number of elements in R(v, X) that are not in the (bigger) union ∪u∈T R(u, X). It follows that σX (S ∪{v}) − σX (S) ≥ σX (T ∪{v}) − σX (T ), which is the defining inequality for submodularity. Finally, we have 
 
-[Gambar: paper/images/Maximizing_the_spread_of_influence_through_a_social_network/Maximizing_the_spread_of_influence_through_a_social_network.pdf-0004-11.png]
+[Gambar: paper/images/Maximizing_the_spread_of_influence_through_a_social_network/hal-0004-11.png]
 
 <!-- Start of picture text -->
 =<br>σ(A) � Prob[X] · σX (A),<br>outcomes X<br><!-- End of picture text -->
@@ -170,17 +167,11 @@ CLAIM 2.6. _For a given targeted set_ A _, the following two distributions over 
 
 To prove the claim generally, consider a graph G that is not acyclic. It becomes trickier to show the equivalence, because there is no natural ordering of the nodes over which to perform induction. Instead, we argue by induction over the iterations of the Linear Threshold process. We define At to be the set of active nodes at the end of iteration t, for t = 0, 1, 2, . . . (note that A0 is the set initially targeted). If node v has not become active by the end of iteration t, then the probability that it becomes active in iteration t + 1 is equal to the chance that the influence weights in At \ At−1 push it over its threshold, _given_ that its threshold was not exceeded 
 
-[Gambar: paper/images/Maximizing_the_spread_of_influence_through_a_social_network/Maximizing_the_spread_of_influence_through_a_social_network.pdf-0005-07.png]
-
-<!-- Start of picture text -->
-�u∈At\At−1 bv,u<br><!-- End of picture text -->
+[Gambar: paper/images/Maximizing_the_spread_of_influence_through_a_social_network/hal-0005-07.png]
 
 already; this probability is 
 
-[Gambar: paper/images/Maximizing_the_spread_of_influence_through_a_social_network/Maximizing_the_spread_of_influence_through_a_social_network.pdf-0005-09.png]
-
-<!-- Start of picture text -->
-1 − � u∈At−1 bv,u .<br><!-- End of picture text -->
+[Gambar: paper/images/Maximizing_the_spread_of_influence_through_a_social_network/hal-0005-09.png]
 
 On the other hand, we can run the live-edge process by revealing the identities of the live edges gradually as follows. We start with the targeted set A. For each node v with at least one edge from the set A, we determine whether v’s live edge comes from A. If so, then v is reachable; but if not, we keep the source of v’s live edge unknown, subject to the condition that it comes from outside A. Having now exposed a new set of reachable nodes A<sup>′</sup> 1<sup>inthefirst</sup> stage, we proceed to identify further reachable nodes by performing the same process on edges from A1<sup>′,andinthiswayproduce</sup> sets A<sup>′</sup> 2<sup>, A′</sup> 3<sup>, . . .. If node v has not been determined to be reachable</sup> by the end of stage t, then the probability that it is determined to be reachable in stage t + 1 is equal to the chance that its live edge comes from At \ At−1, given that its live edge has not come from 
 
@@ -228,7 +219,7 @@ ically, we simulate the process 10000 times for each targeted set, re-choosing t
 
 **The results** _._ Figure 1 shows the performance of the algorithms in the linear threshold model. The greedy algorithm outperforms the high-degree node heuristic by about 18%, and the central node heuristic by over 40%. (As expected, choosing random nodes is not a good idea.) This shows that significantly better marketing results can be obtained by explicitly considering the dynamics of information in a network, rather than relying solely on structural properties of the graph. 
 
-[Gambar: paper/images/Maximizing_the_spread_of_influence_through_a_social_network/Maximizing_the_spread_of_influence_through_a_social_network.pdf-0006-10.png]
+[Gambar: paper/images/Maximizing_the_spread_of_influence_through_a_social_network/hal-0006-10.png]
 
 <!-- Start of picture text -->
 1200<br>greedy<br>high degree<br>central<br>random<br>1000<br>800<br>600<br>400<br>200<br>0<br>0 5 10 15 20 25 30<br>target set size<br>active set size<br><!-- End of picture text -->
@@ -241,7 +232,7 @@ Figure 2 shows the results for the weighted cascade model. Notice the striking s
 
 The graph for the independent cascade model with probability 1%, given in Figure 3, seems very similar to the previous two at first glance. Notice, however, the very different scale: on average, each targeted node only activates three additional nodes. Hence, the network effects in the independent cascade model with very small probabilities are much weaker than in the other models. Several nodes have degrees well exceeding 100, so the probabilities on their incoming edges are even smaller than 1% in the weighted cascade model. This suggests that the network effects observed for the linear threshold and weighted cascade models rely heavily on low-degree nodes as multipliers, even though targeting high-degree 
 
-[Gambar: paper/images/Maximizing_the_spread_of_influence_through_a_social_network/Maximizing_the_spread_of_influence_through_a_social_network.pdf-0007-00.png]
+[Gambar: paper/images/Maximizing_the_spread_of_influence_through_a_social_network/hal-0007-00.png]
 
 <!-- Start of picture text -->
 900<br>greedy<br>high degree<br>800 randomcentral<br>700<br>600<br>500<br>400<br>300<br>200<br>100<br>0<br>0 5 10 15 20 25 30<br>target set size<br>active set size<br><!-- End of picture text -->
@@ -250,7 +241,7 @@ The graph for the independent cascade model with probability 1%, given in Figure
 
 nodes is a reasonable heuristic. Also notice that in the independent cascade model, the heuristic of choosing random nodes performs significantly better than in the previous two models. 
 
-[Gambar: paper/images/Maximizing_the_spread_of_influence_through_a_social_network/Maximizing_the_spread_of_influence_through_a_social_network.pdf-0007-03.png]
+[Gambar: paper/images/Maximizing_the_spread_of_influence_through_a_social_network/hal-0007-03.png]
 
 <!-- Start of picture text -->
 90<br>greedy<br>high degree<br>80 randomcentral<br>70<br>60<br>50<br>40<br>30<br>20<br>10<br>0<br>0 5 10 15 20 25 30<br>target set size<br>active set size<br><!-- End of picture text -->
@@ -261,7 +252,7 @@ The improvement in performance of the “random nodes” heuristic is even more 
 
 The first targeted node, if chosen somewhat judiciously, will activate a large fraction of the network, in our case almost 25%. However, any additional nodes will only reach a small additional fraction of the network. In particular, other central or high-degree nodes are very likely to be activated by the initially chosen one, and thus have hardly any marginal gain. This explains the shapes of the curves for the high-degree and centrality heuristics, which leap up to about 2415 activated nodes, but make virtually no progress afterwards. The greedy algorithm, on the other hand, takes the effect of the first chosen node into account, and targets nodes with smaller 
 
-[Gambar: paper/images/Maximizing_the_spread_of_influence_through_a_social_network/Maximizing_the_spread_of_influence_through_a_social_network.pdf-0007-07.png]
+[Gambar: paper/images/Maximizing_the_spread_of_influence_through_a_social_network/hal-0007-07.png]
 
 <!-- Start of picture text -->
 3000<br>greedy<br>high degree<br>central<br>random<br>2500<br>2000<br>1500<br>1000<br>500<br>0<br>0 5 10 15 20 25 30<br>target set size<br>active set size<br><!-- End of picture text -->
@@ -284,7 +275,7 @@ set. A general cascade process works by analogy with the independent case: in th
 
 These two models are equivalent, and we give a method to convert between them. First, consider an instance of the general threshold model with threshold functions fv. To define an equivalent cascade model, we need to understand the probability that an additional neighbor u can activate v, given that the nodes in a set S have already tried and failed. If the nodes in S have failed, then node v’s threshold θv must be in the range θv ∈ (fv(S), 1]. However, subject to this constraint, it is uniformly distributed.Thus, the probability that a neighbor u ∈/ S succeeds in activating v, given that the nodes in S have failed, is 
 
-[Gambar: paper/images/Maximizing_the_spread_of_influence_through_a_social_network/Maximizing_the_spread_of_influence_through_a_social_network.pdf-0008-02.png]
+[Gambar: paper/images/Maximizing_the_spread_of_influence_through_a_social_network/hal-0008-02.png]
 
 <!-- Start of picture text -->
 pv(u, S) = fv(S ∪{u}) − fv(S) .<br>1 − fv(S)<br><!-- End of picture text -->
@@ -327,7 +318,7 @@ CONJECTURE 4.3. _Whenever the threshold functions_ fv _at every node are monoton
 
 It is not difficult to show that every instance of the Triggering Model has an equivalent formulation with submodular node thresholds. Every instance of the Decreasing Cascade Model has such an equivalent formulation as well; in fact, the Decreasing Cascade condition stands as a very natural special case of the conjecture, given that it too is based on a type of “diminishing returns.” When translated into the language of threshold functions, we find that the Decreasing Cascade condition corresponds to the following natural requirement: 
 
-[Gambar: paper/images/Maximizing_the_spread_of_influence_through_a_social_network/Maximizing_the_spread_of_influence_through_a_social_network.pdf-0009-03.png]
+[Gambar: paper/images/Maximizing_the_spread_of_influence_through_a_social_network/hal-0009-03.png]
 
 <!-- Start of picture text -->
 fv(S ∪{1 −uf}v)( −S)fv(S) ≥ fv(T ∪{ 1 − u f } v ) (  − T ) fv(T ) ,<br><!-- End of picture text -->
@@ -358,7 +349,7 @@ In the formulation of the problem, we have so far assumed that for one unit of b
 
 In a general model, we choose _investments_ xi into marketing actions Mi, such that the total investments do not exceed the budget. A _marketing strategy_ is then an m-dimensional vector x of investments. The probability that node v will become active is determined by the strategy, and denoted by hv(x). We assume that this function is non-decreasing and satisfies the following “diminishing returns” property for all x ≥ y and a ≥ 0 (where we write x ≥ y or a ≥ 0 to denote that the inequalities hold in all coordinates): 
 
-[Gambar: paper/images/Maximizing_the_spread_of_influence_through_a_social_network/Maximizing_the_spread_of_influence_through_a_social_network.pdf-0009-17.png]
+[Gambar: paper/images/Maximizing_the_spread_of_influence_through_a_social_network/hal-0009-17.png]
 
 <!-- Start of picture text -->
 hv(x + a) − hv(x) ≤ hv(y + a) − hv(y) (1)<br><!-- End of picture text -->
@@ -367,10 +358,7 @@ Intuitively, Inequality (1) states that any marketing action is more effective w
 
 We are trying to maximize the expected size of the final active set. As a function of the marketing strategy x, each node v becomes active independently with probability hv(x), resulting in a (random) set of initial active nodes A. Given the initial set A, the expected size of the final active set is σ(A). The expected revenue of the marketing strategy x is therefore 
 
-[Gambar: paper/images/Maximizing_the_spread_of_influence_through_a_social_network/Maximizing_the_spread_of_influence_through_a_social_network.pdf-0009-20.png]
-
-<!-- Start of picture text -->
-=<br>g(x) �A⊆V σ(A) · � u∈A hu(x) · � v /∈A (1 − hv(x)).<br><!-- End of picture text -->
+[Gambar: paper/images/Maximizing_the_spread_of_influence_through_a_social_network/hal-0009-20.png]
 
 In order to (approximately) maximize g, we assume that we can evaluate the function at any point x approximately, and find a direction i with approximately maximal gradient. Specifically, let ei denote the unit vector along the i<sup>th</sup> coordinate axis, and δ be some constant. We assume that there exists some γ ≤ 1 such that we can find an i with g(x + δ · ei)−g(x) ≥ γ ·(g(x + δ · ej)−g(x)) for each j. We divide each unit of the total budget k into equal parts of size δ. Starting with an all-0 investment, we perform an approximate gradient ascent, by repeatedly (a total of<sup>k</sup> δ<sup>times)addingδ</sup> units of budget to the investment in the action Mi that approximately maximizes the gradient. 
 
@@ -382,26 +370,20 @@ The proof of this theorem builds on the analysis used by Nemhauser et al. [23], 
 
 With Theorem 6.1 in hand, it remains to show that g is nonnegative, monotone, and satisfies condition (1). The first two are clear, so we only sketch the proof of the third. Fix an arbitary ordering of vertices. We then use the fact that for any ai, bi, 
 
-[Gambar: paper/images/Maximizing_the_spread_of_influence_through_a_social_network/Maximizing_the_spread_of_influence_through_a_social_network.pdf-0010-02.png]
-
-<!-- Start of picture text -->
-� ai − � bi = �(ai − bi) · � aj · � bj, (2)<br>i i i j<i j>i<br><!-- End of picture text -->
+[Gambar: paper/images/Maximizing_the_spread_of_influence_through_a_social_network/hal-0010-02.png]
 
 and change the order of summation, to rewrite the difference 
 
-[Gambar: paper/images/Maximizing_the_spread_of_influence_through_a_social_network/Maximizing_the_spread_of_influence_through_a_social_network.pdf-0010-04.png]
-
-<!-- Start of picture text -->
-g(x + a) − g(x)<br>=<br>� �(hu(x + a) − hu(x)) · � (σ(A + u) − σ(A)) ·<br>u A:u/∈A<br>� hj (x + a) · � (1 − hj (x + a)) ·<br>j<u,j∈A j<u,j /∈A<br>� hj (x) · � (1 − hj (x))�.<br>j>u,j∈A j>u,j /∈A<br><!-- End of picture text -->
+[Gambar: paper/images/Maximizing_the_spread_of_influence_through_a_social_network/hal-0010-04.png]
 
 To show that this difference is non-increasing, we consider y ≤ x. From the diminishing returns property of hu(·), we obtain that hu(x + a) − hu(x) ≤ hu(y + a) − hu(y). Then, applying again equation (2), changing the order of summation, and performing some tedious calculations, writing ∆(v, x, y) = hv(x + a) − hv(y + a) if v < u, and ∆(v, x, y) = hv(x) − hv(y) if v > u, we obtain that 
 
-[Gambar: paper/images/Maximizing_the_spread_of_influence_through_a_social_network/Maximizing_the_spread_of_influence_through_a_social_network.pdf-0010-06.png]
+[Gambar: paper/images/Maximizing_the_spread_of_influence_through_a_social_network/hal-0010-06.png]
 
 <!-- Start of picture text -->
 (g(x + a) − g(x)) − (g(y + a) − g(y))<br><!-- End of picture text -->
 
-[Gambar: paper/images/Maximizing_the_spread_of_influence_through_a_social_network/Maximizing_the_spread_of_influence_through_a_social_network.pdf-0010-07.png]
+[Gambar: paper/images/Maximizing_the_spread_of_influence_through_a_social_network/hal-0010-07.png]
 
 <!-- Start of picture text -->
 ≤ � �(hu(y + a) − hu(y)) · ∆(v, x, y) ·<br>u,v:u≠ v<br>·<br>� �σ(A + {u, v}) − σ(A + v) − σ(A + u) + σ(A)�<br>A:u,v /∈A<br>� hj (x + a) · � (1 − hj (x + a)) ·<br>j<min(u,v),j∈A j<min(u,v),j /∈A<br>� hj (x) · � (1 − hj(x)) ·<br>u<j<v,j∈A u<j<v,j /∈A<br>� hj (y + a) · � (1 − hj(y + a)) ·<br>v<j<u,j∈A v<j<u,j /∈A<br>� hj (y) · � (1 − hj (y))�<br>j>max(u,v),j∈A j>max(u,v),j /∈A<br><!-- End of picture text -->

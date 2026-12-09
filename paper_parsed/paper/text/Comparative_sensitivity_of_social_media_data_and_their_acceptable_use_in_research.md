@@ -1,9 +1,9 @@
 ---
-sumber: paper/Comparative sensitivity of social media data and their acceptable use in research.pdf
+sumber: paper\Comparative sensitivity of social media data and their acceptable use in research.pdf
 doi: 10.1038/s41597-022-01773-w
 ---
 
-[Gambar: paper/images/Comparative_sensitivity_of_social_media_data_and_their_acceptable_use_in_research/Comparative_sensitivity_of_social_media_data_and_their_acceptable_use_in_research.pdf-0001-01.png]
+[Gambar: paper/images/Comparative_sensitivity_of_social_media_data_and_thei_f46cb3/hal-0001-01.png]
 
 # **OPeN Comparative sensitivity of social ARTicle media data and their acceptable use in research** 
 
@@ -106,7 +106,7 @@ Among our demographic controls, only straight (OR = 0.265) and older respondents
 
 We also fit a model where we collapsed our data type and purpose variables into categories. According to ANOVA analyses, we found that the best model included data type, use purpose, data analyst, behavioral 
 
-[Gambar: paper/images/Comparative_sensitivity_of_social_media_data_and_their_acceptable_use_in_research/Comparative_sensitivity_of_social_media_data_and_their_acceptable_use_in_research.pdf-0005-02.png]
+[Gambar: paper/images/Comparative_sensitivity_of_social_media_data_and_thei_f46cb3/hal-0005-02.png]
 
 **Fig. 1** Violin plots showing the distribution, median, and quartiles for sensitivity of various types of data where 10 = ‘very sensitive’. 
 
@@ -120,7 +120,7 @@ Our results suggest that individuals are generally accepting of academic researc
 
 One implication of our findings is that social media researchers can leverage the expertise and practices of researchers who use other types of sensitive or moderately sensitive data such as health records. However, one 
 
-[Gambar: paper/images/Comparative_sensitivity_of_social_media_data_and_their_acceptable_use_in_research/Comparative_sensitivity_of_social_media_data_and_their_acceptable_use_in_research.pdf-0006-02.png]
+[Gambar: paper/images/Comparative_sensitivity_of_social_media_data_and_thei_f46cb3/hal-0006-02.png]
 
 **Fig. 2** Odds ratio plot where DV = “is ok” on each data analyst, data type, purpose combination. 
 

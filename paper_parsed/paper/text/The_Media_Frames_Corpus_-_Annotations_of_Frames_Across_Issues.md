@@ -1,5 +1,5 @@
 ---
-sumber: paper/The Media Frames Corpus - Annotations of Frames Across Issues.pdf
+sumber: paper\The Media Frames Corpus - Annotations of Frames Across Issues.pdf
 doi: -
 ---
 
@@ -134,7 +134,7 @@ Because our annotation task is complex (selecting potentially overlapping text s
 
 > 5Krippendorff’s _α_ is similar to Cohen’s _κ_ , but calculates expected agreement between annotators based on the combined pool of labels provided by all annotators, rather than considering each annotators’s frequency of use separately. Moreover, it can be used for more than two annotators and 
 
-[Gambar: paper/images/The_Media_Frames_Corpus_-_Annotations_of_Frames_Across_Issues/The_Media_Frames_Corpus_-_Annotations_of_Frames_Across_Issues.pdf-0004-09.png]
+[Gambar: paper/images/The_Media_Frames_Corpus_-_Annotations_of_Frames_Acros_816290/hal-0004-09.png]
 
 <!-- Start of picture text -->
 Legality<br>Political<br>Health & safety<br>Economic<br>Policy prescription<br>Fairness & equality<br>Crime & punishment<br>Morality<br>Public opinion<br>Quality of life<br>Cultural identity<br>Irrelevant<br>Security & defense<br>Immigration<br>Capacity & resources<br>Smoking<br>Other<br>Same-sex marr.<br>External regulation<br>0 . 0 0 . 1 0 . 2 0 . 3 0 . 4 0 . 5<br>Proportion of articles<br><!-- End of picture text -->
@@ -153,7 +153,7 @@ accommodates missing values. See Passonneau and Carpenter (2014) for additional 
 
 > 7For example, in the example shown in Figure 2, the amount of disagreement on the two Cultural identity annotations would be the square of the length (in characters) of the non-overlapping part of the annotations (“immigration exert influence over our economic and”) which is 50<sup>2</sup> = 2500. 
 
-[Gambar: paper/images/The_Media_Frames_Corpus_-_Annotations_of_Frames_Across_Issues/The_Media_Frames_Corpus_-_Annotations_of_Frames_Across_Issues.pdf-0005-00.png]
+[Gambar: paper/images/The_Media_Frames_Corpus_-_Annotations_of_Frames_Acros_816290/hal-0005-00.png]
 
 <!-- Start of picture text -->
 1 . 0<br>Immigration<br>Smoking<br>0 . 8 Same-sex marriage<br>0 . 6<br>0 . 4<br>0 . 2<br>Stage 1 Stage 2 Stage 3<br>0 . 0<br>0 10 20 30 40<br>Round<br>Krippendorff’s Alpha<br><!-- End of picture text -->

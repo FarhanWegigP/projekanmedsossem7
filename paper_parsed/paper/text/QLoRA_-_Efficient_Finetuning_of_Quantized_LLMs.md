@@ -1,5 +1,5 @@
 ---
-sumber: paper/QLoRA - Efficient Finetuning of Quantized LLMs.pdf
+sumber: paper\QLoRA - Efficient Finetuning of Quantized LLMs.pdf
 doi: -
 ---
 
@@ -43,7 +43,7 @@ We augment our chatbot benchmark results with a qualitative analysis of **Guanac
 
 We release all model generations with human and GPT-4 annotations to facilitate further study. We open-source our codebase and CUDA kernels and integrate our methods into the Hugging Face transformers stack [65], making them easily accessible to all. We release a collection of adapters for 7/13/33/65B size models, trained on 8 different instruction following datasets, for a total of 32 different open sourced, finetuned models. 
 
-[Gambar: paper/images/QLoRA_-_Efficient_Finetuning_of_Quantized_LLMs/QLoRA_-_Efficient_Finetuning_of_Quantized_LLMs.pdf-0003-00.png]
+[Gambar: paper/images/QLoRA_-_Efficient_Finetuning_of_Quantized_LLMs/hal-0003-00.png]
 
 **Figure 1:** Different finetuning methods and their memory requirements. QLORA improves over LoRA by quantizing the transformer model to 4-bit precision and using paged optimizers to handle memory spikes. 
 
@@ -51,14 +51,14 @@ We release all model generations with human and GPT-4 annotations to facilitate 
 
 **Block-wise k-bit Quantization** Quantization is the process of discretizing an input from a representation that holds more information to a representation with less information. It often means taking a data type with more bits and converting it to fewer bits, for example from 32-bit floats to 8-bit Integers. To ensure that the entire range of the low-bit data type is used, the input data type is commonly rescaled into the target data type range through normalization by the absolute maximum of the input elements, which are usually structured as a tensor. For example, quantizing a 32-bit Floating Point (FP32) tensor into a Int8 tensor with range [ _−_ 127 _,_ 127]: 
 
-[Gambar: paper/images/QLoRA_-_Efficient_Finetuning_of_Quantized_LLMs/QLoRA_-_Efficient_Finetuning_of_Quantized_LLMs.pdf-0003-04.png]
+[Gambar: paper/images/QLoRA_-_Efficient_Finetuning_of_Quantized_LLMs/hal-0003-04.png]
 
 <!-- Start of picture text -->
 127<br>X Int8 = round � absmax( X FP32 ) X FP32 � = round( c FP32 ·  X FP32 ) , (1)<br><!-- End of picture text -->
 
 where _c_ is the _quantization constant_ or _quantization scale_ . Dequantization is the inverse: 
 
-[Gambar: paper/images/QLoRA_-_Efficient_Finetuning_of_Quantized_LLMs/QLoRA_-_Efficient_Finetuning_of_Quantized_LLMs.pdf-0003-06.png]
+[Gambar: paper/images/QLoRA_-_Efficient_Finetuning_of_Quantized_LLMs/hal-0003-06.png]
 
 <!-- Start of picture text -->
 dequant( c FP32 ,  X Int8 ) = X Int8 (2)<br>c FP32 =  X FP32<br><!-- End of picture text -->
@@ -67,7 +67,7 @@ The problem with this approach is that if a large magnitude value (i.e., an outl
 
 **Low-rank Adapters** Low-rank Adapter (LoRA) finetuning [28] is a method that reduces memory requirements by using a small set of trainable parameters, often termed adapters, while not updating the full model parameters which remain fixed. Gradients during stochastic gradient descent are passed through the fixed pretrained model weights to the adapter, which is updated to optimize the loss function. LoRA augments a linear projection through an additional factorized projection. Given a projection **XW** = **Y** with **X** _∈_ R<sup>_b×h_</sup> , **W** _∈_ R<sup>_h×o_</sup> LoRA computes: 
 
-[Gambar: paper/images/QLoRA_-_Efficient_Finetuning_of_Quantized_LLMs/QLoRA_-_Efficient_Finetuning_of_Quantized_LLMs.pdf-0003-09.png]
+[Gambar: paper/images/QLoRA_-_Efficient_Finetuning_of_Quantized_LLMs/hal-0003-09.png]
 
 <!-- Start of picture text -->
 Y =  XW  +  s XL 1 L 2 , (3)<br><!-- End of picture text -->
@@ -96,10 +96,7 @@ The information theoretically optimal data type for zero-mean normal distributio
 
 Once the weight range and data type range match, we can quantize as usual. Step (3) is equivalent to rescaling the standard deviation of the weight tensor to match the standard deviation of the k-bit data type. More formally, we estimate the 2<sup>_k_</sup> values _qi_ of the data type as follows: 
 
-[Gambar: paper/images/QLoRA_-_Efficient_Finetuning_of_Quantized_LLMs/QLoRA_-_Efficient_Finetuning_of_Quantized_LLMs.pdf-0004-09.png]
-
-<!-- Start of picture text -->
-i<br>qi = 1 QX +  QX , (4)<br>2 � � 2 k + 1 � � 2 i k  + 1+ 1 ��<br><!-- End of picture text -->
+[Gambar: paper/images/QLoRA_-_Efficient_Finetuning_of_Quantized_LLMs/hal-0004-09.png]
 
 where _QX_ ( _·_ ) is the quantile function of the standard normal distribution _N_ (0 _,_ 1). A problem for a symmetric k-bit quantization is that this approach does not have an exact representation of zero, which is an important property to quantize padding and other zero-valued elements with no error. To ensure a discrete zeropoint of 0 and to use all 2<sup>_k_</sup> bits for a k-bit datatype, we create an asymmetric data type by estimating the quantiles _qi_ of two ranges _qi_ : 2<sup>_k−_1</sup> for the negative part and 2<sup>_k−_1</sup> + 1 for the positive part and then we unify these sets of _qi_ and remove one of the two zeros that occurs in both sets. We term the resulting data type that has equal expected number of values in each quantization bin _k-bit NormalFloat_ (NFk), since the data type is information-theoretically optimal for zero-centered normally distributed data. A step-by-step visualization of how to construct the NF4 data type and its exact values can be found in Appendix H. 
 
@@ -111,7 +108,7 @@ quantization. On average, for a blocksize of 64, this quantization reduces the m
 
 **QLORA.** Using the components described above, we define QLORA for a single linear layer in the quantized base model with a single LoRA adapter as follows: 
 
-[Gambar: paper/images/QLoRA_-_Efficient_Finetuning_of_Quantized_LLMs/QLoRA_-_Efficient_Finetuning_of_Quantized_LLMs.pdf-0005-03.png]
+[Gambar: paper/images/QLoRA_-_Efficient_Finetuning_of_Quantized_LLMs/hal-0005-03.png]
 
 <!-- Start of picture text -->
 Y BF16 =  X BF16 doubleDequant( c 1 FP32 , c k-bit 2 ,  W NF4 ) +  X BF16 L 1 BF16 L BF16 2 , (5)<br>doubleDequant( c 1 FP32 , c k-bit 2 ,  W k-bit ) = dequant(dequant( c 1 FP32 , c k-bit 2 ) ,  W 4bit ) =  W BF16 , (6)<br><!-- End of picture text -->
@@ -124,7 +121,7 @@ To summarize, QLORA has one storage data type (usually 4-bit NormalFloat) and a 
 
 ## **4 QLoRA vs. Standard Finetuning** 
 
-[Gambar: paper/images/QLoRA_-_Efficient_Finetuning_of_Quantized_LLMs/QLoRA_-_Efficient_Finetuning_of_Quantized_LLMs.pdf-0005-08.png]
+[Gambar: paper/images/QLoRA_-_Efficient_Finetuning_of_Quantized_LLMs/hal-0005-08.png]
 
 <!-- Start of picture text -->
 0.67 4-bit LLaMA<br>0.66<br>0.65<br>0.64<br>0.63<br>0.62<br>Data type<br>0.61 Float<br>NFloat<br>0.60 NFloat + DQ<br>10 10 10 11<br>Total model bits<br>Mean zeroshot accuracy<br><!-- End of picture text -->
@@ -298,160 +295,6 @@ All in all, we believe that QLORA will have a broadly positive impact making the
 
 We thank Aditya Kusupati, Ofir Press, Ashish Sharma, Margaret Li, Raphael Olivier, Zihao Ye, and Evangelia Spiliopoulou for their valuable feedback. We thank Norah Altriri for providing us with an intuitive NF4 visualization. We thank Felix Petersen for a discussion on distributional quantization and its relationship to quantile quantization. Our research was facilitated by the advanced computational, storage, and networking infrastructure of the Hyak supercomputer system at the University of Washington. We thank the Hyak team for ensuring a smooth operation. We thank the beta testers of the bitsandbytes library, in particular Alex Birch and Alyssa Vance. We thank Younes Belkada for help with the integration of our software into the Hugging Face transformers stack. 
 
-## **References** 
-
-- [1] S. An, Y. Li, Z. Lin, Q. Liu, B. Chen, Q. Fu, W. Chen, N. Zheng, and J.-G. Lou. Input-tuning: Adapting unfamiliar inputs to frozen pretrained models. _arXiv preprint arXiv:2203.03131_ , 2022. 
-
-- [2] A. Askell, Y. Bai, A. Chen, D. Drain, D. Ganguli, T. Henighan, A. Jones, N. Joseph, B. Mann, N. DasSarma, et al. A general language assistant as a laboratory for alignment. _arXiv preprint arXiv:2112.00861_ , 2021. 
-
-- [3] S. H. Bach, V. Sanh, Z.-X. Yong, A. Webson, C. Raffel, N. V. Nayak, A. Sharma, T. Kim, M. S. Bari, T. Fevry, et al. Promptsource: An integrated development environment and repository for natural language prompts. _arXiv preprint arXiv:2202.01279_ , 2022. 
-
-- [4] Y. Bai, A. Jones, K. Ndousse, A. Askell, A. Chen, N. DasSarma, D. Drain, S. Fort, D. Ganguli, T. Henighan, et al. Training a helpful and harmless assistant with reinforcement learning from human feedback. _arXiv preprint arXiv:2204.05862_ , 2022. 
-
-- [5] Y. Bai, S. Kadavath, S. Kundu, A. Askell, J. Kernion, A. Jones, A. Chen, A. Goldie, A. Mirhoseini, C. McKinnon, et al. Constitutional ai: Harmlessness from ai feedback. _arXiv preprint arXiv:2212.08073_ , 2022. 
-
-- [6] E. M. Bender, T. Gebru, A. McMillan-Major, and S. Shmitchell. On the dangers of stochastic parrots: Can language models be too big? In _Proceedings of the 2021 ACM conference on fairness, accountability, and transparency_ , pages 610–623, 2021. 
-
-- [7] S. Biderman, H. Schoelkopf, Q. Anthony, H. Bradley, K. O’Brien, E. Hallahan, M. A. Khan, S. Purohit, U. S. Prashanth, E. Raff, et al. Pythia: A suite for analyzing large language models across training and scaling. _arXiv preprint arXiv:2304.01373_ , 2023. 
-
-- [8] R. Bommasani, D. A. Hudson, E. Adeli, R. Altman, S. Arora, S. von Arx, M. S. Bernstein, J. Bohg, A. Bosselut, E. Brunskill, et al. On the opportunities and risks of foundation models. _arXiv preprint arXiv:2108.07258_ , 2021. 
-
-- [9] T. Chen, B. Xu, C. Zhang, and C. Guestrin. Training deep nets with sublinear memory cost. _arXiv preprint arXiv:1604.06174_ , 2016. 
-
-- [10] W.-L. Chiang, Z. Li, Z. Lin, Y. Sheng, Z. Wu, H. Zhang, L. Zheng, S. Zhuang, Y. Zhuang, J. E. Gonzalez, I. Stoica, and E. P. Xing. Vicuna: An open-source chatbot impressing gpt-4 with 90%* chatgpt quality, March 2023. URL `https://lmsys.org/blog/2023-03-30-vicuna/` . 
-
-- [11] P. F. Christiano, J. Leike, T. Brown, M. Martic, S. Legg, and D. Amodei. Deep reinforcement learning from human preferences. _Advances in neural information processing systems_ , 30, 2017. 
-
-- [12] H. W. Chung, L. Hou, S. Longpre, B. Zoph, Y. Tay, W. Fedus, E. Li, X. Wang, M. Dehghani, S. Brahma, et al. Scaling instruction-finetuned language models. _arXiv preprint arXiv:2210.11416_ , 2022. 
-
-- [13] T. Dettmers and L. Zettlemoyer. The case for 4-bit precision: k-bit inference scaling laws. _arXiv preprint arXiv:2212.09720_ , 2022. 
-
-- [14] T. Dettmers, M. Lewis, Y. Belkada, and L. Zettlemoyer. LLM.int8(): 8-bit matrix multiplication for transformers at scale. _Advances in Neural Information Processing Systems 35: Annual Conference on Neural Information Processing Systems 2022, NeurIPS 2022_ , 2022. 
-
-- [15] T. Dettmers, M. Lewis, S. Shleifer, and L. Zettlemoyer. 8-bit optimizers via block-wise quantization. _9th International Conference on Learning Representations, ICLR_ , 2022. 
-
-- [16] A. E. Elo. The proposed uscf rating system. its development, theory, and applications. _Chess Life_ , 22(8):242–247, 1967. 
-
-- [17] A. E. Elo. _The rating of chessplayers, past and present_ . Arco Pub., 1978. 
-
-- [18] E. Frantar, S. Ashkboos, T. Hoefler, and D. Alistarh. Gptq: Accurate post-training quantization for generative pre-trained transformers. _arXiv preprint arXiv:2210.17323_ , 2022. 
-
-- [19] J. Fu, S.-K. Ng, Z. Jiang, and P. Liu. Gptscore: Evaluate as you desire. _arXiv preprint arXiv:2302.04166_ , 2023. 
-
-- [20] X. Geng, A. Gudibande, H. Liu, E. Wallace, P. Abbeel, S. Levine, and D. Song. Koala: A dialogue model for academic research. Blog post, April 2023. URL `https://bair.berkeley. edu/blog/2023/04/03/koala/` . 
-
-- [21] A. Glaese, N. McAleese, M. Tr˛ebacz, J. Aslanides, V. Firoiu, T. Ewalds, M. Rauh, L. Weidinger, M. Chadwick, P. Thacker, et al. Improving alignment of dialogue agents via targeted human judgements. _arXiv preprint arXiv:2209.14375_ , 2022. 
-
-- [22] S. Gururangan, S. Swayamdipta, O. Levy, R. Schwartz, S. R. Bowman, and N. A. Smith. Annotation artifacts in natural language inference data. _arXiv preprint arXiv:1803.02324_ , 2018. 
-
-- [23] J. Henderson, S. Ruder, et al. Compacter: Efficient low-rank hypercomplex adapter layers. In _Advances in Neural Information Processing Systems_ , 2021. 
-
-- [24] D. Hendrycks, C. Burns, S. Basart, A. Zou, M. Mazeika, D. Song, and J. Steinhardt. Measuring massive multitask language understanding. In _International Conference on Learning Representations_ , 2020. 
-
-- [25] A. Holtzman, J. Buys, L. Du, M. Forbes, and Y. Choi. The curious case of neural text degeneration. In _International Conference on Learning Representations_ , 2020. 
-
-- [26] O. Honovich, T. Scialom, O. Levy, and T. Schick. Unnatural instructions: Tuning language models with (almost) no human labor. _arXiv preprint arXiv:2212.09689_ , 2022. 
-
-- [27] N. Houlsby, A. Giurgiu, S. Jastrzebski, B. Morrone, Q. De Laroussilhe, A. Gesmundo, M. Attariyan, and S. Gelly. Parameter-efficient transfer learning for nlp. In _International Conference on Machine Learning_ , pages 2790–2799. PMLR, 2019. 
-
-- [28] E. J. Hu, Y. Shen, P. Wallis, Z. Allen-Zhu, Y. Li, S. Wang, L. Wang, and W. Chen. Lora: Low-rank adaptation of large language models. _arXiv preprint arXiv:2106.09685_ , 2021. 
-
-- [29] S. Iyer, X. V. Lin, R. Pasunuru, T. Mihaylov, D. Simig, P. Yu, K. Shuster, T. Wang, Q. Liu, P. S. Koura, et al. Opt-iml: Scaling language model instruction meta learning through the lens of generalization. _arXiv preprint arXiv:2212.12017_ , 2022. 
-
-- [30] A. Köksal, T. Schick, A. Korhonen, and H. Schütze. Longform: Optimizing instruction tuning for long text generation with corpus extraction. _arXiv preprint arXiv:2304.08460_ , 2023. 
-
-- [31] A. Köpf, Y. Kilcher, D. von Rütte, S. Anagnostidis, Z.-R. Tam, K. Stevens, A. Barhoum, N. M. Duc, O. Stanley, R. Nagyfi, et al. Openassistant conversations–democratizing large language model alignment. _arXiv preprint arXiv:2304.07327_ , 2023. 
-
-- [32] LAION. Open-instruction-generalist dataset. `https://github.com/LAION-AI/ Open-Instruction-Generalist` , 2023. 
-
-- [33] B. Lester, R. Al-Rfou, and N. Constant. The power of scale for parameter-efficient prompt tuning. _arXiv preprint arXiv:2104.08691_ , 2021. 
-
-- [34] X. L. Li and P. Liang. Prefix-tuning: Optimizing continuous prompts for generation. _arXiv preprint arXiv:2101.00190_ , 2021. 
-
-- [35] P. Liang, R. Bommasani, T. Lee, D. Tsipras, D. Soylu, M. Yasunaga, Y. Zhang, D. Narayanan, Y. Wu, A. Kumar, et al. Holistic evaluation of language models. _arXiv preprint arXiv:2211.09110_ , 2022. 
-
-- [36] T. Liao, R. Taori, I. D. Raji, and L. Schmidt. Are we learning yet? a meta review of evaluation failures across machine learning. In _Thirty-fifth Conference on Neural Information Processing Systems Datasets and Benchmarks Track (Round 2)_ , 2021. 
-
-- [37] H. Liu, D. Tam, M. Muqeeth, J. Mohta, T. Huang, M. Bansal, and C. A. Raffel. Few-shot parameter-efficient fine-tuning is better and cheaper than in-context learning. _Advances in Neural Information Processing Systems_ , 35:1950–1965, 2022. 
-
-- [38] Y. Liu, M. Ott, N. Goyal, J. Du, M. Joshi, D. Chen, O. Levy, M. Lewis, L. Zettlemoyer, and V. Stoyanov. Roberta: A robustly optimized bert pretraining approach. _arXiv preprint arXiv:1907.11692_ , 2019. 
-
-- [39] S. Longpre, L. Hou, T. Vu, A. Webson, H. W. Chung, Y. Tay, D. Zhou, Q. V. Le, B. Zoph, J. Wei, et al. The flan collection: Designing data and methods for effective instruction tuning. _arXiv preprint arXiv:2301.13688_ , 2023. 
-
-- [40] S. Min, M. Lewis, L. Zettlemoyer, and H. Hajishirzi. Metaicl: Learning to learn in context. _arXiv preprint arXiv:2110.15943_ , 2021. 
-
-- [41] A. Nematzadeh, K. Burns, E. Grant, A. Gopnik, and T. Griffiths. Evaluating theory of mind in question answering. In _Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing_ , pages 2392–2400, 2018. 
-
-- [42] OpenAI. Gpt-4 technical report. _arXiv_ , 2023. 
-
-- [43] L. Ouyang, J. Wu, X. Jiang, D. Almeida, C. Wainwright, P. Mishkin, C. Zhang, S. Agarwal, K. Slama, A. Ray, et al. Training language models to follow instructions with human feedback. _Advances in Neural Information Processing Systems_ , 35:27730–27744, 2022. 
-
-- [44] G. Park, B. Park, S. J. Kwon, B. Kim, Y. Lee, and D. Lee. nuqmm: Quantized matmul for efficient inference of large-scale generative language models. _arXiv preprint arXiv:2206.09557_ , 2022. 
-
-- [45] B. Peng, C. Li, P. He, M. Galley, and J. Gao. Instruction tuning with gpt-4. _arXiv preprint arXiv:2304.03277_ , 2023. 
-
-- [46] F. Petersen and T. Sutter. Distributional Quantization. 2023. URL `https://github.com/ Felix-Petersen/distquant` . 
-
-- [47] A. Poliak, J. Naradowsky, A. Haldar, R. Rudinger, and B. Van Durme. Hypothesis only baselines in natural language inference. In _Proceedings of the Seventh Joint Conference on Lexical and Computational Semantics_ , pages 180–191, 2018. 
-
-- [48] R. Pope, S. Douglas, A. Chowdhery, J. Devlin, J. Bradbury, A. Levskaya, J. Heek, K. Xiao, S. Agrawal, and J. Dean. Efficiently scaling transformer inference. _arXiv preprint arXiv:2211.05102_ , 2022. 
-
-- [49] G. Qin and J. Eisner. Learning how to ask: Querying lms with mixtures of soft prompts. _arXiv preprint arXiv:2104.06599_ , 2021. 
-
-- [50] C. Raffel, N. Shazeer, A. Roberts, K. Lee, S. Narang, M. Matena, Y. Zhou, W. Li, and P. J. Liu. Exploring the limits of transfer learning with a unified text-to-text transformer. _J. Mach. Learn. Res._ , 21(1), jan 2020. ISSN 1532-4435. 
-
-- [51] V. Sanh, A. Webson, C. Raffel, S. H. Bach, L. Sutawika, Z. Alyafeai, A. Chaffin, A. Stiegler, T. L. Scao, A. Raja, et al. Multitask prompted training enables zero-shot task generalization. _arXiv preprint arXiv:2110.08207_ , 2021. 
-
-- [52] M. Sap, R. LeBras, D. Fried, and Y. Choi. Neural theory-of-mind? on the limits of social intelligence in large lms. _arXiv preprint arXiv:2210.13312_ , 2022. 
-
-- [53] T. L. Scao, A. Fan, C. Akiki, E. Pavlick, S. Ili´c, D. Hesslow, R. Castagné, A. S. Luccioni, F. Yvon, M. Gallé, et al. Bloom: A 176b-parameter open-access multilingual language model. _arXiv preprint arXiv:2211.05100_ , 2022. 
-
-- [54] S. Shaphiro and M. Wilk. An analysis of variance test for normality. _Biometrika_ , 52(3):591–611, 1965. 
-
-- [55] Y.-L. Sung, V. Nair, and C. A. Raffel. Training neural networks with fixed sparse masks. _Advances in Neural Information Processing Systems_ , 34:24193–24205, 2021. 
-
-- [56] R. Taori, I. Gulrajani, T. Zhang, Y. Dubois, X. Li, C. Guestrin, P. Liang, and T. B. Hashimoto. Stanford alpaca: An instruction-following llama model. `https://github.com/tatsu-lab/ stanford_alpaca` , 2023. 
-
-- [57] R. Thoppilan, D. De Freitas, J. Hall, N. Shazeer, A. Kulshreshtha, H.-T. Cheng, A. Jin, T. Bos, L. Baker, Y. Du, et al. Lamda: Language models for dialog applications. _arXiv preprint arXiv:2201.08239_ , 2022. 
-
-- [58] H. Touvron, T. Lavril, G. Izacard, X. Martinet, M.-A. Lachaux, T. Lacroix, B. Rozière, N. Goyal, E. Hambro, F. Azhar, et al. Llama: Open and efficient foundation language models. _arXiv preprint arXiv:2302.13971_ , 2023. 
-
-- [59] A. Wang, A. Singh, J. Michael, F. Hill, O. Levy, and S. R. Bowman. Glue: A multitask benchmark and analysis platform for natural language understanding. _arXiv preprint arXiv:1804.07461_ , 2018. 
-
-- [60] Y. Wang, Y. Kordi, S. Mishra, A. Liu, N. A. Smith, D. Khashabi, and H. Hajishirzi. Self-instruct: Aligning language model with self generated instructions. _arXiv preprint arXiv:2212.10560_ , 2022. 
-
-- [61] Y. Wang, S. Mishra, P. Alipoormolabashi, Y. Kordi, A. Mirzaei, A. Arunkumar, A. Ashok, A. S. Dhanasekaran, A. Naik, D. Stap, et al. Super-naturalinstructions:generalization via declarative instructions on 1600+ tasks. In _EMNLP_ , 2022. 
-
-- [62] Y. Wang, S. Mishra, P. Alipoormolabashi, Y. Kordi, A. Mirzaei, A. Naik, A. Ashok, A. S. Dhanasekaran, A. Arunkumar, D. Stap, et al. Super-naturalinstructions: Generalization via declarative instructions on 1600+ nlp tasks. In _Proceedings of the 2022 Conference on Empirical Methods in Natural Language Processing_ , pages 5085–5109, 2022. 
-
-- [63] J. Wei, M. Bosma, V. Y. Zhao, K. Guu, A. W. Yu, B. Lester, N. Du, A. M. Dai, and Q. V. Le. Finetuned language models are zero-shot learners. _arXiv preprint arXiv:2109.01652_ , 2021. 
-
-- [64] J. Wei, X. Wang, D. Schuurmans, M. Bosma, F. Xia, E. H. Chi, Q. V. Le, D. Zhou, et al. Chain-of-thought prompting elicits reasoning in large language models. In _Advances in Neural Information Processing Systems_ , 2022. 
-
-- [65] T. Wolf, L. Debut, V. Sanh, J. Chaumond, C. Delangue, A. Moi, P. Cistac, T. Rault, R. Louf, M. Funtowicz, et al. Huggingface’s transformers: State-of-the-art natural language processing. _arXiv preprint arXiv:1910.03771_ , 2019. 
-
-- [66] M. Wortsman, T. Dettmers, L. Zettlemoyer, A. Morcos, A. Farhadi, and L. Schmidt. Stable and low-precision training for large-scale vision-language models. _arXiv preprint arXiv:2304.13013_ , 2023. 
-
-- [67] G. Xiao, J. Lin, M. Seznec, J. Demouth, and S. Han. Smoothquant: Accurate and efficient post-training quantization for large language models. _arXiv preprint arXiv:2211.10438_ , 2022. 
-
-- [68] T. Xie, C. H. Wu, P. Shi, R. Zhong, T. Scholak, M. Yasunaga, C.-S. Wu, M. Zhong, P. Yin, S. I. Wang, et al. Unifiedskg: Unifying and multi-tasking structured knowledge grounding with text-to-text language models. _arXiv preprint arXiv:2201.05966_ , 2022. 
-
-- [69] Z. Yang, P. Qi, S. Zhang, Y. Bengio, W. Cohen, R. Salakhutdinov, and C. D. Manning. Hotpotqa: A dataset for diverse, explainable multi-hop question answering. In _Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing_ , pages 2369–2380, 2018. 
-
-- [70] Z. Yao, R. Y. Aminabadi, M. Zhang, X. Wu, C. Li, and Y. He. Zeroquant: Efficient and affordable post-training quantization for large-scale transformers. _arXiv preprint arXiv:2206.01861_ , 2022. 
-
-- [71] E. B. Zaken, S. Ravfogel, and Y. Goldberg. Bitfit: Simple parameter-efficient fine-tuning for transformer-based masked language-models. _arXiv preprint arXiv:2106.10199_ , 2021. 
-
-- [72] A. Zeng, X. Liu, Z. Du, Z. Wang, H. Lai, M. Ding, Z. Yang, Y. Xu, W. Zheng, X. Xia, et al. Glm-130b: An open bilingual pre-trained model. _arXiv preprint arXiv:2210.02414_ , 2022. 
-
-- [73] S. Zhang, S. Roller, N. Goyal, M. Artetxe, M. Chen, S. Chen, C. Dewan, M. Diab, X. Li, X. V. Lin, et al. Opt: Open pre-trained transformer language models. _arXiv preprint arXiv:2205.01068_ , 2022. 
-
-- [74] R. Zhong, K. Lee, Z. Zhang, and D. Klein. Adapting language models for zero-shot learning by meta-tuning on dataset and prompt collections. _arXiv preprint arXiv:2104.04670_ , 2021. 
-
-[Gambar: paper/images/QLoRA_-_Efficient_Finetuning_of_Quantized_LLMs/QLoRA_-_Efficient_Finetuning_of_Quantized_LLMs.pdf-0016-00.png]
-
-**Figure 3:** Speedups of NF4 inference for batch size 1 compared to 16-bit inference for different GPUs. We see that RTX 3090/4090 and A40 GPUs have large speedups of 2.9-4.0x while other GPUs have speedups in the range 1.1-1.5x. The difference between GPUs is mostly caused by poor instruction throughput bottlenecks. 
-
 ## **A Inference Speedups for NF4** 
 
 The speedups for single batch inference for NF4 compare to 16-bit float are shown in Figure 3. 
@@ -494,7 +337,7 @@ We do a hyperparameter search for LoRA over the following variables: LoRA dropou
 
 We find that LoRA dropout 0.05 is useful for small models (7B, 13B), but not for larger models (33B, 65B). We find LoRA _r_ is unrelated to final performance if LoRA is used on all layers as can be seen in Figure 4 
 
-[Gambar: paper/images/QLoRA_-_Efficient_Finetuning_of_Quantized_LLMs/QLoRA_-_Efficient_Finetuning_of_Quantized_LLMs.pdf-0017-09.png]
+[Gambar: paper/images/QLoRA_-_Efficient_Finetuning_of_Quantized_LLMs/hal-0017-09.png]
 
 <!-- Start of picture text -->
 65.0<br>64.8<br>64.6<br>bits<br>64.4 4<br>64.2<br>64.0<br>8 16 32 64<br>LoRA r<br>RougeL<br><!-- End of picture text -->
@@ -535,7 +378,7 @@ When using the standard practice of applying LoRA to query and value attention p
 
 We provide the exact hyperparameters used in our QLORA finetuning experiments. We find hyperparameters to be largely robust across datasets. We use the MMLU 5-shot dev set for validation 
 
-[Gambar: paper/images/QLoRA_-_Efficient_Finetuning_of_Quantized_LLMs/QLoRA_-_Efficient_Finetuning_of_Quantized_LLMs.pdf-0019-00.png]
+[Gambar: paper/images/QLoRA_-_Efficient_Finetuning_of_Quantized_LLMs/hal-0019-00.png]
 
 <!-- Start of picture text -->
 64<br>63<br>62<br>bits<br>4<br>61<br>16<br>60<br>Model<br>QLoRA-All QLoRA-FFNQLoRA-AttentionAlpaca (ours)Stanford-Alpaca<br>RougeL<br><!-- End of picture text -->
@@ -841,15 +684,15 @@ While it is commonly assumed that trained neural network weights are mostly norm
 
 The memory footpring for QLoRA training with different LLaMA base models can be seen in Figure 8. We see that the 33B model does not quite fit into a 24 GB and that paged optimizers are needed to train it. Depicted is also batch size 1 with a sequence length of 512 and gradient checkpointning. This means, if one uses a larger batch size, or if a long sequence is processed, the activation gradient might consume a considerable amount of memory. 
 
-[Gambar: paper/images/QLoRA_-_Efficient_Finetuning_of_Quantized_LLMs/QLoRA_-_Efficient_Finetuning_of_Quantized_LLMs.pdf-0027-00.png]
+[Gambar: paper/images/QLoRA_-_Efficient_Finetuning_of_Quantized_LLMs/hal-0027-00.png]
 
 **Figure 6:** The crowdsourcing form used by human annotators. 
 
-[Gambar: paper/images/QLoRA_-_Efficient_Finetuning_of_Quantized_LLMs/QLoRA_-_Efficient_Finetuning_of_Quantized_LLMs.pdf-0027-02.png]
+[Gambar: paper/images/QLoRA_-_Efficient_Finetuning_of_Quantized_LLMs/hal-0027-02.png]
 
 **Figure 7:** Steps required to construct the NF4 data type. Equidistant values of the probability density functions are converted to Z-scores through the quantile function. To ensure the usage of all 16 values the distribution is asymmetric. As such, one half of the normal distribution has 8 and the other 7 probability values. A zero is included to have a discrete zero point. All z-scores and zero are concatenated and then normalized into the range [ _−_ 1 _,_ 1] to receive the final NF4 data type. 
 
-[Gambar: paper/images/QLoRA_-_Efficient_Finetuning_of_Quantized_LLMs/QLoRA_-_Efficient_Finetuning_of_Quantized_LLMs.pdf-0028-00.png]
+[Gambar: paper/images/QLoRA_-_Efficient_Finetuning_of_Quantized_LLMs/hal-0028-00.png]
 
 <!-- Start of picture text -->
 Input gradient Optimizer Weight gradient Adapters Model<br>100%<br>75%<br>50%<br>25%<br>0%<br>7B (6.9 GB) 13B (11.3 GB) 33B (24.7 GB) 65B (45.0 GB)<br>LLaMA model size<br><!-- End of picture text -->

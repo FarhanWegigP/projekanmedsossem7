@@ -1,5 +1,5 @@
 ---
-sumber: paper/Measuring nominal scale agreement among many raters.pdf
+sumber: paper\Measuring nominal scale agreement among many raters.pdf
 doi: -
 ---
 
@@ -39,19 +39,19 @@ The extent of agreement among the _n_ raters for the ith subject may be indexed 
 
 Thus, _l\ = i; P-,_ = .40; etc. The overall extent of agreement may then be measured by the mean of the P<s, say, 
 
-[Gambar: paper/images/Measuring_nominal_scale_agreement_among_many_raters/Measuring_nominal_scale_agreement_among_many_raters.pdf-0002-05.png]
+[Gambar: paper/images/Measuring_nominal_scale_agreement_among_many_raters/hal-0002-05.png]
 
 <!-- Start of picture text -->
 P ~ ,V'V =2  P- '<br><!-- End of picture text -->
 
-[Gambar: paper/images/Measuring_nominal_scale_agreement_among_many_raters/Measuring_nominal_scale_agreement_among_many_raters.pdf-0002-06.png]
+[Gambar: paper/images/Measuring_nominal_scale_agreement_among_many_raters/hal-0002-06.png]
 
 <!-- Start of picture text -->
 [3]<br><!-- End of picture text -->
 
 For the data of Table 1, 
 
-[Gambar: paper/images/Measuring_nominal_scale_agreement_among_many_raters/Measuring_nominal_scale_agreement_among_many_raters.pdf-0002-08.png]
+[Gambar: paper/images/Measuring_nominal_scale_agreement_among_many_raters/hal-0002-08.png]
 
 <!-- Start of picture text -->
 1<br>(30)(6)(5) (680 - 30 X 6) = .5556. [4]<br><!-- End of picture text -->
@@ -60,7 +60,7 @@ The value _P —_ .5556 may be interpreted as follows. Let a subject be selected
 
 It is clear, however, that some degree of agreement is to be expected solely on the basis of chance. In fact, if the raters made their assignments purely at random, one would expect the mean proportion of agreement to be 
 
-[Gambar: paper/images/Measuring_nominal_scale_agreement_among_many_raters/Measuring_nominal_scale_agreement_among_many_raters.pdf-0002-11.png]
+[Gambar: paper/images/Measuring_nominal_scale_agreement_among_many_raters/hal-0002-11.png]
 
 <!-- Start of picture text -->
 P,  = S  p f . [5]<br><!-- End of picture text -->
@@ -107,26 +107,26 @@ TABLE 1
 
 The quantity 1 — _Pe_ measures the degree of agreement attainable over and above what would be predicted by chance. The degree of agreement actually attained in excess of chance is _P — Pe,_ so that a normalized measure of overall agreement, corrected for the amount expected by chance, is 
 
-[Gambar: paper/images/Measuring_nominal_scale_agreement_among_many_raters/Measuring_nominal_scale_agreement_among_many_raters.pdf-0002-16.png]
+[Gambar: paper/images/Measuring_nominal_scale_agreement_among_many_raters/hal-0002-16.png]
 
 <!-- Start of picture text -->
 P-P.<br>l-p e [7]<br><!-- End of picture text -->
 
 For the data of Table 1, 
 
-[Gambar: paper/images/Measuring_nominal_scale_agreement_among_many_raters/Measuring_nominal_scale_agreement_among_many_raters.pdf-0002-18.png]
+[Gambar: paper/images/Measuring_nominal_scale_agreement_among_many_raters/hal-0002-18.png]
 
 <!-- Start of picture text -->
 .5556 - .2201<br><!-- End of picture text -->
 
 An equivalent expression for _K_ is 
 
-[Gambar: paper/images/Measuring_nominal_scale_agreement_among_many_raters/Measuring_nominal_scale_agreement_among_many_raters.pdf-0003-03.png]
+[Gambar: paper/images/Measuring_nominal_scale_agreement_among_many_raters/hal-0003-03.png]
 
 <!-- Start of picture text -->
 ff k It<br>\n(n - ^,  /; ' 2) M +  (n - T)(n -  3)( 2 />/) 2  - 2(n  - 2) 2 />/<br><!-- End of picture text -->
 
-[Gambar: paper/images/Measuring_nominal_scale_agreement_among_many_raters/Measuring_nominal_scale_agreement_among_many_raters.pdf-0003-04.png]
+[Gambar: paper/images/Measuring_nominal_scale_agreement_among_many_raters/hal-0003-04.png]
 
 <!-- Start of picture text -->
 [13]<br><!-- End of picture text -->
@@ -137,7 +137,7 @@ It seems reasonable to interpret the absence of real agreement among the _n_ rat
 
 and 
 
-[Gambar: paper/images/Measuring_nominal_scale_agreement_among_many_raters/Measuring_nominal_scale_agreement_among_many_raters.pdf-0003-08.png]
+[Gambar: paper/images/Measuring_nominal_scale_agreement_among_many_raters/hal-0003-08.png]
 
 <!-- Start of picture text -->
 X [2«2 /;/ + «(« - 1)(2  p *)*•]. [14]<br><!-- End of picture text -->
@@ -146,19 +146,19 @@ Thus,
 
 If .V, the number of subjects, is large, we may assume that the proportions _pi, . . ., pk_ given by Equation 1 are constants so that by Equation 9, _K_ is essentially a function only of the random variable 2;2yWiy<sup>2</sup> . We assume further that even though _pi, . . ., pk_ are held constant, A' is large enough so that the sum of the squared numbers of assignments for the _ith_ subject, 2y«t-y<sup>2</sup> , is independent of that for the _i'th_ subject, 2y w,--y2. Thus, if :V is large, the variance of _K_ under the hypothesis of no agreement beyond chance is approximately equal to 
 
-[Gambar: paper/images/Measuring_nominal_scale_agreement_among_many_raters/Measuring_nominal_scale_agreement_among_many_raters.pdf-0003-11.png]
+[Gambar: paper/images/Measuring_nominal_scale_agreement_among_many_raters/hal-0003-11.png]
 
 <!-- Start of picture text -->
 +2(» - 2) 2 />,-'], [15]<br>./<br><!-- End of picture text -->
 
 and, because 2,- Var(2/»//<sup>2</sup> ) = .V Var(2/H,,<sup>2</sup> ), therefore 
 
-[Gambar: paper/images/Measuring_nominal_scale_agreement_among_many_raters/Measuring_nominal_scale_agreement_among_many_raters.pdf-0003-13.png]
+[Gambar: paper/images/Measuring_nominal_scale_agreement_among_many_raters/hal-0003-13.png]
 
 <!-- Start of picture text -->
 Var(/c) =<br>.\n(n -  1)<br>2  pf - (2,i  - 3)( 2 />, 2 ) 2  + 2(w - 2) 2 /)/''<br>X ./'  _ _ -'<br>d-27/ 2 ) 2 ^<br>[16]<br><!-- End of picture text -->
 
-[Gambar: paper/images/Measuring_nominal_scale_agreement_among_many_raters/Measuring_nominal_scale_agreement_among_many_raters.pdf-0003-14.png]
+[Gambar: paper/images/Measuring_nominal_scale_agreement_among_many_raters/hal-0003-14.png]
 
 <!-- Start of picture text -->
 2 Var( 2'<br><!-- End of picture text -->
@@ -169,17 +169,17 @@ Now,
 
 Var(S »,-;») = 
 
-[Gambar: paper/images/Measuring_nominal_scale_agreement_among_many_raters/Measuring_nominal_scale_agreement_among_many_raters.pdf-0003-18.png]
+[Gambar: paper/images/Measuring_nominal_scale_agreement_among_many_raters/hal-0003-18.png]
 
 <!-- Start of picture text -->
 = (30X6)(5)<br><!-- End of picture text -->
 
-[Gambar: paper/images/Measuring_nominal_scale_agreement_among_many_raters/Measuring_nominal_scale_agreement_among_many_raters.pdf-0003-19.png]
+[Gambar: paper/images/Measuring_nominal_scale_agreement_among_many_raters/hal-0003-19.png]
 
 <!-- Start of picture text -->
 X .2201""" - " (9_)(.0484) ~  + (2)(4)(.0529)<br>-[/.;( 2 «,.,2)]2. [ii]<br><!-- End of picture text -->
 
-[Gambar: paper/images/Measuring_nominal_scale_agreement_among_many_raters/Measuring_nominal_scale_agreement_among_many_raters.pdf-0003-20.png]
+[Gambar: paper/images/Measuring_nominal_scale_agreement_among_many_raters/hal-0003-20.png]
 
 <!-- Start of picture text -->
 = .000759,  [17]<br><!-- End of picture text -->
@@ -188,7 +188,7 @@ The required moments are found lo be
 
 and the standard error (SF) of _K_ is ap7-:(2«;y<sup>4</sup> ) = » + »(»- 1) proximately _i_ 
 
-[Gambar: paper/images/Measuring_nominal_scale_agreement_among_many_raters/Measuring_nominal_scale_agreement_among_many_raters.pdf-0003-23.png]
+[Gambar: paper/images/Measuring_nominal_scale_agreement_among_many_raters/hal-0003-23.png]
 
 <!-- Start of picture text -->
 SF(K) = .028. [18]<br><!-- End of picture text -->
@@ -197,7 +197,7 @@ Under the hypothesis of no agreement beyond [12] chance, (c/SE(«) will, by the 
 
 standard normal variate. In our case, 
 
-[Gambar: paper/images/Measuring_nominal_scale_agreement_among_many_raters/Measuring_nominal_scale_agreement_among_many_raters.pdf-0004-03.png]
+[Gambar: paper/images/Measuring_nominal_scale_agreement_among_many_raters/hal-0004-03.png]
 
 <!-- Start of picture text -->
 -^-SEW =--.028 = 154' [19]<br><!-- End of picture text -->
@@ -227,12 +227,12 @@ Var(«,j<sup>2</sup> ) = _npflj_
 
 X [(1 + _2(n_ - l)/>y)<sup>2</sup> + _2(n -_ l)/w][22] Therefore, the approximate variance of _KJ_ is [1 -f- _2(n_ — 1)A>D2 ~*~ "*'• ~ 1 ^ A " • Varfa) = 77-7-— _-._ 
 
-[Gambar: paper/images/Measuring_nominal_scale_agreement_among_many_raters/Measuring_nominal_scale_agreement_among_many_raters.pdf-0004-13.png]
+[Gambar: paper/images/Measuring_nominal_scale_agreement_among_many_raters/hal-0004-13.png]
 
 <!-- Start of picture text -->
 [23]<br><!-- End of picture text -->
 
-[Gambar: paper/images/Measuring_nominal_scale_agreement_among_many_raters/Measuring_nominal_scale_agreement_among_many_raters.pdf-0004-14.png]
+[Gambar: paper/images/Measuring_nominal_scale_agreement_among_many_raters/hal-0004-14.png]
 
 <!-- Start of picture text -->
 iij  - 1) S  Ha- - Xnpj<br>-, C20]<br>.\n(n  —<br>-1)<br><!-- End of picture text -->
@@ -241,7 +241,7 @@ where _pj_ is defined by Equation 1.
 
 Under the hypothesis of no agreement beyond chance, we would expect this probability to equal the unconditional probability of an assignment to category _j,_ namely _pj._ A measure of the extent of agreement beyond chance in assignment to category _j_ is then 
 
-[Gambar: paper/images/Measuring_nominal_scale_agreement_among_many_raters/Measuring_nominal_scale_agreement_among_many_raters.pdf-0004-17.png]
+[Gambar: paper/images/Measuring_nominal_scale_agreement_among_many_raters/hal-0004-17.png]
 
 <!-- Start of picture text -->
 1  — pj<br>A'<br>S (n -<br>, [21]<br>Nn(n —<br><!-- End of picture text -->
@@ -252,7 +252,7 @@ The hypothesis may be tested by referring the quantity /c//SE(/Cj) = /Cj/"VVar((
 
 Table 2 gives summary statistics for each of the five categories. The calculations for Category 1 (consisting of involutional melancholia, manic-depressive depression, and psychotic depression) are illustrated in detail. Since Z,-w,-i2 = 72, and _pi_ = .144, the basic index is, by Equation 20, 
 
-[Gambar: paper/images/Measuring_nominal_scale_agreement_among_many_raters/Measuring_nominal_scale_agreement_among_many_raters.pdf-0004-21.png]
+[Gambar: paper/images/Measuring_nominal_scale_agreement_among_many_raters/hal-0004-21.png]
 
 <!-- Start of picture text -->
 - _ 72 - (30)(6)(.144) _<br>Pl ~  "(30)(6)(5)(.144) ~ '356)<br><!-- End of picture text -->
@@ -261,7 +261,7 @@ indicating that, given that one assignment of a subject is to Category 1, the ch
 
 By Equation 21, 
 
-[Gambar: paper/images/Measuring_nominal_scale_agreement_among_many_raters/Measuring_nominal_scale_agreement_among_many_raters.pdf-0004-24.png]
+[Gambar: paper/images/Measuring_nominal_scale_agreement_among_many_raters/hal-0004-24.png]
 
 <!-- Start of picture text -->
 [25]<br>1 - .144<br><!-- End of picture text -->
@@ -272,7 +272,7 @@ If .V is large, we can assume that _pj_ is a constant and, even with this restri
 
 Var(«,) 
 
-[Gambar: paper/images/Measuring_nominal_scale_agreement_among_many_raters/Measuring_nominal_scale_agreement_among_many_raters.pdf-0004-28.png]
+[Gambar: paper/images/Measuring_nominal_scale_agreement_among_many_raters/hal-0004-28.png]
 
 <!-- Start of picture text -->
 f (2)(S)(.144)(.8S6)<br>(30)(6)(5)»(.144)(.856)<br>= .0130, [26]<br><!-- End of picture text -->

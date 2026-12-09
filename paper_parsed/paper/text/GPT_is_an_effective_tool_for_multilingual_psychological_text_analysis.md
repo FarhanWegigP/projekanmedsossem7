@@ -1,9 +1,9 @@
 ---
-sumber: paper/GPT is an effective tool for multilingual psychological text analysis.pdf
+sumber: paper\GPT is an effective tool for multilingual psychological text analysis.pdf
 doi: 10.1073/pnas.2308950121
 ---
 
-[Gambar: paper/images/GPT_is_an_effective_tool_for_multilingual_psychological_text_analysis/GPT_is_an_effective_tool_for_multilingual_psychological_text_analysis.pdf-0001-04.png]
+[Gambar: paper/images/GPT_is_an_effective_tool_for_multilingual_psychologic_afa4cb/hal-0001-04.png]
 
 # **GPT is an effective tool for multilingual psychological text analysis** 
 
@@ -161,7 +161,7 @@ We also ran correlations between GPT- 3.5 Turbo, GPT- 4, and GPT- 4 Turbo and th
 
 Overall, GPT was effective even with lesser- spoken African languages (Table 3). Further, GPT’s average performance at detecting sentiment with African languages improved dramatically from GPT- 3.5 (Mean Accuracy = 0.462; Mean _F1_ = 0.455) to GPT- 4 (Mean Accuracy = 0.558, Mean _F1_ = 0.520) to GPT- 4 Turbo (Mean Accuracy = 0.636, Mean _F1_ = 0.600). Initially, GPT had less- than- chance performance on two languages: Tsonga (GPT- 3.5 Turbo Accuracy = 0.291; _F1_ = 0.281), the least- spoken language we analyzed, and Amharic (GPT- 3.5 Turbo Accuracy = 0.646; _F1_ = 0.226). However, GPT’s performance on these languages improved considerably with the release of GPT- 4 (Tsonga _F1_ = 0.302; Amharic _F1_ = 0.609) and GPT- 4 Turbo (Tsonga _F1_ = 0.448, 
 
-[Gambar: paper/images/GPT_is_an_effective_tool_for_multilingual_psychological_text_analysis/GPT_is_an_effective_tool_for_multilingual_psychological_text_analysis.pdf-0006-01.png]
+[Gambar: paper/images/GPT_is_an_effective_tool_for_multilingual_psychologic_afa4cb/hal-0006-01.png]
 
 **Fig. 1.** Scatterplots showing correlations between human ratings and ratings predicted by different text analysis methods. ( _A_ ) GPT- 3.5 ratings; ( _B_ ) GPT- 4 ratings; ( _C_ ) GPT- 4 Turbo Ratings (the most recent model as of February 2024), and ( _D_ ) ratings computed using dictionary methods (LIWC and NRC dictionaries with negation handling). Data are from 213 manually annotated headlines (measured on a Likert scale from 1 to 7). Each line represents a separate correlation between GPT output and manual annotators for a separate construct. 
 
@@ -283,14 +283,14 @@ English discrete emotion detection task is shown as an example in _SI Appendix_ 
 
 **_Macroaveraged F1._** We used the macroaveraged _F1_ score to quantify classification accuracy in a way that is less sensitive to imbalances in the datasets. The _F1_ score of a classification model for a specific class (e.g., for detecting negative tweets vs. all other tweets) represents the harmonic mean of the model’s precision and recall. 
 
-[Gambar: paper/images/GPT_is_an_effective_tool_for_multilingual_psychological_text_analysis/GPT_is_an_effective_tool_for_multilingual_psychological_text_analysis.pdf-0010-05.png]
+[Gambar: paper/images/GPT_is_an_effective_tool_for_multilingual_psychologic_afa4cb/hal-0010-05.png]
 
 <!-- Start of picture text -->
 F1 = 2 precision ⋅ recall<br>precision + recall .<br><!-- End of picture text -->
 
 The precision represents the proportion of data points labeled with the given class by the classifier that are truly of that class (“true positives”) as opposed to falsely labeled (“false positives”). In the negative tweets example, precision would be the proportion of tweets labeled as negative by the classifier that are actually negative. 
 
-[Gambar: paper/images/GPT_is_an_effective_tool_for_multilingual_psychological_text_analysis/GPT_is_an_effective_tool_for_multilingual_psychological_text_analysis.pdf-0010-07.png]
+[Gambar: paper/images/GPT_is_an_effective_tool_for_multilingual_psychologic_afa4cb/hal-0010-07.png]
 
 <!-- Start of picture text -->
 true positives<br>precision =<br>true positives + false positives .<br><!-- End of picture text -->
@@ -335,7 +335,7 @@ true positives<br>precision =<br>true positives + false positives .<br><!-- End 
 
 The recall represents the ratio of true positives over the sum of true positives and false negatives (members of the class which are wrongly labeled by the classifier as not belonging to the class). In our example, recall is the proportion of tweets that are actually negative that are labeled by the classifier as negative. 
 
-[Gambar: paper/images/GPT_is_an_effective_tool_for_multilingual_psychological_text_analysis/GPT_is_an_effective_tool_for_multilingual_psychological_text_analysis.pdf-0010-27.png]
+[Gambar: paper/images/GPT_is_an_effective_tool_for_multilingual_psychologic_afa4cb/hal-0010-27.png]
 
 <!-- Start of picture text -->
 true positives<br>recall =<br>true positives + false negatives .<br><!-- End of picture text -->

@@ -1,6 +1,6 @@
 ---
-sumber: paper/A Closer Look at Classification Evaluation Metrics and a Critical Reflection of Common Evaluation Practice.pdf
-doi: 10.1162/tacl
+sumber: paper\A Closer Look at Classification Evaluation Metrics and a Critical Reflection of Common Evaluation Practice.pdf
+doi: 10.1162/tacl_a_00675
 ---
 
 # A Closer Look at Classification Evaluation Metrics and a Critical Reflection of Common Evaluation Practice 
@@ -53,14 +53,14 @@ Let us now define five basic quantities:
 
 Class _Bias_ , _Prevalence_ and _Correct_ are given as 
 
-[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_and_a_Critical_Reflection_of_Common_Evaluation_Practice/A_Closer_Look_at_Classification_Evaluation_Metrics_and_a_Critical_Reflection_of_Common_Evaluation_Practice.pdf-0002-08.png]
+[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_an_23b983/hal-0002-08.png]
 
 <!-- Start of picture text -->
 bias ( i ) = � mi,x prevalence ( i ) = � mx,i<br>x x<br>correct ( i ) =  mi,i.<br><!-- End of picture text -->
 
 Class Precision. _Pi_ is the precision for class _i_ : 
 
-[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_and_a_Critical_Reflection_of_Common_Evaluation_Practice/A_Closer_Look_at_Classification_Evaluation_Metrics_and_a_Critical_Reflection_of_Common_Evaluation_Practice.pdf-0002-10.png]
+[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_an_23b983/hal-0002-10.png]
 
 <!-- Start of picture text -->
 Pi = correct ( i ) ≈P ( c  =  i|f → i ) . (1)<br>bias ( i )<br><!-- End of picture text -->
@@ -69,7 +69,7 @@ It approximates the probability of observing a correct class given a specific pr
 
 Class Recall. _Ri_ denotes the recall for class _i_ , 
 
-[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_and_a_Critical_Reflection_of_Common_Evaluation_Practice/A_Closer_Look_at_Classification_Evaluation_Metrics_and_a_Critical_Reflection_of_Common_Evaluation_Practice.pdf-0002-13.png]
+[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_an_23b983/hal-0002-13.png]
 
 <!-- Start of picture text -->
 correct ( i )<br>Ri = prevalence ( i ) ≈P ( f → i|c  =  i ) , (2)<br><!-- End of picture text -->
@@ -96,7 +96,7 @@ if it is wrong, the evaluation score should not increase. We cast this clear exp
 
 Property I (Monotonicity). _A metric has PI iff:_ 
 
-[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_and_a_Critical_Reflection_of_Common_Evaluation_Practice/A_Closer_Look_at_Classification_Evaluation_Metrics_and_a_Critical_Reflection_of_Common_Evaluation_Practice.pdf-0003-02.png]
+[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_an_23b983/hal-0003-02.png]
 
 <!-- Start of picture text -->
 ∀m  : ∂metric ( m ) ≥ 0  ⇐ =  i  =  j (3)<br>∂mi,j � ≤ 0  ⇐ =  i̸  =  j,<br><!-- End of picture text -->
@@ -117,10 +117,7 @@ A metric without PII is not a macro metric.
 
 Property III (Class decomposability). _A ‘macroaverage’ metric can be stated as_ 
 
-[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_and_a_Critical_Reflection_of_Common_Evaluation_Practice/A_Closer_Look_at_Classification_Evaluation_Metrics_and_a_Critical_Reflection_of_Common_Evaluation_Practice.pdf-0003-11.png]
-
-<!-- Start of picture text -->
-1 n p<br>metric ( m ) g p = n � g ( mi,  ( m T ) i, i ) p ,<br>� i =1 � 1<br>(4)<br><!-- End of picture text -->
+[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_an_23b983/hal-0003-11.png]
 
 > 3Assume any data set _S_ and split _S′, S′′, S′′′_ s.t. _S′ ∪ S′′ ∪ S_<sup>_′′′_</sup> = _S_ and _|S_<sup>_′′_</sup> = _{_ ( _x, y_ ) _}|_ = 1. Then for any classifier _f_ we want to ensure _f_ ( _x_ ) = _y_ = _⇒ metric_ ( _m_<sup>_f,S′∪S′′_</sup> ) _≥ metric_ ( _m_<sup>_f,S′_</sup> ), else _metric_ ( _m_<sup>_f,S′∪S′′_</sup> ) _≤ metric_ ( _m_<sup>_f,S′_</sup> ). 
 
@@ -146,7 +143,7 @@ Therefore it makes sense to define such an expectation (‘treat all classes equ
 
 Prevalence Scaling. We can use a diagonal prevalence scaling matrix _λ_ to set 
 
-[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_and_a_Critical_Reflection_of_Common_Evaluation_Practice/A_Closer_Look_at_Classification_Evaluation_Metrics_and_a_Critical_Reflection_of_Common_Evaluation_Practice.pdf-0003-21.png]
+[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_an_23b983/hal-0003-21.png]
 
 <!-- Start of picture text -->
 m ′ =  mλ. (5)<br><!-- End of picture text -->
@@ -157,7 +154,7 @@ Property IV (Prevalence invariance). _If_ ( _λ, λ_<sup>_′_</sup> ) _∈_ R<s
 
 > 5See also Table 1, and, e.g., Benevenuto et al. (2010); Yuan et al. (2012); Kant et al. (2018). 
 
-[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_and_a_Critical_Reflection_of_Common_Evaluation_Practice/A_Closer_Look_at_Classification_Evaluation_Metrics_and_a_Critical_Reflection_of_Common_Evaluation_Practice.pdf-0004-00.png]
+[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_an_23b983/hal-0004-00.png]
 
 <!-- Start of picture text -->
 c  =<br>x y<br>x 15  · 1 5  · 2<br>f→ y 10  · 1 10  · 2<br><!-- End of picture text -->
@@ -173,7 +170,7 @@ Table 4: Class _y_ occurs 30 times.
 
 Prevalence Calibration. There is a special case of _λ_ . We select _λ_<sup>_∼_</sup> s.t. all classes have the same prevalence. We call this prevalence calibration: 
 
-[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_and_a_Critical_Reflection_of_Common_Evaluation_Practice/A_Closer_Look_at_Classification_Evaluation_Metrics_and_a_Critical_Reflection_of_Common_Evaluation_Practice.pdf-0004-05.png]
+[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_an_23b983/hal-0004-05.png]
 
 <!-- Start of picture text -->
 |S|<br>λ ∼ ii = n · prevalence ( i ) . (6)<br><!-- End of picture text -->
@@ -184,10 +181,7 @@ Two simple ‘baseline’ classifiers are: Predicting classes uniformly randomly
 
 Property V (Chance Correction). _A metric has PV iff for any (large) dataset S with n classes and set A with arbitrary random classifiers:_ 
 
-[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_and_a_Critical_Reflection_of_Common_Evaluation_Practice/A_Closer_Look_at_Classification_Evaluation_Metrics_and_a_Critical_Reflection_of_Common_Evaluation_Practice.pdf-0004-09.png]
-
-<!-- Start of picture text -->
-max � metric ( m r,S ) | r ∈ A � =  ω ( n S )  <<  1 .<br><!-- End of picture text -->
+[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_an_23b983/hal-0004-09.png]
 
 Here, _ω_ returns an upper-bound baseline score from the number of classes _n_<sup>_S_</sup> alone. If it also holds that max _{...}_ = min _{...}_ = _ω_ ( _n_<sup>_S_</sup> ), we say that _metric_ is _strictly chance corrected_ , and in the case where _∀S, r_ : _metric_ ( _m_<sup>_r,S_</sup> ) = Ω (constant) we speak of _complete chance correction_ . 
 
@@ -203,10 +197,7 @@ Equipped with the appropriate tools, we are now ready to start the analysis of c
 
 Accuracy is the ratio of correct predictions: 
 
-[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_and_a_Critical_Reflection_of_Common_Evaluation_Practice/A_Closer_Look_at_Classification_Evaluation_Metrics_and_a_Critical_Reflection_of_Common_Evaluation_Practice.pdf-0004-17.png]
-
-<!-- Start of picture text -->
-accuracy = � i mi,i = 1 � correct ( i ) .<br>� ( i,j ) mi,j |S| i<br><!-- End of picture text -->
+[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_an_23b983/hal-0004-17.png]
 
 Property Analysis. As a ‘micro’ metric, Accuracy has only PI (monotonicity). This is expected, since PII-V aim at _macro_ metrics. Interestingly, in multi-class evaluation, _accuracy_ equals ‘ _micro Precion, micro Recall and micro F1_ ’ that sometimes occur in papers. See Appendix A for proofs. 
 
@@ -216,7 +207,7 @@ Discussion. Accuracy is an important statistic, estimating the probability of ob
 
 Macro Recall is defined as the unweighted arithmetic mean over all class-wise recall scores: 
 
-[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_and_a_Critical_Reflection_of_Common_Evaluation_Practice/A_Closer_Look_at_Classification_Evaluation_Metrics_and_a_Critical_Reflection_of_Common_Evaluation_Practice.pdf-0004-22.png]
+[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_an_23b983/hal-0004-22.png]
 
 <!-- Start of picture text -->
 macR  = 1 Ri = 1 correct ( i )<br>n � i n � i prevalence ( i ) .<br>(7)<br><!-- End of picture text -->
@@ -231,19 +222,16 @@ In the first interpretation, we draw a random item from a randomly selected clas
 
 Alternatively, we wear the lens of _a (fair) Bookmaker_ .<sup>6</sup> For every prediction (bet), we pay 1 coin and gain coins per fair (European) odds. The odds for making a correct bet, when the class is _i_ , are _odds_ ( _i_ ) = _prevalence|S|_ ( _i_ )<sup>. So for each data example</sup> ( _x, y_ ), our bet is evaluated (I[ _f_ ( _x_ ) = _y_ ] _∈{_ 0 _,_ 1 _}_ ), and thus we incur a total net 
 
-[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_and_a_Critical_Reflection_of_Common_Evaluation_Practice/A_Closer_Look_at_Classification_Evaluation_Metrics_and_a_Critical_Reflection_of_Common_Evaluation_Practice.pdf-0005-03.png]
-
-<!-- Start of picture text -->
-win  = � I[ f ( s 1) =  s 2]  · odds ( s 2)  − 1<br>� �<br>s∈S<br>=<br>� I[ f ( s 1) =  s 2]  · odds ( s 2) −|S|<br>� �<br>s∈S<br>n<br>=<br>� odds ( i )  · � I[ f ( s 1) =  i ] −|S|<br>i =1 � s∈S � ��<br>s 2= i<br>n correct ( i )<br>=  |S| � i =1 prevalence ( i ) −|S|<br>=  n|S| · macR −|S|  =  |S| ( n · macR − 1) ,<br><!-- End of picture text -->
+[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_an_23b983/hal-0005-03.png]
 
 which is positive only if _macR >_ 1 _/n_ . Finally we can view _macro Recall as Accuracy after prevalence calibration_ . Set _λ_ as in Eq. 6: 
 
-[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_and_a_Critical_Reflection_of_Common_Evaluation_Practice/A_Closer_Look_at_Classification_Evaluation_Metrics_and_a_Critical_Reflection_of_Common_Evaluation_Practice.pdf-0005-05.png]
+[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_an_23b983/hal-0005-05.png]
 
 <!-- Start of picture text -->
 macAcc  =  accuracy ( mλ ∼ )<br><!-- End of picture text -->
 
-[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_and_a_Critical_Reflection_of_Common_Evaluation_Practice/A_Closer_Look_at_Classification_Evaluation_Metrics_and_a_Critical_Reflection_of_Common_Evaluation_Practice.pdf-0005-06.png]
+[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_an_23b983/hal-0005-06.png]
 
 <!-- Start of picture text -->
 � λ ∼ ii · correct ( i )<br>i<br>=<br>(8)<br>� i λ∼ ii · prevalence ( i )<br>= � Ri/ � 1 =  macR.<br>i i<br><!-- End of picture text -->
@@ -252,7 +240,7 @@ macAcc  =  accuracy ( mλ ∼ )<br><!-- End of picture text -->
 
 Macro Precision is the unweighted arithmetic mean over class-wise precision scores: 
 
-[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_and_a_Critical_Reflection_of_Common_Evaluation_Practice/A_Closer_Look_at_Classification_Evaluation_Metrics_and_a_Critical_Reflection_of_Common_Evaluation_Practice.pdf-0005-09.png]
+[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_an_23b983/hal-0005-09.png]
 
 <!-- Start of picture text -->
 macP = 1 Pi = 1 correct ( i ) (9)<br>n � i n � i bias ( i ) .<br><!-- End of picture text -->
@@ -267,7 +255,7 @@ Discussion. Macro Precision wants to approximate the probability to see a correc
 
 To mitigate the issue, we can use prevalence calibration (Eq. 6), yielding 
 
-[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_and_a_Critical_Reflection_of_Common_Evaluation_Practice/A_Closer_Look_at_Classification_Evaluation_Metrics_and_a_Critical_Reflection_of_Common_Evaluation_Practice.pdf-0005-15.png]
+[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_an_23b983/hal-0005-15.png]
 
 <!-- Start of picture text -->
 correct ∼ ( i ) =  λ ∼ i,i mi,i ∝P ( f → i|c  =  i ) ,<br>bias ∼ ( i ) = � λ ∼ j,j mi,j ∝ � P ( f → i|c  =  j ) ,<br>j j<br><!-- End of picture text -->
@@ -278,7 +266,7 @@ and a _macP_<sup>_∼_</sup> that employs a prior belief that all classes have t
 
 Macro F1 is often used for evaluation. It is commonly defined as an arithmetic mean over class-wise harmonic means of precision and recall: 
 
-[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_and_a_Critical_Reflection_of_Common_Evaluation_Practice/A_Closer_Look_at_Classification_Evaluation_Metrics_and_a_Critical_Reflection_of_Common_Evaluation_Practice.pdf-0005-19.png]
+[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_an_23b983/hal-0005-19.png]
 
 <!-- Start of picture text -->
 macF 1 = 1 F 1 i = 1 2 PiRi (10)<br>n � n � Pi  +  Ri<br>i i<br>= 2 correct ( i )<br>n � i bias ( i ) +  prevalence ( i ) .<br><!-- End of picture text -->
@@ -295,7 +283,7 @@ Discussion. Macro F1 wants the distribution of prediction and class prevalence t
 
 Interestingly, there is another metric that has been coined ‘macro F1’. We find an early mention in Sokolova and Lapalme (2009) and evaluation usage (made explicit) in many papers, i.a., Stab and Gurevych (2017), Mohammadi et al. (2020), and Rodrigues and Branco (2022). This macro F1 is the harmonic mean of macro Precision and Recall: 
 
-[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_and_a_Critical_Reflection_of_Common_Evaluation_Practice/A_Closer_Look_at_Classification_Evaluation_Metrics_and_a_Critical_Reflection_of_Common_Evaluation_Practice.pdf-0006-04.png]
+[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_an_23b983/hal-0006-04.png]
 
 <!-- Start of picture text -->
 macF 1 ′ = 2  · macR · macP (11)<br>macR  +  macP .<br><!-- End of picture text -->
@@ -306,7 +294,7 @@ Discussion. Putting the harmonic mean on the outside, and the arithmetic means o
 
 inter-annotator agreement (IAA) metric though, treating classifier and reference as two annotators: 
 
-[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_and_a_Critical_Reflection_of_Common_Evaluation_Practice/A_Closer_Look_at_Classification_Evaluation_Metrics_and_a_Critical_Reflection_of_Common_Evaluation_Practice.pdf-0006-08.png]
+[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_an_23b983/hal-0006-08.png]
 
 <!-- Start of picture text -->
 macF 1 ′ = 2  · macR ( m )  · macR ( mT ) (12)<br>macR ( m ) +  macR ( m T ) ,<br><!-- End of picture text -->
@@ -317,7 +305,7 @@ falling back on _macR_ ’s clear interpretation(s).
 
 ‘Weighted F1’ or ‘Weighted average F1’ is yet another F1 variant that has been used for evaluation: 
 
-[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_and_a_Critical_Reflection_of_Common_Evaluation_Practice/A_Closer_Look_at_Classification_Evaluation_Metrics_and_a_Critical_Reflection_of_Common_Evaluation_Practice.pdf-0006-12.png]
+[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_an_23b983/hal-0006-12.png]
 
 <!-- Start of picture text -->
 weightF 1 = 1 � prevalence ( i )  · F 1 i.<br>|S| i<br><!-- End of picture text -->
@@ -330,7 +318,7 @@ Discussion. While measuring performance ‘locally’ for each class, the result
 
 Assuming normalized confusion matrices,<sup>8</sup> we can state both metrics as concise as possible. Let **1** be a vector with ones of dimension _n_ . Then let 
 
-[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_and_a_Critical_Reflection_of_Common_Evaluation_Practice/A_Closer_Look_at_Classification_Evaluation_Metrics_and_a_Critical_Reflection_of_Common_Evaluation_Practice.pdf-0006-17.png]
+[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_an_23b983/hal-0006-17.png]
 
 <!-- Start of picture text -->
 b  =  m 1 ; p  =  m T 1 ; chance  =  p T b . (13)<br><!-- End of picture text -->
@@ -341,14 +329,14 @@ That is, at index _i_ of vector **p** , we find _prevalence_ ( _i_ ), and at ind
 
 Generalized Matthews Correlation Coefficient (MCC). The multi-class generalization of MCC (Gorodkin, 2004) can now be written concisely as 
 
-[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_and_a_Critical_Reflection_of_Common_Evaluation_Practice/A_Closer_Look_at_Classification_Evaluation_Metrics_and_a_Critical_Reflection_of_Common_Evaluation_Practice.pdf-0007-01.png]
+[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_an_23b983/hal-0007-01.png]
 
 <!-- Start of picture text -->
 accuracy − chance<br>MCC = . (14)<br>( √ 1  − b T b )( � 1  − p T p )<br><!-- End of picture text -->
 
 Cohen’s Kappa (Cohen, 1960). This is then denoted as follows, illuminating its similarity to MCC: 
 
-[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_and_a_Critical_Reflection_of_Common_Evaluation_Practice/A_Closer_Look_at_Classification_Evaluation_Metrics_and_a_Critical_Reflection_of_Common_Evaluation_Practice.pdf-0007-03.png]
+[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_an_23b983/hal-0007-03.png]
 
 <!-- Start of picture text -->
 KAPPA  = accuracy − chance . (15)<br>1  − chance<br><!-- End of picture text -->
@@ -359,7 +347,7 @@ Discussion. Kappa and MCC are similar measures. Since _chance ≈_<sup>�</sup>
 
 However, overall they are standardized in slightly different ways. The denominator of Kappa simply shows the upper bound, i.e., the perfect classifier, which is intuitive. How do we interpret **b**<sup>_T_</sup> **b** and **p**<sup>_T_</sup> **p** in MCC? Given two random items drawn from two random classes, **b**<sup>_T_</sup> **b** seems to measure the chance that the classifier randomly predicts the same label, while **p**<sup>_T_</sup> **p** measures the chance that the true labels are the same. This adds complexity to the MCC formula that can make classifier comparison less clear. The stronger dependence on _classifier bias_ through **b**<sup>_T_</sup> **b** also favors classifiers with uneven biases, regardless of the actual class distribution in a data set. This reduced interpretability is still evident when the measures are prevalence-calibrated (Eq. 6): 
 
-[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_and_a_Critical_Reflection_of_Common_Evaluation_Practice/A_Closer_Look_at_Classification_Evaluation_Metrics_and_a_Critical_Reflection_of_Common_Evaluation_Practice.pdf-0007-07.png]
+[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_an_23b983/hal-0007-07.png]
 
 <!-- Start of picture text -->
 = macR − 1 /n<br>KAPPA ( mλ ∼ ) (16)<br>1  − 1 /n<br>macR − 1 /n<br>MCC ( mλ ∼ ) = ,<br>( � 1  − b ∼T b ∼ )( � 1  − 1 /n )<br><!-- End of picture text -->
@@ -372,7 +360,7 @@ which reduces KAPPA (but not MCC) to _macR_ .
 
 It is interesting to consider _p̸_ = 1 in the generalized mean (Eq. 4). For example, in the example of macro Recall, setting _p →_ 0 yields the geometric mean 
 
-[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_and_a_Critical_Reflection_of_Common_Evaluation_Practice/A_Closer_Look_at_Classification_Evaluation_Metrics_and_a_Critical_Reflection_of_Common_Evaluation_Practice.pdf-0007-12.png]
+[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_an_23b983/hal-0007-12.png]
 
 <!-- Start of picture text -->
 GmacR  =  GM ( R 1 , . . . , Rn ) = � n R 1  · . . . · Rn.<br><!-- End of picture text -->
@@ -415,7 +403,7 @@ Finally, a ‘meta balance’ could be achieved when we are unsure which metric 
 
 Interestingly, from class-wise recall scores we can guess the precision scores in another data set (in the absence of a reference). First, we state an estimate of the class distribution _P_ ( _c_ ) _≈ P_<sup>�</sup> ( _c_ ) that can be expected. Then we estimate _P_ ( _f_ ) _≈_ � _P_ ( _f_ ), simply by running the classifier. Finally, the precision for a class _i_ will then equal 
 
-[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_and_a_Critical_Reflection_of_Common_Evaluation_Practice/A_Closer_Look_at_Classification_Evaluation_Metrics_and_a_Critical_Reflection_of_Common_Evaluation_Practice.pdf-0008-07.png]
+[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_an_23b983/hal-0008-07.png]
 
 <!-- Start of picture text -->
 �<br>P ( f → iP|c ( = f  i→ )  · Pi ) ( c  =  i ) ≈ Ri · � P ( c  =  i ) .<br>P ( f → i )<br><!-- End of picture text -->
@@ -452,7 +440,7 @@ As an example, we first study the popular SemEval shared task (Rosenthal et al.,
 
 Table 6: Shared task ranking. ‘off. r’ is the official rank of a system. r _i_ : recall for class _i_ . 
 
-[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_and_a_Critical_Reflection_of_Common_Evaluation_Practice/A_Closer_Look_at_Classification_Evaluation_Metrics_and_a_Critical_Reflection_of_Common_Evaluation_Practice.pdf-0009-02.png]
+[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_an_23b983/hal-0009-02.png]
 
 Figure 1: Team ranking correlation matrix w.r.t. metrics. metric _∼_ means that the confusion matrix has been calibrated before _metric_ computation (Eq. (6)). 
 
@@ -512,4 +500,263 @@ Starting from a definition of the two basic and intuitive concepts of _classifie
 
 ## Acknowledgments 
 
-We are grateful to three anonymous reviewers and Action Editor Sebastian Gehrmann for their valuable comments. We are also thankful to Julius Steen for helpful discussion and feedback.
+We are grateful to three anonymous reviewers and Action Editor Sebastian Gehrmann for their valuable comments. We are also thankful to Julius Steen for helpful discussion and feedback. 
+
+## A Accuracy a.k.a. Micro Precision/Recall/F1 
+
+Micro F1 is defined<sup>13</sup> as the harmonic mean ( _HM_ ) of ‘micro Precision’ and ‘micro Recall’, where micro Precision and micro Recall are 
+
+[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_an_23b983/hal-0015-02.png]
+
+Now it suffices to see that<sup>�</sup> _x_<sup>_prevalence_(</sup><sup>_x_)=</sup> � _x_<sup>_bias_(</sup><sup>_x_) and</sup><sup>_HM_(</sup><sup>_a, a_) =</sup><sup>_a_.</sup> 
+
+### A.1 Monotonicity ✓ 
+
+[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_an_23b983/hal-0015-05.png]
+
+<!-- Start of picture text -->
+� k correct ( k )<br>i̸ = j : ∂Acc ( m ) = − = − Acc<br>∂mi,j |S| 2 |S| ≤ 0;<br>else ∂Acc ( m ) = |S|− � k correct ( k ) = 1 −Acc ≥ 0.<br>∂mi,i |S| 2 |S|<br><!-- End of picture text -->
+
+### A.2 Other Properties 
+
+It is easy to see that properties other than Monotonicity are not featured by Accuracy. 
+
+## B Macro Recall 
+
+### B.1 Monotonicity ✓ 
+
+[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_an_23b983/hal-0015-10.png]
+
+<!-- Start of picture text -->
+correct ( j )<br>If i̸ = j : ∂macR ( m ) = −<br>∂mi,j n·prevalence ( j ) 2 ≤ 0; else<br>∂macR ( m ) = prevalence ( i ) −correct ( i ) ≥ 0.<br>∂mi,i n·prevalence ( i ) 2<br><!-- End of picture text -->
+
+### B.2 Class Sensitivity ✓ 
+
+We see that all macro Recall variants are chance corrected. _macR_ is strictly chance corrected. 
+
+### B.6 Gradients for _GmacR_ and _HmacR_ 
+
+For comparison we also include _macR_ with arithmetic mean ( _AM_ ). Let _μx_ = ( _n · prevalence_ ( _x_ ))<sup>_−_1</sup> , then ( _i, j_ implies _i̸_ = _j_ ): 
+
+[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_an_23b983/hal-0015-15.png]
+
+<!-- Start of picture text -->
+∂AM ∂AM<br>=  μi (1  − Ri ); =  −μjRj ;<br>∂mi,i ∂mi,j<br>∂GM<br>=  GMμi ( Ri − 1 − 1); ∂GM =  −GMμj ;<br>∂mi,i ∂mi,j<br>∂HM<br>=  HM 2 μi ( Ri − 2 − Ri − 1);<br>∂mi,i<br>∂HM<br>∂mi,j =  −HM 2 μjRj − 1 .<br><!-- End of picture text -->
+
+## C Macro Precision 
+
+### C.1 Monotonicity ✓ 
+
+[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_an_23b983/hal-0015-18.png]
+
+<!-- Start of picture text -->
+If i̸ = j : ∂macP∂mi,j ( m ) = − correct n·bias ( i ( ) i 2) ≤ 0; else<br>∂macP ( m ) = bias ( i ) −correct ( i ) ≥ 0.<br>∂mi,i n·bias ( i ) 2<br><!-- End of picture text -->
+
+### C.2 Class Sensitivity ✓ 
+
+Follows from above. 
+
+Follows from above. 
+
+### C.3 Class Decomposability ✓ 
+
+### B.3 Class Decomposability ✓ 
+
+[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_an_23b983/hal-0015-24.png]
+
+<!-- Start of picture text -->
+In Eq. 4 set  g ( row, col, x ) = � rowi col x i and  p  = 1.<br><!-- End of picture text -->
+
+In Eq. 4 set _g_ ( _row, col, x_ ) = ~~�~~ _<u>rowi</u>_<sup>_row_</sup> _<u>x</u>_<sup>_i_and</sup><sup>_p_= 1.</sup> 
+
+### C.4 Prevalence Invariance 
+
+### B.4 Prevalence Invariance ✓ 
+
+[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_an_23b983/hal-0015-28.png]
+
+<!-- Start of picture text -->
+λi,imi,i λi,imi,i<br>Ri ′ = � j λi,imj,i = λi,i � j mj,i =  Ri .<br><!-- End of picture text -->
+
+### B.5 Chance Correction ✓ 
+
+Assume normalized class prevalences _p ∈_ [0 _,_ 1]<sup>_n_</sup> s.t.<sup>�</sup><sup>_n_</sup> _i_ =1<sup>_pi_=1andarbitraryrandom</sup> baseline _z ∈_ [0 _,_ 1]<sup>_n_</sup> s.t.<sup>�</sup><sup>_n_</sup> _i_ =1<sup>_zi_= 1:</sup> 
+
+[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_an_23b983/hal-0015-31.png]
+
+13For example, c.f., Sokolova and Lapalme (2009). 
+
+_λi,imi,i_ A counter-example _Pi_<sup>_′_=</sup> ~~�~~ _j_<sup>_λj,jmi,j_</sup> _̸_<sup>=</sup><sup>_Pi_is</sup> easily found. E.g., in Table 2, 3, 4: _macP_ = 0 _._ 5<sup><u>3</u></sup> 4<sup>+ 0</sup><sup>_._5</sup><sup><u>1</u></sup> 2<sup>=</sup><sup><u>5</u></sup> 8 _̸_<sup>=</sup><sup>_macP ′_= 0</sup><sup>_._5</sup> 5<sup><u>3</u>+ 0</sup><sup>_._5</sup><sup><u>2</u></sup> 3<sup>=</sup><sup><u>19</u></sup> 30<sup>.</sup> 
+
+### C.5 Chance Correction ✓ 
+
+Given same assumptions as in B.5 we have 
+
+[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_an_23b983/hal-0015-36.png]
+
+## D Macro F1 
+
+### D.1 Monotonicity ✓ 
+
+Let _Zx_ = _bias_ ( _x_ ) + _prevalence_ ( _x_ ). If _i̸_ = _j_ : 
+
+[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_an_23b983/hal-0015-40.png]
+
+<!-- Start of picture text -->
+∂macF 1( m ) =  − 2 correct ( i ) − 2 correct ( j ) ≤ 0<br>∂mi,j nZi 2 nZj 2<br><!-- End of picture text -->
+
+else: 
+
+[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_an_23b983/hal-0016-01.png]
+
+<!-- Start of picture text -->
+∂macF 1( m ) = 2 − 2  · correct ( i ) ≥ 0 .<br>∂mi,i nZi nZi 2<br><!-- End of picture text -->
+
+D.2 Class Sensitivity ✓ 
+
+Follows from above. 
+
+### D.3 Class Decomposability ✓ 
+
+[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_an_23b983/hal-0016-05.png]
+
+<!-- Start of picture text -->
+In Eq. 4 set  p  = 1,  g ( row, col, x ) = � i row 2 row i + x coli .<br><!-- End of picture text -->
+
+### D.4 Prevalence Invariance 
+
+## F Weighted F1 
+
+### F.1 Monotonicity 
+
+For brevity, let _prevalence_ ( _i_ ), _bias_ ( _i_ ), _correct_ ( _i_ ) = _xi_ , _yi_ , _zi_ . If _i̸_ = _j_ : 
+
+[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_an_23b983/hal-0016-10.png]
+
+<!-- Start of picture text -->
+∂weightF 1( m )<br><!-- End of picture text -->
+
+[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_an_23b983/hal-0016-11.png]
+
+<!-- Start of picture text -->
+=<br>∂mi,j<br>1 2 yjzj 2 xizi<br>≤ 0 .<br>|S| � ( xj +  yj ) 2 − ( xi  +  yi ) 2 − weightF 1 � �<br><!-- End of picture text -->
+
+If we fix the positive term, and let the others approach zero, then is a situation, where _weightF_ 1 increases even though a classifier made an error. 
+
+It is not prevalence-invariant, c.f. C.4. 
+
+### F.2 Label Sensitivity ✓ 
+
+### D.5 Chance Correction ✓ 
+
+Given same assumptions as in B.5 we have 
+
+[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_an_23b983/hal-0016-17.png]
+
+<!-- Start of picture text -->
+MacF 1 = 1 2  · pi · zi (17)<br>n � i � j zi · pj + � j zj · pi<br>2  · pi · zi<br>= 1 . (18)<br>n � pi  +  zi<br>i<br><!-- End of picture text -->
+
+Follows from above. 
+
+### F.3 Class Decomposability 
+
+Not possible. 
+
+### F.4 Prevalence Invariance 
+
+Trivial. 
+
+### F.5 Chance Correction 
+
+We see that a maximum is attained when p = z, and that this maximum is<sup><u>1</u></sup> _n_<sup>.</sup> 
+
+Trivial. 
+
+## G Kappa and MCC 
+
+## E Macro F1 (Name Twin) 
+
+### E.1 Monotonicity ✓ 
+
+Let ( _macR_ + _macP − macP · macR_ ) = _ϵ ≥_ 0. We have<sup>_∂macF_1</sup><sup>_′_</sup><sup><u>(</u></sup><sup>_m_</sup><sup><u>)</u></sup> = <u>2</u> _<u>xϵ</u> ∂mi,j macR_ + _macP_<sup>where</sup><sup>_x_=</sup> (<sup>_∂macR_</sup><sup><u>(</u></sup><sup>_m_</sup><sup><u>)</u></sup> +<sup>_∂macP_</sup><sup><u>(</u></sup><sup>_m_</sup><sup><u>)</u></sup> ). Since _macR_ and _macP ∂mi,j ∂mi,j_ are monotonic, _macF_ 1<sup>_′_</sup> also has monotonicity. 
+
+### E.2 Label Sensitivity ✓ 
+
+Follows from above. 
+
+### E.3 Class Decomposability 
+
+Not possible. 
+
+### E.4 Prevalence Invariance 
+
+It is not prevalence-invariant, c.f. C.4. 
+
+### E.5 Chance Correction ✓ 
+
+Since _macF_ 1<sup>_′_</sup> is the _HM_ of (strictly chance corrected) macro Precision and macro Recall, we also have strictly chance correction with _n_<sup><u>1</u>.</sup> 
+
+### G.1 Monotonicity 
+
+We resort back to Kappa and MCC formulas for non-normalized confusion matrices, multiplying numerator and denominator by _s_<sup>2</sup> , where _s_ = �( _i,j_ )<sup>_mi,j_isthenumberofdataexamples,and</sup> write _r_ for<sup>�</sup> _i_<sup>_correct_(</sup><sup>_i_).</sup> 
+
+### Kappa. We have 
+
+[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_an_23b983/hal-0016-41.png]
+
+<!-- Start of picture text -->
+KAPPA  = rs − pTb . (19)<br>s 2 − p T b = D NK K<br>Other variables were introduced before (Eq. 13).<br>Now, let  zij =  prevalence ( i ) +  bias ( j ).<br>Then, iff  i̸  =  j :<br><!-- End of picture text -->
+
+[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_an_23b983/hal-0016-42.png]
+
+<!-- Start of picture text -->
+∂KAPPA∂mi,j = ( r − zij ) D K 2 D − K 2(2 s − zij ) NK .<br>(20)<br><!-- End of picture text -->
+
+MCC. Let us state 
+
+[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_an_23b983/hal-0016-44.png]
+
+<!-- Start of picture text -->
+MCC = rs − p T b = NM<br>� ( s 2 − p T p )( s 2 − b T b ) DM<br>(21)<br><!-- End of picture text -->
+
+||||_c_=|||||_c_=||
+|---|---|---|---|---|---|---|---|---|---|
+|||x|y|z|||x|y|z|
+||x|10|43|0||x|10|43|0|
+|_→_|y|1|1|0|_→_|y|1|1|0|
+|_f _|z|0|0|1|_f _|z|0|10|1|
+
+Table 7: MCC = 0.0 Kappa = 0.0. 
+
+Table 8: MCC = 0.07 Kappa = 0.02. 
+
+_∂p_<sup>_T_</sup> _<u>p</u>_ Let now _vij_ = _∂mi,j_<sup>=2</sup><sup>_· prevalence_(</sup><sup>_j_)and</sup> _uij_ = _∂m_<sup>_<u>∂bT</u>_</sup> _i,j_<sup>_<u>b</u>_= 2</sup><sup>_· bias_(</sup><sup>_i_).</sup> 
+
+Then, iff _i̸_ = _j_ : 
+
+[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_an_23b983/hal-0017-05.png]
+
+<!-- Start of picture text -->
+∂MCC 1<br>= DM 2 ( r − zij )<br>∂mi,j 2 DM 3 �<br>− NM (2 s − vij ) � s 2 − b T b<br>− NM (2 s − uij ) � s 2 − p T p .<br>�<br><!-- End of picture text -->
+
+It suffices now to see that there exist configurations of confusion matrices where _NK_ (Kappa) or _NM_ (MCC) _→_ 0, but not ( _r − zi,j_ ) _· DM_<sup>2</sup> _|K_<sup>_→_</sup> 0. 
+
+An example, where MCC increases, when we add more errors, is described in Tables 7 and 8. 
+
+### G.2 Class Sensitivity ✓ 
+
+Trivial. 
+
+### G.3 Class Decomposability 
+
+Trivial. 
+
+### G.4 Prevalence Invariance 
+
+Trivial. 
+
+### G.5 Chance Correction ✓ 
+
+Given same assumptions as in B.5, in the numerators we have 
+
+[Gambar: paper/images/A_Closer_Look_at_Classification_Evaluation_Metrics_an_23b983/hal-0017-16.png]

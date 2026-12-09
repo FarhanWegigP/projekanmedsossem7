@@ -5,3 +5,8 @@ tmp_unpack/
 .remember/
 ~$*
 .DS_Store
+
+# rahasia dan data ber-ID asli, jangan pernah di-commit
+.env
+data/raw/
+data/llm/peta_id.csv

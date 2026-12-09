@@ -1,5 +1,5 @@
 ---
-sumber: paper/The Chi-square test of independence.pdf
+sumber: paper\The Chi-square test of independence.pdf
 doi: 10.11613/BM.2013.018
 ---
 
@@ -101,7 +101,7 @@ With the data in table form, the researcher can proceed with calculating the χ<
 
 if the vaccination program made any diff erence in the health outcomes of the employees. The formula for calculating a Chi-Square is: 
 
-[Gambar: paper/images/The_Chi-square_test_of_independence/The_Chi-square_test_of_independence.pdf-0003-17.png]
+[Gambar: paper/images/The_Chi-square_test_of_independence/hal-0003-17.png]
 
 <!-- Start of picture text -->
 (O – E) 2<br>∑ χ 2   =<br>i-j E<br><!-- End of picture text -->
@@ -133,7 +133,7 @@ The second step is to calculate the _expected_ values for each cell. In the Chi-
 
 whether they were vaccinated or not. Chi-Square expecteds are calculated as follows: 
 
-[Gambar: paper/images/The_Chi-square_test_of_independence/The_Chi-square_test_of_independence.pdf-0004-03.png]
+[Gambar: paper/images/The_Chi-square_test_of_independence/hal-0004-03.png]
 
 <!-- Start of picture text -->
 MR  ×  MC<br>E =<br>n<br><!-- End of picture text -->
@@ -150,7 +150,7 @@ _n_ = represents the total sample size.
 
 Specifi cally, for each cell, its row marginal is multiplied by its column marginal, and that product is divided by the sample size. For Cell 1, the math is as follows: (28 x 92)/184 = 13.92. Table 3 provides the results of this calculation for each cell. Once the expected values have been calculated, the cell χ<sup>2</sup> values are calculated with the following formula: 
 
-[Gambar: paper/images/The_Chi-square_test_of_independence/The_Chi-square_test_of_independence.pdf-0004-10.png]
+[Gambar: paper/images/The_Chi-square_test_of_independence/hal-0004-10.png]
 
 <!-- Start of picture text -->
 (O – E) 2<br>χ 2   =<br>E<br><!-- End of picture text -->
@@ -225,14 +225,14 @@ nifi cant diff erence, but the vaccine only reduced pneumonias by two cases, it 
 
 Statistical strength tests are correlation measures. For the Chi-square, the most commonly used strength test is the Cramer’s V test. It is easily calculated with the following formula: 
 
-[Gambar: paper/images/The_Chi-square_test_of_independence/The_Chi-square_test_of_independence.pdf-0006-12.png]
+[Gambar: paper/images/The_Chi-square_test_of_independence/hal-0006-12.png]
 
 <!-- Start of picture text -->
 χ 2 /n χ 2<br>=<br>(κ – 1) n(κ – 1)<br><!-- End of picture text -->
 
 Where _n_ is the number of rows or number of columns, whichever is less. For the example, the V is 0.259 or rounded, 0.26 as calculated below. 
 
-[Gambar: paper/images/The_Chi-square_test_of_independence/The_Chi-square_test_of_independence.pdf-0006-14.png]
+[Gambar: paper/images/The_Chi-square_test_of_independence/hal-0006-14.png]
 
 <!-- Start of picture text -->
 12.35 12.35<br>= =         .06712 = .259<br>184 (2 – 1) 184<br><!-- End of picture text -->

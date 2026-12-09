@@ -1,5 +1,5 @@
 ---
-sumber: paper/Sentiment Analysis of Tweets Before the 2024 Elections in Indonesia Using BERT Language Models.pdf
+sumber: paper\Sentiment Analysis of Tweets Before the 2024 Elections in Indonesia Using BERT Language Models.pdf
 doi: 10.26555/jiteki.v9i3.26490
 ---
 
@@ -21,7 +21,7 @@ General election is one of the crucial moments for a democratic country, e.g., I
 
 This work is licensed under a Creative Commons Attribution-Share Alike 4.0 
 
-[Gambar: paper/images/Sentiment_Analysis_of_Tweets_Before_the_2024_Elections_in_Indonesia_Using_BERT_Language_Models/Sentiment_Analysis_of_Tweets_Before_the_2024_Elections_in_Indonesia_Using_BERT_Language_Models.pdf-0001-11.png]
+[Gambar: paper/images/Sentiment_Analysis_of_Tweets_Before_the_2024_Election_bc3b3a/hal-0001-11.png]
 
 **Corresponding Author** : 
 
@@ -53,7 +53,7 @@ This paper is organized as follows. Section 2 explains our research methodology,
 
 The research flowchart, which includes four IndoBERT models and three baseline models is shown in Fig. 1. This study begins with the data collection process on Twitter. Then, we implement the IndoBERT-based models by fine-tuning the pre-trained IndoBERT [12]. The effectiveness of the resulting models are then compared againsts machine learning models, i.e., Multinomial Naïve Bayes, and SVM (Support Vector Machine) methods, and a lexicon-based model (TextBlob). We examine the performance of our models in analyzing public sentiments towards the Indonesia's 2024 election preparations. The details of each step in our research methodology are explained in the following subsections. 
 
-[Gambar: paper/images/Sentiment_Analysis_of_Tweets_Before_the_2024_Elections_in_Indonesia_Using_BERT_Language_Models/Sentiment_Analysis_of_Tweets_Before_the_2024_Elections_in_Indonesia_Using_BERT_Language_Models.pdf-0003-07.png]
+[Gambar: paper/images/Sentiment_Analysis_of_Tweets_Before_the_2024_Election_bc3b3a/hal-0003-07.png]
 
 **Fig. 1.** Research Flowchart 
 
@@ -105,7 +105,7 @@ government, which are not explicitly related to Indonesia's upcoming 2024 electi
 
 The aim of using IndoBERT as our sentiment analysis method is to produce accurate and linguistically rich representations of Indonesian text. IndoBERT is a BERT-based model that was pretrained using a large Indonesian corpus (Indo4B corpus) [12]. Therefore, the architecture of IndoBERT is the same as BERT, which consist of a stack of Transformer encoders. IndoBERT has two variants of architectures: IndoBERT-base and IndoBERT-large. Both vary in the number of layers of transformer, attention heads, and parameters. IndoBERT-base has 12 layers of transformers, 12 attention heads, and 110 million parameters. Whereas IndoBERT-large has 24 layers of transformers, 16 attention heads, and 340 million parameters [5]. Compared to the IndoBERT-base, IndoBERT-large commonly provides higher precision [5], since it can better capture the semantics of text as a results of utilizing a higher number of neural network parameters. However, training data with IndoBERT-large usually takes longer than IndoBERT-base [5]. The basic architectures of both IndoBERT types are shown in Fig. 2. 
 
-[Gambar: paper/images/Sentiment_Analysis_of_Tweets_Before_the_2024_Elections_in_Indonesia_Using_BERT_Language_Models/Sentiment_Analysis_of_Tweets_Before_the_2024_Elections_in_Indonesia_Using_BERT_Language_Models.pdf-0005-08.png]
+[Gambar: paper/images/Sentiment_Analysis_of_Tweets_Before_the_2024_Election_bc3b3a/hal-0005-08.png]
 
 **Fig. 2.** IndoBERT Architecture [31] 
 
@@ -141,7 +141,7 @@ After obtaining the classification results, we must evaluate the effectiveness o
 
 Accuracy is an evaluation metric that measures the extent to which a classification model can correctly predict all cases in a dataset. The ratio of accurate predictions to all other predictions is known as accuracy. Accuracy shows how well the model can make correct predictions overall. In (1) describes the formula to compute accuracy scores [44]. 
 
-[Gambar: paper/images/Sentiment_Analysis_of_Tweets_Before_the_2024_Elections_in_Indonesia_Using_BERT_Language_Models/Sentiment_Analysis_of_Tweets_Before_the_2024_Elections_in_Indonesia_Using_BERT_Language_Models.pdf-0006-15.png]
+[Gambar: paper/images/Sentiment_Analysis_of_Tweets_Before_the_2024_Election_bc3b3a/hal-0006-15.png]
 
 <!-- Start of picture text -->
 TP + TN<br>Accuracy = (1)<br>TP + TN + FP + FN<br><!-- End of picture text -->
@@ -150,17 +150,17 @@ Meanwhile, F1 score is an evaluation metric that combines precision and recall, 
 
 Equations (2), (3), and (4) respectively describes the formulas to compute Precision, Recall, and F-1 measures [44]. 
 
-[Gambar: paper/images/Sentiment_Analysis_of_Tweets_Before_the_2024_Elections_in_Indonesia_Using_BERT_Language_Models/Sentiment_Analysis_of_Tweets_Before_the_2024_Elections_in_Indonesia_Using_BERT_Language_Models.pdf-0007-04.png]
+[Gambar: paper/images/Sentiment_Analysis_of_Tweets_Before_the_2024_Election_bc3b3a/hal-0007-04.png]
 
 <!-- Start of picture text -->
 TP<br>Precision = (2)<br>TP + FP<br><!-- End of picture text -->
 
-[Gambar: paper/images/Sentiment_Analysis_of_Tweets_Before_the_2024_Elections_in_Indonesia_Using_BERT_Language_Models/Sentiment_Analysis_of_Tweets_Before_the_2024_Elections_in_Indonesia_Using_BERT_Language_Models.pdf-0007-05.png]
+[Gambar: paper/images/Sentiment_Analysis_of_Tweets_Before_the_2024_Election_bc3b3a/hal-0007-05.png]
 
 <!-- Start of picture text -->
 TP<br>Recall = (3)<br>TP + FN<br><!-- End of picture text -->
 
-[Gambar: paper/images/Sentiment_Analysis_of_Tweets_Before_the_2024_Elections_in_Indonesia_Using_BERT_Language_Models/Sentiment_Analysis_of_Tweets_Before_the_2024_Elections_in_Indonesia_Using_BERT_Language_Models.pdf-0007-06.png]
+[Gambar: paper/images/Sentiment_Analysis_of_Tweets_Before_the_2024_Election_bc3b3a/hal-0007-06.png]
 
 <!-- Start of picture text -->
 Fscore = 2 ∗  Precision ∗ Recall (4)<br>Precision + Recall<br><!-- End of picture text -->
@@ -187,7 +187,7 @@ As shown in Table 3, our proposed method improves the performance of all baselin
 
 Fig. 3 shows the the confusion matrix of the best performing model in our experiment, i.e., IndoBERT large-p1 model. The confusion matrix provides information about the extent to which the model can classify data correctly and the number of misclassifications resulted by the model. It appears from the figure that IndoBERT large-p1 model can correctly predict the sentiments for 159 tweets out of 200 tweets in our dataset. The misclassification cases are incorrectly predicting the neutral tweets as negative (18 cases) or positive (15 cases). 
 
-[Gambar: paper/images/Sentiment_Analysis_of_Tweets_Before_the_2024_Elections_in_Indonesia_Using_BERT_Language_Models/Sentiment_Analysis_of_Tweets_Before_the_2024_Elections_in_Indonesia_Using_BERT_Language_Models.pdf-0007-14.png]
+[Gambar: paper/images/Sentiment_Analysis_of_Tweets_Before_the_2024_Election_bc3b3a/hal-0007-14.png]
 
 **Fig. 3.** Confusion matrix of IndoBERT large-p1 model 
 
@@ -210,7 +210,7 @@ We analyze a few results of sentiment labels outputted by all models employed in
 
 For further semantic analysis, the word clouds of frequent words in the neutral tweets are generated after stopwords removal. Fig. 4 illustrates the results. Recall that 83.7% tweets in our dataset belongs to neutral tweets, therefore, from the figure we can obtain a better insight on what Indonesian public mostly discusses about the upcoming elections on social media Twitter. The 10 most frequent words appearing in the neutral tweets are: _partai_ (party), _capres_ (president candidate), _jelang_ (ahead of the election), _politik_ (politic), _presiden_ (presidents), _prabowo, subianto_ (Prabowo Subianto is the name of a political figure who may be running for president in the upcoming election), _dekade_ (decade), _sistem_ (system), and _agusyudhoyono_ (Agus Yudhoyono is the name of a political figure who may be running for president in the upcoming election). We can see that most of these words are common or not dominant words. In other words, they are neutral words about elections. This is actually consistent with the sentiments of tweets from which the word clouds are generated, i.e., neutral sentiments. However, the word clouds also displayed a few specific or dominant words denoting some political figures (such as Prabowo Subianto, Agus Yudhoyono, Anies, and Jokowi) and some political parties (such as PKS and PDIP, PAN, and Gerindra). This implies that these political figures as well as political parties are those that attract public attention for the  Indonesia’s 2024 elections, therefore they are mostly discussed in our Twitter data. Note that Prabowo Subianto, Agus Yudhoyono, and Anies Baswedan are political figures who are known to be running for president or vice president in the upcoming elections. 
 
-[Gambar: paper/images/Sentiment_Analysis_of_Tweets_Before_the_2024_Elections_in_Indonesia_Using_BERT_Language_Models/Sentiment_Analysis_of_Tweets_Before_the_2024_Elections_in_Indonesia_Using_BERT_Language_Models.pdf-0008-09.png]
+[Gambar: paper/images/Sentiment_Analysis_of_Tweets_Before_the_2024_Election_bc3b3a/hal-0008-09.png]
 
 **Fig. 4.** Word Cloud for Neutral Sentiment 
 

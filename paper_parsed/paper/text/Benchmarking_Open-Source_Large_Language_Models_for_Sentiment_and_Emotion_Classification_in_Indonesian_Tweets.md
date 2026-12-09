@@ -1,15 +1,15 @@
 ---
-sumber: paper/Benchmarking Open-Source Large Language Models for Sentiment and Emotion Classification in Indonesian Tweets.pdf
+sumber: paper\Benchmarking Open-Source Large Language Models for Sentiment and Emotion Classification in Indonesian Tweets.pdf
 doi: 10.1109/ACCESS.2025.3574629
 ---
 
-[Gambar: paper/images/Benchmarking_Open-Source_Large_Language_Models_for_Sentiment_and_Emotion_Classification_in_Indonesian_Tweets/Benchmarking_Open-Source_Large_Language_Models_for_Sentiment_and_Emotion_Classification_in_Indonesian_Tweets.pdf-0001-00.png]
+[Gambar: paper/images/Benchmarking_Open-Source_Large_Language_Models_for_Se_d06212/hal-0001-00.png]
 
 Received 8 May 2025, accepted 26 May 2025, date of publication 28 May 2025, date of current version 4 June 2025. _Digital Object Identifier 10.1109/ACCESS.2025.3574629_ 
 
 # Benchmarking Open-Source Large Language Models for Sentiment and Emotion Classification in Indonesian Tweets 
 
-[Gambar: paper/images/Benchmarking_Open-Source_Large_Language_Models_for_Sentiment_and_Emotion_Classification_in_Indonesian_Tweets/Benchmarking_Open-Source_Large_Language_Models_for_Sentiment_and_Emotion_Classification_in_Indonesian_Tweets.pdf-0001-03.png]
+[Gambar: paper/images/Benchmarking_Open-Source_Large_Language_Models_for_Se_d06212/hal-0001-03.png]
 
 <!-- Start of picture text -->
 ARBI HAZA NASUTION 1, (Member, IEEE), AYTUG ONAN 2, (Member, IEEE),<br>YOHEI MURAKAMI 3, (Member, IEEE), WINDA MONIKA 4, AND ANGGI HANAFIAH 1<br><!-- End of picture text -->
@@ -40,7 +40,7 @@ models struggle with Indonesian due to limited training data and unique linguist
 
 The advancements in Large Language Models (LLMs) have significantly enhanced NLP with remarkable success 
 
-[Gambar: paper/images/Benchmarking_Open-Source_Large_Language_Models_for_Sentiment_and_Emotion_Classification_in_Indonesian_Tweets/Benchmarking_Open-Source_Large_Language_Models_for_Sentiment_and_Emotion_Classification_in_Indonesian_Tweets.pdf-0002-01.png]
+[Gambar: paper/images/Benchmarking_Open-Source_Large_Language_Models_for_Se_d06212/hal-0002-01.png]
 
 in many fields [2], [3]. LLMs like OpenAI’s GPT-3/4 have demonstrated remarkable zero-shot and few-shot abilities across languages, even those not heavily represented in training data [4]. ChatGPT-4, in particular, is a powerful closed-source model that can perform sentiment analysis and emotion recognition through appropriate prompting, without task-specific fine-tuning. Recent studies have shown that ChatGPT’s sentiment analysis performance can rival fine-tuned BERT classifiers [5] and approach human-level accuracy in some cases. However, reliance on proprietary models raises concerns of cost, privacy, and accessibility, especially for local use in specific languages. This has spurred interest in open-source LLMs that can be run and customized without restriction. Open-source LLMs (e.g. Meta’s LLaMA series, Alibaba’s Qwen, Google’s Gemma, Microsoft’s Phi, Mistral, and others) are rapidly improving. Many are multilingual or have strong generalization capabilities, making them promising for Indonesian NLP tasks. However, their performance on Indonesian sentiment and emotion classification has not been comprehensively benchmarked. 
 
@@ -72,7 +72,7 @@ Indonesian tweets introduces several technical challenges. The informal and code
 
 - classification on Indonesian tweets is a linguistically rich, 
 
-[Gambar: paper/images/Benchmarking_Open-Source_Large_Language_Models_for_Sentiment_and_Emotion_Classification_in_Indonesian_Tweets/Benchmarking_Open-Source_Large_Language_Models_for_Sentiment_and_Emotion_Classification_in_Indonesian_Tweets.pdf-0003-01.png]
+[Gambar: paper/images/Benchmarking_Open-Source_Large_Language_Models_for_Se_d06212/hal-0003-01.png]
 
 pragmatically complex, and technically challenging task— making it a meaningful benchmark for evaluating the zero-shot performance of large language models in lowresource settings. 
 
@@ -92,11 +92,11 @@ combining models. RNNs, particularly BiLSTM, also show strong performance, often
 
 Previous studies have conducted extensive benchmarking of open-source large language models for sentiment and emotion classification in general language contexts. Bello et al. proposed a BERT-based framework for sentiment classification of English tweets, combining BERT with CNN, RNN, and BiLSTM to enhance classification performance. Their system achieved 93% accuracy and 95% F1-score across three sentiment classes [26]. While their model was trained and evaluated on English tweets using supervised learning, our study extends the zero-shot paradigm to Indonesian tweets using multilingual LLMs, highlighting the generalizability and efficiency of large pre-trained models. Diamantini et al. evaluated several LLMs for emotion recognition in Italian tweets, highlighting the relative strengths of different architectures [15]. Šmíd et al. explored aspect-based sentiment analysis using LLaMA-based models, showing promising performance in capturing nuanced sentiments in social media texts [16]. Lynch et al. provided an overview of open-source machine learning algorithms, benchmarking their effectiveness in Twitter sentiment analysis and image classification, revealing significant differences in model performance across tasks [17]. Sabour et al. presented EmoBench, a theory-driven benchmark designed to evaluate the emotional intelligence of various LLMs, uncovering noticeable gaps between human emotional understanding and current model capabilities [18]. Maceda et al. studied the performance of GPT-4 specifically in classifying sentiments in social media text, demonstrating its potential and limitations [19]. Similarly, Nadi et al. conducted a case study focusing on GPT-3.5’s sentiment analysis capabilities, highlighting the effectiveness of large-scale models in real-world tasks [20]. Additionally, Maazallahi et al. advanced emotion recognition in social media by integrating heterogeneous neural networks with fine-tuned language models, achieving superior performance in affective tasks [21]. Choi et al. introduced SOCKET, a comprehensive benchmark to evaluate the sociability and social knowledge understanding of large language models, illustrating their moderate performance and potential for task transfer across diverse NLP tasks [27]. Alizadeh et al. provided a practical guide for using open-source LLMs in text annotation, discussing optimal settings and fine-tuning strategies for improved accuracy and efficiency [28]. Liu et al. proposed EmoLLMs, a series of emotional large language models and associated annotation tools, demonstrating superior performance in various affective analysis tasks compared to traditional methods [22]. 
 
-[Gambar: paper/images/Benchmarking_Open-Source_Large_Language_Models_for_Sentiment_and_Emotion_Classification_in_Indonesian_Tweets/Benchmarking_Open-Source_Large_Language_Models_for_Sentiment_and_Emotion_Classification_in_Indonesian_Tweets.pdf-0004-01.png]
+[Gambar: paper/images/Benchmarking_Open-Source_Large_Language_Models_for_Se_d06212/hal-0004-01.png]
 
 **TABLE 1.** Comparative summary of related work in sentiment and emotion analysis. 
 
-[Gambar: paper/images/Benchmarking_Open-Source_Large_Language_Models_for_Sentiment_and_Emotion_Classification_in_Indonesian_Tweets/Benchmarking_Open-Source_Large_Language_Models_for_Sentiment_and_Emotion_Classification_in_Indonesian_Tweets.pdf-0004-03.png]
+[Gambar: paper/images/Benchmarking_Open-Source_Large_Language_Models_for_Se_d06212/hal-0004-03.png]
 
 Lastly, Carneros-Prado et al. conducted a comparative analysis between GPT models and IBM Watson in emotion and sentiment analysis tasks, highlighting GPT’s competitive performance, particularly in nuanced sentiment detection [23]. 
 
@@ -110,7 +110,7 @@ Several open models have been introduced to challenge the dominance of proprieta
 
 hypothetical LLaMA 3 series referenced here) are pretrained on large multilingual corpora, making them viable for Indonesian text understanding. Alibaba’s Qwen models target English and Chinese primarily, but newer versions (Qwen-2, Qwen-2.5) include broader training data. Google’s Gemma 2 (released in 2024) is a 27B-parameter model reported to outperform a baseline 32B model (Qwen-1.5) on various benchmarks, indicating progress in open models. Microsoft’s Phi series (Phi-1 to Phi-4) focus on high data quality and distillation; notably Phi-4 (14B) achieved performance on par with a 70B model on reasoning tasks. These advancements suggest that even mid-sized open LLMs can compete with much larger models given the right training approach. Recent work explored the application of open-source LLMs in domain-specific contexts, such as Quranic studies, and demonstrated that even smaller models like LLaMA3.2:3b can achieve high levels of faithfulness and relevance when enhanced with Retrieval-Augmented Generation (RAG), highlighting the trade-offs between model size, efficiency, and response quality in sensitive tasks [29]. Despite these new models, few studies have directly benchmarked them on sentiment or emotion classification, especially in Indonesian. An exception is a recent work by Shaw et al. that fine-tuned IndoBERT models for emotion classification on Indonesian tweets [6], but they did not evaluate generative LLMs in a zero-shot manner. Our work is novel in directly comparing a wide range of open-source LLMs (ranging from 1.5B to 70B parameters) with ChatGPT-4 and human performance 
 
-[Gambar: paper/images/Benchmarking_Open-Source_Large_Language_Models_for_Sentiment_and_Emotion_Classification_in_Indonesian_Tweets/Benchmarking_Open-Source_Large_Language_Models_for_Sentiment_and_Emotion_Classification_in_Indonesian_Tweets.pdf-0005-01.png]
+[Gambar: paper/images/Benchmarking_Open-Source_Large_Language_Models_for_Se_d06212/hal-0005-01.png]
 
 on Indonesian sentiment and emotion tasks. We also add an important perspective by measuring computational efficiency, which is often omitted in purely accuracy-focused benchmarks. 
 
@@ -144,7 +144,7 @@ We benchmark 22 open-source LLMs, chosen to cover a range of model families, siz
 
 - **DeepSeek Series** : DeepSeek R1 (1.5B, 7B, 8B, 14B, 32B, 70B) - a family of open models aimed at scaling laws and long-term open-source model development [32]. DeepSeek models range from very small (1.5B) to very large (70B). The R1 generation is presumably the first release. These models are less widely known, but we include them to assess how they 
 
-[Gambar: paper/images/Benchmarking_Open-Source_Large_Language_Models_for_Sentiment_and_Emotion_Classification_in_Indonesian_Tweets/Benchmarking_Open-Source_Large_Language_Models_for_Sentiment_and_Emotion_Classification_in_Indonesian_Tweets.pdf-0006-01.png]
+[Gambar: paper/images/Benchmarking_Open-Source_Large_Language_Models_for_Se_d06212/hal-0006-01.png]
 
 perform on our tasks and to observe scaling effects within one model family. 
 
@@ -176,11 +176,11 @@ Table 2 presents the precision for Positive, Negative, and Neutral sentiment cla
 
 The macro-averaged Precision, Recall, and F1 scores for sentiment analysis are summarized in Figure 1, which ranks all models from highest to lowest score. Figure 1 shows that ChatGPT-4 achieved a macro precision of 
 
-[Gambar: paper/images/Benchmarking_Open-Source_Large_Language_Models_for_Sentiment_and_Emotion_Classification_in_Indonesian_Tweets/Benchmarking_Open-Source_Large_Language_Models_for_Sentiment_and_Emotion_Classification_in_Indonesian_Tweets.pdf-0007-01.png]
+[Gambar: paper/images/Benchmarking_Open-Source_Large_Language_Models_for_Se_d06212/hal-0007-01.png]
 
 **TABLE 2.** Sentiment classification performance (precision). 
 
-[Gambar: paper/images/Benchmarking_Open-Source_Large_Language_Models_for_Sentiment_and_Emotion_Classification_in_Indonesian_Tweets/Benchmarking_Open-Source_Large_Language_Models_for_Sentiment_and_Emotion_Classification_in_Indonesian_Tweets.pdf-0007-03.png]
+[Gambar: paper/images/Benchmarking_Open-Source_Large_Language_Models_for_Se_d06212/hal-0007-03.png]
 
 approximately 0.827, essentially tied with the Human Annotation agreement level (0.831). In practical terms, GPT-4 is matching human annotators on this Indonesian sentiment task, an impressive feat also observed in other studies for sentiment classification [24]. Among open-source models, the best was DeepSeek-R1 32B with a macro precision 0.799, followed closely by DeepSeek-R1 14B (0.791) and Microsoft Phi-4 14B (0.781). These top open models are only 3-5 points (out of 100) behind ChatGPT-4 in precision. This indicates that with sufficient model size (or training quality), open models can approach ChatGPT’s performance even in a non-English context. It’s notable that Phi-4, at only 14B parameters, outperformed most larger models - this aligns with reports of phi-4’s strong training regimen yielding SOTA results for its size. However, we note that the margin between these models is very small - using bootstrap resampling, we found that differences under 0.01 in Macro-Precision are not statistically significant. Thus, DeepSeek-32B (0.799) and DeepSeek-14B (0.791), for example, have statistically equivalent performance within error bounds. 
 
@@ -190,11 +190,11 @@ high precision on positive at the cost of neutral accuracy. The lowest performer
 
 **TABLE 3.** Sentiment classification performance (recall). 
 
-[Gambar: paper/images/Benchmarking_Open-Source_Large_Language_Models_for_Sentiment_and_Emotion_Classification_in_Indonesian_Tweets/Benchmarking_Open-Source_Large_Language_Models_for_Sentiment_and_Emotion_Classification_in_Indonesian_Tweets.pdf-0007-08.png]
+[Gambar: paper/images/Benchmarking_Open-Source_Large_Language_Models_for_Se_d06212/hal-0007-08.png]
 
 Examining class-specific results for sentiment provides additional insight (Table 2 below gives an excerpt of precision by class for select models). All models, including ChatGPT-4 and humans, had the most difficulty with the Neutral class. The human annotators’ precision on Neutral was only 0.513, indicating many disagreements or errors in that category. ChatGPT-4 slightly exceeded that with 0.54 precision on Neutral, suggesting it can sometimes pick up on subtle neutral phrasing better than an average human annotator. Some open models actually did even better on Neutral: for instance, Phi-3 14B achieved 0.682 precision on Neutral - by far the highest of any system. It likely did so by aggressively predicting ‘‘Neutral’’ when unsure (it had comparatively lower Negative precision, so it may have overused Neutral). Phi-4 14B also had 0.592 on Neutral. On the flip side, many models had Neutral precision below 0.4, indicating they frequently confused neutrals with positive or negative sentiment. The Positive and Negative classes were easier across the board - humans were essentially perfect on Negative (precision 1.00) and very high on Positive (0.98). ChatGPT-4 was slightly lower (0.96 Positive, 0.98 Negative), 
 
-[Gambar: paper/images/Benchmarking_Open-Source_Large_Language_Models_for_Sentiment_and_Emotion_Classification_in_Indonesian_Tweets/Benchmarking_Open-Source_Large_Language_Models_for_Sentiment_and_Emotion_Classification_in_Indonesian_Tweets.pdf-0008-01.png]
+[Gambar: paper/images/Benchmarking_Open-Source_Large_Language_Models_for_Se_d06212/hal-0008-01.png]
 
 and most open models also surpassed 0.85 precision on Positive/Negative. The errors for those classes often came from nuanced cases like sarcasm or mixed sentiment. Overall, since Positive and Negative tweets are more straightforward (presence of happy or unhappy emotive words, emoji, punctuation etc.), even smaller models can catch many of them, whereas identifying true Neutral - which might require understanding context or detecting lack of emotion - remains hard. Our results echo findings in other languages that neutral sentiment is the hardest category for both ML and humans [30]. 
 
@@ -210,7 +210,7 @@ on sentiment tasks, though truly Neutral tweets continue to be a difficult edge 
 
 **TABLE 4.** Sentiment classification performance (F1-score). 
 
-[Gambar: paper/images/Benchmarking_Open-Source_Large_Language_Models_for_Sentiment_and_Emotion_Classification_in_Indonesian_Tweets/Benchmarking_Open-Source_Large_Language_Models_for_Sentiment_and_Emotion_Classification_in_Indonesian_Tweets.pdf-0008-09.png]
+[Gambar: paper/images/Benchmarking_Open-Source_Large_Language_Models_for_Se_d06212/hal-0008-09.png]
 
 ## _B. OVERALL EMOTION CLASSIFICATION PERFORMANCE_ 1) PRECISION SCORE 
 
@@ -218,11 +218,11 @@ Table 5 presents the detailed emotion classification performance for each model 
 
 Figure 2 presents the macro precision results for the emotion classification task across all models. Figure 2 shows a similar ranking to sentiment in some respects, but with a few notable differences. ChatGPT-4 again tops the chart with a macro precision ≈0.842, narrowly higher than the Human Annotation baseline at 0.837. In practical terms, GPT-4 is performing at the level of human annotators in identifying emotions from tweets - an impressive outcome considering the cultural and linguistic nuances of emotion expression. The best open-source model for emotion classification was LLaMA3.1 70B, with macro precision ≈0.804, very closely followed by LLaMA3.3 70B (0.802). We caution that the 0.003-0.006 precision differences among the top 
 
-[Gambar: paper/images/Benchmarking_Open-Source_Large_Language_Models_for_Sentiment_and_Emotion_Classification_in_Indonesian_Tweets/Benchmarking_Open-Source_Large_Language_Models_for_Sentiment_and_Emotion_Classification_in_Indonesian_Tweets.pdf-0009-01.png]
+[Gambar: paper/images/Benchmarking_Open-Source_Large_Language_Models_for_Se_d06212/hal-0009-01.png]
 
 **TABLE 5.** Emotion classification performance (precision). 
 
-[Gambar: paper/images/Benchmarking_Open-Source_Large_Language_Models_for_Sentiment_and_Emotion_Classification_in_Indonesian_Tweets/Benchmarking_Open-Source_Large_Language_Models_for_Sentiment_and_Emotion_Classification_in_Indonesian_Tweets.pdf-0009-03.png]
+[Gambar: paper/images/Benchmarking_Open-Source_Large_Language_Models_for_Se_d06212/hal-0009-03.png]
 
 open models are within the likely statistical variance (no significant difference at p<0.05), so their rankings should be considered a virtual tie. These two 70B Meta models seem to have leveraged their scale to capture the five emotion classes quite well. Gemma 2 27B (0.798) and Gemma 2 9B (0.789) were next, indicating Google’s model also handled the task effectively, especially given that 9B outperformed some larger models. Open models in the 30B parameter range (DeepSeek-32B: 0.782) and 70B range (DeepSeek70B: 0.775) all clustered in the high-0.7s precision, about 4-6 points behind GPT-4. It is encouraging that many open models achieved >0.75 macro precision, meaning they can correctly identify the emotion in at least 3 out of 4 tweets on average, without any fine-tuning on the task. 
 
@@ -234,21 +234,21 @@ Comparing sentiment vs. emotion performance, we note generally lower precision s
 
 For open models and specific emotions, we saw some surprising strengths: Many open models were very good at certain emotions, sometimes even exceeding ChatGPT or human performance on that class. For example, the Fear category - which had the lowest human precision (0.617) - was handled extremely well by several models. LLaMA3.3 70B had an precision of 0.965 on Fear, Gemma2 27B scored 0.936, and even LLaMA3.1 8B hit 0.955 precision on Fear. This means those models rarely missed a tweet expressing fear and seldom falsely labeled non-fear tweets as fear. It’s possible that fear is signaled by certain keywords 
 
-[Gambar: paper/images/Benchmarking_Open-Source_Large_Language_Models_for_Sentiment_and_Emotion_Classification_in_Indonesian_Tweets/Benchmarking_Open-Source_Large_Language_Models_for_Sentiment_and_Emotion_Classification_in_Indonesian_Tweets.pdf-0010-01.png]
+[Gambar: paper/images/Benchmarking_Open-Source_Large_Language_Models_for_Se_d06212/hal-0010-01.png]
 
 **TABLE 6.** Emotion classification performance (recall). 
 
-[Gambar: paper/images/Benchmarking_Open-Source_Large_Language_Models_for_Sentiment_and_Emotion_Classification_in_Indonesian_Tweets/Benchmarking_Open-Source_Large_Language_Models_for_Sentiment_and_Emotion_Classification_in_Indonesian_Tweets.pdf-0010-03.png]
+[Gambar: paper/images/Benchmarking_Open-Source_Large_Language_Models_for_Se_d06212/hal-0010-03.png]
 
 **TABLE 7.** Emotion classification performance (F1-score). 
 
-[Gambar: paper/images/Benchmarking_Open-Source_Large_Language_Models_for_Sentiment_and_Emotion_Classification_in_Indonesian_Tweets/Benchmarking_Open-Source_Large_Language_Models_for_Sentiment_and_Emotion_Classification_in_Indonesian_Tweets.pdf-0010-05.png]
+[Gambar: paper/images/Benchmarking_Open-Source_Large_Language_Models_for_Se_d06212/hal-0010-05.png]
 
 (e.g. ‘‘takut’’ meaning ‘‘afraid’’) that these models picked up memorably. ChatGPT-4, in contrast, had 0.63 for Fear - perhaps it was more cautious and confused fear with negative or sadness in some cases. Anger was another category where open models (and ChatGPT) did well - anger often has strong lexical cues (swear words, intense punctuation). Humans were perfect on Anger (precision 1.0), ChatGPT-4 got 0.98, and many open models were in the 0.8-0.95 range for Anger precision. Happiness (Joy) and Love were a bit more nuanced. Humans had 0.900 on Happiness and 0.777 on Love. ChatGPT-4 was 0.91 on Happiness, matching human, 
 
 and 0.79 on Love (slightly above human). Some open models struggled with Love - for instance, Phi-3 and some smaller ones were around 0.55-0.65 precision for Love, possibly confusing it with happiness or not detecting romantic tone well. But a model like DeepSeek-1.5B was extremely poor on all, including Love (0.229 precision) - likely indicating it basically failed to output the ‘‘Love’’ label much at all. The Sadness category saw humans at 0.890 and GPT-4 at 0.90. Open models varied: larger ones (LLaMA70B, Gemma27B, etc.) were 0.68-0.75 on Sadness, whereas some smaller ones dropped below 0.5. Sadness can be conflated with anger or 
 
-[Gambar: paper/images/Benchmarking_Open-Source_Large_Language_Models_for_Sentiment_and_Emotion_Classification_in_Indonesian_Tweets/Benchmarking_Open-Source_Large_Language_Models_for_Sentiment_and_Emotion_Classification_in_Indonesian_Tweets.pdf-0011-01.png]
+[Gambar: paper/images/Benchmarking_Open-Source_Large_Language_Models_for_Se_d06212/hal-0011-01.png]
 
 fear in text if context is not clear, which might explain the lower scores. 
 
@@ -258,9 +258,9 @@ In summary, for emotion classification, ChatGPT-4 and the best open models all s
 
 Table 6 presents the detailed emotion classification recall for each model. ChatGPT-4 achieved the highest overall MacroRecall (0.848), slightly outperforming human annotation (0.843). Specifically, ChatGPT-4 shows superior recall in the Love, Happiness, Anger, and Fear categories, whereas human annotators maintain a slight edge on Sadness (ChatGPT-4’s recall 0.840 vs. Human’s 0.843 in Sadness). Among opensource models, Gemma2_27B attained the highest MacroRecall (0.779), very closely followed by LLaMA3.1_70B (0.777) and LLaMA3.3_70B (0.776) - differences on the order of 0.002-0.003, which are negligible. Notably, some smaller models demonstrate exceptional recall on specific emotions: for example, the Qwq_32B model achieved an almost perfect recall for Happiness (0.974), despite its much lower overall performance. Similarly, Qwen2.5_7B achieved the highest recall on Love (0.920) among all models, and Mistral-small_24B excelled at Anger with a recall of 0.887. This varied per-emotion performance indicates that different models are particularly sensitive to different emotions. The complementary strengths suggest that an ensemble of models could leverage these high-recall specialties (e.g., catching nearly all ‘‘happy’’ tweets with Qwq_32B, or all ‘‘love’’ tweets with Qwen2.5) to improve overall recall. Overall, 
 
-[Gambar: paper/images/Benchmarking_Open-Source_Large_Language_Models_for_Sentiment_and_Emotion_Classification_in_Indonesian_Tweets/Benchmarking_Open-Source_Large_Language_Models_for_Sentiment_and_Emotion_Classification_in_Indonesian_Tweets.pdf-0011-06.png]
+[Gambar: paper/images/Benchmarking_Open-Source_Large_Language_Models_for_Se_d06212/hal-0011-06.png]
 
-[Gambar: paper/images/Benchmarking_Open-Source_Large_Language_Models_for_Sentiment_and_Emotion_Classification_in_Indonesian_Tweets/Benchmarking_Open-Source_Large_Language_Models_for_Sentiment_and_Emotion_Classification_in_Indonesian_Tweets.pdf-0011-07.png]
+[Gambar: paper/images/Benchmarking_Open-Source_Large_Language_Models_for_Se_d06212/hal-0011-07.png]
 
 **FIGURE 1.** Sentiment classification performance by model. 
 
@@ -270,11 +270,11 @@ however, ChatGPT-4’s recall is at or near human-level across most emotions, an
 
 Table 7 summarizes the F1-scores for each emotion and the overall Macro-F1. ChatGPT-4 achieved the highest 
 
-[Gambar: paper/images/Benchmarking_Open-Source_Large_Language_Models_for_Sentiment_and_Emotion_Classification_in_Indonesian_Tweets/Benchmarking_Open-Source_Large_Language_Models_for_Sentiment_and_Emotion_Classification_in_Indonesian_Tweets.pdf-0012-01.png]
+[Gambar: paper/images/Benchmarking_Open-Source_Large_Language_Models_for_Se_d06212/hal-0012-01.png]
 
-[Gambar: paper/images/Benchmarking_Open-Source_Large_Language_Models_for_Sentiment_and_Emotion_Classification_in_Indonesian_Tweets/Benchmarking_Open-Source_Large_Language_Models_for_Sentiment_and_Emotion_Classification_in_Indonesian_Tweets.pdf-0012-02.png]
+[Gambar: paper/images/Benchmarking_Open-Source_Large_Language_Models_for_Se_d06212/hal-0012-02.png]
 
-[Gambar: paper/images/Benchmarking_Open-Source_Large_Language_Models_for_Sentiment_and_Emotion_Classification_in_Indonesian_Tweets/Benchmarking_Open-Source_Large_Language_Models_for_Sentiment_and_Emotion_Classification_in_Indonesian_Tweets.pdf-0012-03.png]
+[Gambar: paper/images/Benchmarking_Open-Source_Large_Language_Models_for_Se_d06212/hal-0012-03.png]
 
 **FIGURE 2.** Emotion classification analysis performance by model. 
 
@@ -286,7 +286,7 @@ the gap to the leaders to under 0.06 (6 percentage points). We observe that diff
 
 We manually examined some cases of model errors. Common errors in sentiment included: (a) Mislabeling sarcastic or ironic tweets - e.g. a tweet using positive words but clearly meant sarcastically was often labeled Positive by models (except GPT-4, which in a few cases correctly caught the sarcasm). (b) Neutral vs. Negative confusion - tweets that were merely stating a problem without explicit emotion sometimes got labeled Negative by models, whereas annotators intended Neutral. This happened with open models more; GPT-4 was a bit better at reserving ‘‘Negative’’ for explicit complaints or sadness. In emotion classification, a frequent confusion was between Sadness and Anger for tweets expressing frustration, and between Love and Happiness for tweets expressing positive feelings. Multi-label cases (tweets with two emotions) were challenging: models often predicted only one. For instance, a tweet expressing both anger and happiness (anger at something but then a happy outcome) might be tagged with both by annotators, but models usually picked the dominant emotion. GPT-4 sometimes listed two emotions, but not always correctly - it missed secondary emotions at times. This points to a limitation of prompting: we did allow multiple answers, but models weren’t explicitly trained on multi-label output, so they tended to choose one label unless the prompt strongly emphasized ‘‘you may choose multiple.’’ Perhaps providing an example in the prompt of a multi-label output could improve that, at risk of complicating the prompt. Another error source for models like Qwen (especially the first-gen Qwen-7B) was language understanding - a few Indonesian slang words or local references were misunderstood, leading to incorrect sentiment. For example, the word ‘‘mantap’’ 
 
-[Gambar: paper/images/Benchmarking_Open-Source_Large_Language_Models_for_Sentiment_and_Emotion_Classification_in_Indonesian_Tweets/Benchmarking_Open-Source_Large_Language_Models_for_Sentiment_and_Emotion_Classification_in_Indonesian_Tweets.pdf-0013-01.png]
+[Gambar: paper/images/Benchmarking_Open-Source_Large_Language_Models_for_Se_d06212/hal-0013-01.png]
 
 (slang for ‘‘great/excellent’’) was interpreted correctly by most models as positive, but one of the weaker models responded as if it didn’t know the word, effectively guessing neutral. This highlights that while many open LLMs have been trained on multilingual data, the coverage of informal Indonesian could vary. GPT-4, with extensive training data, likely saw such slang during training or can infer from context. 
 
@@ -300,17 +300,17 @@ Beyond accuracy, inference speed is crucial in determining if a model is usable 
 
 Figure 3 plots the models that finished the sentiment inference in under 1.5 hours (faster models), while Figure 4 plots those that took many hours (slower models). In Figure 3, we see that the fastest was LLaMA3.2 1B, completing the task in about 24.8 minutes. This tiny 1.5B model easily fits in memory and runs quickly. LLaMA3 8B was next at 25.3 minutes, followed by LLaMA3.2 3B at 32 minutes. In general, models up to 9B took under 45 minutes. The 7B models from Qwen and Qwen2 were around 33-34 minutes, and Gemma2 2B about 37 minutes. Models in the 13-14B range (Phi-3, Phi-4) were 39-41 minutes. Gemma2 27B and Mistral 24B took 47-48 minutes. Notably, the large 70B models from LLaMA3 series appear at the upper end of this 
 
-[Gambar: paper/images/Benchmarking_Open-Source_Large_Language_Models_for_Sentiment_and_Emotion_Classification_in_Indonesian_Tweets/Benchmarking_Open-Source_Large_Language_Models_for_Sentiment_and_Emotion_Classification_in_Indonesian_Tweets.pdf-0013-08.png]
+[Gambar: paper/images/Benchmarking_Open-Source_Large_Language_Models_for_Se_d06212/hal-0013-08.png]
 
 **FIGURE 3.** Execution time (sentiment task) - faster models. 
 
-[Gambar: paper/images/Benchmarking_Open-Source_Large_Language_Models_for_Sentiment_and_Emotion_Classification_in_Indonesian_Tweets/Benchmarking_Open-Source_Large_Language_Models_for_Sentiment_and_Emotion_Classification_in_Indonesian_Tweets.pdf-0013-10.png]
+[Gambar: paper/images/Benchmarking_Open-Source_Large_Language_Models_for_Se_d06212/hal-0013-10.png]
 
 **FIGURE 4.** Execution time (sentiment task) - slow models. 
 
 ‘‘fast’’ chart: LLaMA3.3 70B, LLaMA3 70B, and LLaMA3.1 70B each took around 74-76 minutes (about 1.2-1.3 hours). It is impressive that a 70B parameter model could finish in 75 minutes - this implies that we were indeed running those on GPU with 4-bit quantization, achieving roughly 5-6 samples per second throughput. These times suggest that for a 
 
-[Gambar: paper/images/Benchmarking_Open-Source_Large_Language_Models_for_Sentiment_and_Emotion_Classification_in_Indonesian_Tweets/Benchmarking_Open-Source_Large_Language_Models_for_Sentiment_and_Emotion_Classification_in_Indonesian_Tweets.pdf-0014-01.png]
+[Gambar: paper/images/Benchmarking_Open-Source_Large_Language_Models_for_Se_d06212/hal-0014-01.png]
 
 few hundred to a thousand tweets, even the largest optimized open models can generate results in a reasonable timeframe (on high-end hardware). All models in Figure 3 were likely utilizing the GPU efficiently. We see diminishing returns on speed as size grows - e.g. a jump from 27B to 70B nearly doubles the time (47 min → 75 min), but still linear scaling more or less. 
 
@@ -330,7 +330,7 @@ However, there are still clear differences: smaller open models struggled, and c
 
 In terms of efficiency, we highlighted that not all open LLMs are equal - some can be deployed relatively easily with GPU acceleration, while others are currently too slow to be practical without further optimization. The enormous inference times for some models underline the importance 
 
-[Gambar: paper/images/Benchmarking_Open-Source_Large_Language_Models_for_Sentiment_and_Emotion_Classification_in_Indonesian_Tweets/Benchmarking_Open-Source_Large_Language_Models_for_Sentiment_and_Emotion_Classification_in_Indonesian_Tweets.pdf-0015-01.png]
+[Gambar: paper/images/Benchmarking_Open-Source_Large_Language_Models_for_Se_d06212/hal-0015-01.png]
 
 of engineering and model compression for real-world use of LLMs. 
 
@@ -358,4 +358,4 @@ In conclusion, our study demonstrates that the gap between open-source and close
 
 Nevertheless, we also acknowledge one potential limitation in our evaluation setup: because we relied on public benchmark datasets, there is a possibility that some of the test tweets (or similar variants) were encountered during pretraining of the LLMs. Although no memorization artifacts were observed during evaluation, the use of publicly available test data introduces a risk of data leakage. Future evaluations would benefit from using freshly collected or held-out private corpora to ensure model generalization is measured reliably. 
 
-[Gambar: paper/images/Benchmarking_Open-Source_Large_Language_Models_for_Sentiment_and_Emotion_Classification_in_Indonesian_Tweets/Benchmarking_Open-Source_Large_Language_Models_for_Sentiment_and_Emotion_Classification_in_Indonesian_Tweets.pdf-0016-01.png]
+[Gambar: paper/images/Benchmarking_Open-Source_Large_Language_Models_for_Se_d06212/hal-0016-01.png]

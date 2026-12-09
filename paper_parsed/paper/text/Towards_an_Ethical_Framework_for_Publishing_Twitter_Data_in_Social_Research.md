@@ -1,19 +1,19 @@
 ---
-sumber: paper/Towards an Ethical Framework for Publishing Twitter Data in Social Research.pdf
+sumber: paper\Towards an Ethical Framework for Publishing Twitter Data in Social Research.pdf
 doi: 10.1177/0038038517708140
 ---
 
-[Gambar: paper/images/Towards_an_Ethical_Framework_for_Publishing_Twitter_Data_in_Social_Research/Towards_an_Ethical_Framework_for_Publishing_Twitter_Data_in_Social_Research.pdf-0001-00.png]
+[Gambar: paper/images/Towards_an_Ethical_Framework_for_Publishing_Twitter_D_a87e1f/hal-0001-00.png]
 
 _Article_ 
 
-[Gambar: paper/images/Towards_an_Ethical_Framework_for_Publishing_Twitter_Data_in_Social_Research/Towards_an_Ethical_Framework_for_Publishing_Twitter_Data_in_Social_Research.pdf-0001-02.png]
+[Gambar: paper/images/Towards_an_Ethical_Framework_for_Publishing_Twitter_D_a87e1f/hal-0001-02.png]
 
 # **Towards an Ethical Framework for Publishing Twitter Data in Social Research: Taking into Account Users’ Views, Online Context and Algorithmic Estimation** 
 
 Sociology 2017, Vol. 51(6) 1149 –1168 © The Author(s) 2017 
 
-[Gambar: paper/images/Towards_an_Ethical_Framework_for_Publishing_Twitter_Data_in_Social_Research/Towards_an_Ethical_Framework_for_Publishing_Twitter_Data_in_Social_Research.pdf-0001-05.png]
+[Gambar: paper/images/Towards_an_Ethical_Framework_for_Publishing_Twitter_D_a87e1f/hal-0001-05.png]
 
 Reprints and permissions: sagepub.co.uk/journalsPermissions.nav https://doi.org/DOI: 10.1 **1** 0.1177/00380385177/0038038517 **7** 708140814 **0** journals.sagepub.com/home/soc 
 
@@ -245,7 +245,7 @@ In line with the points raised in this article we propose the following framewor
 
 - •• Ensure location data (especially latitude and longitude coordinates obtained from GPS) within Twitter posts are published only with explicit opt-in consent from the user, and that location data are stored with the original tweet in any dataset. A user should consent to the way in which their location is to be displayed in the publication. 
 
-[Gambar: paper/images/Towards_an_Ethical_Framework_for_Publishing_Twitter_Data_in_Social_Research/Towards_an_Ethical_Framework_for_Publishing_Twitter_Data_in_Social_Research.pdf-0015-02.png]
+[Gambar: paper/images/Towards_an_Ethical_Framework_for_Publishing_Twitter_D_a87e1f/hal-0015-02.png]
 
 **Figure 1.** Decision flow chart for publication of Twitter communications. 
 

@@ -1,5 +1,5 @@
 ---
-sumber: paper/The Structure and Function of Complex Networks.pdf
+sumber: paper\The Structure and Function of Complex Networks.pdf
 doi: -
 ---
 
@@ -57,7 +57,7 @@ Networks have also been studied extensively in the social sciences. Typical netw
 
 Recent years however have witnessed a substantial new movement in network research, with the focus shifting away from the analysis of single small graphs and the properties of individual vertices or edges within such graphs to consideration of large-scale statistical properties of graphs. This new approach has been driven largely by the availability of computers and communication networks that allow us to gather and analyze data on a scale far larger than previously possible. Where studies used to look at networks of maybe tens or in extreme cases hundreds of vertices, it is not uncommon now to see networks with millions or even billions of vertices. This change of scale forces upon us a corresponding change in 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0002-07.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0002-07.png]
 
 <!-- Start of picture text -->
 vertex<br>edge<br><!-- End of picture text -->
@@ -70,7 +70,7 @@ However, there is another reason why our approach to the study of networks has c
 
 The body of theory that is the primary focus of this review aims to do three things. First, it aims to find statistical properties, such as path lengths and degree distributions, that characterize the structure and behavior of networked systems, and to suggest appropriate ways to measure these properties. Second, it aims to create models of networks that can help us to understand the meaning of these properties—how they came to be as they are, and how they interact with one another. Third, it aims to predict what the behavior of networked systems will be on the basis of measured structural properties and the local rules governing individual vertices. How for example will network structure affect traffic on the Internet, or the performance of a Web search engine, or the dynamics of social or biological systems? As we will see, the scientific community has, by drawing on ideas from a broad variety of disciplines, made an excellent start on the first two of these aims, the characterization and modeling of network structure. Studies of the effects of structure on system behavior on the other hand are still in their infancy. It remains to be seen what the crucial theoretical developments will be in this area. 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0003-02.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0003-02.png]
 
 FIG. 2 Three examples of the kinds of networks that are the topic of this review. (a) A food web of predator-prey interactions between species in a freshwater lake [272]. Picture courtesy of Neo Martinez and Richard Williams. (b) The network of collaborations between scientists at a private research institution [171]. (c) A network of sexual contacts between individuals in the study by Potterat et al. [342]. 
 
@@ -82,7 +82,7 @@ graphs or sometimes digraphs, for short. A graph representing telephone calls or
 
 One can also have hyperedges—edges that join more than two vertices together. Graphs containing such edges are called hypergraphs. Hyperedges could be used to indicate family ties in a social network for example—n individuals connected to each other by virtue of belonging to the same immediate family could be represented by an n-edge joining them. Graphs may also be naturally partitioned in various ways. We will see a number of examples in this review of bipartite graphs: graphs that contain vertices of two distinct types, with edges running only between unlike types. So-called affiliation networks 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0004-02.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0004-02.png]
 
 <!-- Start of picture text -->
 (a) (b)<br>(c) (d)<br><!-- End of picture text -->
@@ -154,7 +154,7 @@ Citation networks are acyclic (see Sec. I.A) because papers can only cite other 
 
 As an object of scientific study, citation networks have a great advantage in the copious and accurate data available for them. Quantitative study of publication patterns 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0007-02.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0007-02.png]
 
 <!-- Start of picture text -->
 citation network World−Wide Web<br><!-- End of picture text -->
@@ -229,7 +229,7 @@ The existence of the small-world effect had been speculated upon before Milgram�
 
 Consider an undirected network, and let us define ℓ to be the mean geodesic (i.e., shortest) distance between vertex pairs in a network: 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0009-14.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0009-14.png]
 
 <!-- Start of picture text -->
 1<br>ℓ = 1 � dij , (1)<br>2 n(n + 1) i≥j<br><!-- End of picture text -->
@@ -274,7 +274,7 @@ first search [7], also called a “burning algorithm” in the physics literatur
 
 The definition (1) of ℓ is problematic in networks that have more than one component. In such cases, there exist vertex pairs that have no connecting path. Conventionally one assigns infinite geodesic distance to such pairs, but then the value of ℓ also becomes infinite. To avoid this problem one usually defines ℓ on such networks to be the mean geodesic distance between all pairs that have a connecting path. Pairs that fall in two different components are excluded from the average. The figures in Table II were all calculated in this way. An alternative and perhaps more satisfactory approach is to define ℓ to be the “harmonic mean” geodesic distance between all pairs, i.e., the reciprocal of the average of the reciprocals: 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0011-04.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0011-04.png]
 
 <!-- Start of picture text -->
 1<br>ℓ −1 = 1 � d − ij 1. (2)<br>2 n(n + 1) i≥j<br><!-- End of picture text -->
@@ -285,7 +285,7 @@ The small-world effect has obvious implications for the dynamics of processes ta
 
 On the other hand, the small-world effect is also mathematically obvious. If the number of vertices within a distance r of a typical central vertex grows exponentially with r—and this is true of many networks, including the random graph (Sec. IV.A)—then the value of ℓ will increase as log n. In recent years the term “small-world effect” has thus taken on a more precise meaning: networks are said to show the small-world effect if the value of ℓ scales logarithmically or slower with network size for fixed mean degree. Logarithmic scaling can be proved for a variety of network models [61, 63, 88, 127, 164] 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0011-08.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0011-08.png]
 
 FIG. 5 Illustration of the definition of the clustering coefficient C, Eq. (3). This network has one triangle and eight connected triples, and therefore has a clustering coefficient of 3 × 1/8 = 83<sup>.Theindividualverticeshavelocalclustering</sup> coefficients, Eq. (5), of 1, 1, 16<sup>,0and0,forameanvalue,</sup> Eq. (6), of C =<sup>13</sup> 30<sup>.</sup> 
 
@@ -295,7 +295,7 @@ and has also been observed in various real-world networks [13, 312, 313]. Some n
 
 A clear deviation from the behavior of the random graph can be seen in the property of network transitivity, sometimes also called clustering, although the latter term also has another meaning in the study of networks (see Sec. III.G) and so can be confusing. In many networks it is found that if vertex A is connected to vertex B and vertex B to vertex C, then there is a heightened probability that vertex A will also be connected to vertex C. In the language of social networks, the friend of your friend is likely also to be your friend. In terms of network topology, transitivity means the presence of a heightened number of triangles in the network—sets of three vertices each of which is connected to each of the others. It can be quantified by defining a clustering coefficient C thus: 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0011-13.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0011-13.png]
 
 <!-- Start of picture text -->
 C = 3× number of triangles in the network (3)<br>number of connected triples of vertices ,<br><!-- End of picture text -->
@@ -304,7 +304,7 @@ where a “connected triple” means a single vertex with edges running to an un
 
 In effect, C measures the fraction of triples that have their third edge filled in to complete the triangle. The factor of three in the numerator accounts for the fact that each triangle contributes to three triples and ensures that C lies in the range 0 ≤ C ≤ 1. In simple terms, C is the mean probability that two vertices that are network neighbors of the same other vertex will themselves be neighbors. It can also be written in the form 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0011-16.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0011-16.png]
 
 <!-- Start of picture text -->
 C = 6× number of triangles in the network , (4)<br>number of paths of length two<br><!-- End of picture text -->
@@ -315,14 +315,14 @@ The definition of C given here has been widely used in the sociology literature,
 
 An alternative definition of the clustering coefficient, also widely used, has been given by Watts and Strogatz [416], who proposed defining a local value 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0012-05.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0012-05.png]
 
 <!-- Start of picture text -->
 Ci = number of triangles connected to vertex i . (5)<br>number of triples centered on vertex i<br><!-- End of picture text -->
 
 For vertices with degree 0 or 1, for which both numerator and denominator are zero, we put Ci = 0. Then the clustering coefficient for the whole network is the average 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0012-07.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0012-07.png]
 
 <!-- Start of picture text -->
 C = n 1 � Ci. (6)<br>i<br><!-- End of picture text -->
@@ -353,7 +353,7 @@ thus usually rather noisy (see the histograms in Refs. 74, 148 and 343 for examp
 
 An alternative way of presenting degree data is to make a plot of the cumulative distribution function 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0013-05.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0013-05.png]
 
 <!-- Start of picture text -->
 ∞<br>Pk = � pk′ , (7)<br>k ′ =k<br><!-- End of picture text -->
@@ -362,14 +362,14 @@ which is the probability that the degree is greater than or equal to k. Such a p
 
 In Fig. 6 we show cumulative distributions of degree for a number of the networks described in Sec. II. As the figure shows, the distributions are indeed all rightskewed. Many of them follow power laws in their tails: pk ∼ k<sup>−α</sup> for some constant exponent α. Note that such power-law distributions show up as power laws in the cumulative distributions also, but with exponent α − 1 rather than α: 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0013-08.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0013-08.png]
 
 <!-- Start of picture text -->
 ∞<br>Pk ∼ � k ′−α ∼ k −(α−1) . (8)<br>k ′ =k<br><!-- End of picture text -->
 
 Some of the other distributions have exponential tails: pk ∼ e<sup>−k/κ</sup> . These also give exponentials in the cumulative distribution, but with the same exponent: 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0013-10.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0013-10.png]
 
 <!-- Start of picture text -->
 ∞ ∞<br>Pk = � pk ∼ � e −k′/κ ∼ e −k/κ . (9)<br>k ′ =k k ′ =k<br><!-- End of picture text -->
@@ -386,7 +386,7 @@ Other common functional forms for the degree distribution are exponentials, such
 
 > 13 The term “scale-free” refers to any functional form f (x) that remains unchanged to within a multiplicative factor under a rescaling of the independent variable x. In effect this means power-law forms, since these are the only solutions to f (ax) = bf (x), and hence “power-law” and “scale-free” are, for our purposes, synonymous. 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0014-02.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0014-02.png]
 
 <!-- Start of picture text -->
 0 0 0<br>10 10 10<br>-2<br>10<br>10-2 10-2<br>-4<br>10<br>10-4 (a) collaborations 10-4 10-6<br>in mathematics (b) citations (c) World Wide Web<br>-8<br>1 10 100 1 10 100 1000 10 0 2 4 6<br>10 10 10 10<br>0 0 0<br>10 10 10<br>10-1 10-1 10-1<br>-2<br>10 -2<br>10 -2<br>10<br>-3<br>10 -3 (f) protein<br>(d) Internet 10 (e) power grid -3 interactions<br>10<br>-4<br>10<br>1 10 100 1000 0 10 20 1 10<br><!-- End of picture text -->
@@ -403,7 +403,7 @@ Given a particular degree distribution (and assuming all degrees to be sampled i
 
 no vertices of higher degree is �mn �p<sup>m</sup> k<sup>(1 −Pk)n−m,where</sup> Pk is the cumulative probability distribution, Eq. (7). Hence the probability hk that the highest degree on the graph is k is 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0014-09.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0014-09.png]
 
 <!-- Start of picture text -->
 n<br>hk = m�=1 �mn �p m k (1 − Pk)n−m<br>= (pk + 1 − Pk) n − (1 − Pk) n , (10)<br><!-- End of picture text -->
@@ -412,12 +412,12 @@ and the expected value of the highest degree is kmax = �k<sup>khk.</sup>
 
 For both small and large values of k, hk tends to zero, and the sum over k is dominated by the terms close to the maximum. Thus, in most cases, a good approximation to the expected value of the maximum degree is given by the modal value. Differentiating and observing that dPk/dk = pk, we find that the maximum of hk occurs when 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0014-12.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0014-12.png]
 
 <!-- Start of picture text -->
 (pk + 1 − Pk) n−1 + pk(1 − Pk) n−1 = 0, (11)<br>� ddpkk − pk �<br>or kmax is a solution of<br><!-- End of picture text -->
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0014-13.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0014-13.png]
 
 <!-- Start of picture text -->
 dpk<br>k , (12)<br>dk ≃−np2<br><!-- End of picture text -->
@@ -426,7 +426,7 @@ where we have made the (fairly safe) assumption that pk is sufficiently small fo
 
 For example, if pk ∼ k<sup>−α</sup> in its tail, then we find that 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0015-04.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0015-04.png]
 
 <!-- Start of picture text -->
 kmax ∼ n 1/(α−1) . (13)<br><!-- End of picture text -->
@@ -443,7 +443,7 @@ There are also a variety of different ways in which vertices can be removed and 
 
 Recent interest in network resilience has been sparked by the work of Albert et al. [15], who studied the effect of vertex deletion in two example networks, a 6000vertex network representing the topology of the Internet at the level of autonomous systems (see Sec. II.C), and a 326 000-page subset of the World Wide Web. Both of the Internet and the Web have been observed to have degree distributions that are approximately power-law in form [14, 74, 86, 148, 401] (Sec. III.C.1). The authors measured average vertex–vertex distances as a function 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0015-11.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0015-11.png]
 
 <!-- Start of picture text -->
 15<br>10<br>5<br>0<br>0.00 0.01 0.02<br>fraction of vertices removed<br>mean vertex−vertex distance<br><!-- End of picture text -->
@@ -474,7 +474,7 @@ A classic example of assortative mixing in social networks is mixing by race. Ta
 
 Assortative mixing can be quantified by an “assortativity coefficient,” which can be defined in a couple of different ways. Let Eij be the number of edges in a network that connect vertices of types i and j, with i, j = 1 . . . N , and let E be the matrix with elements Eij, as depicted in Table III. We define a normalized mixing matrix by 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0016-08.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0016-08.png]
 
 <!-- Start of picture text -->
 E<br>e = (14)<br>∥ E ∥ ,<br><!-- End of picture text -->
@@ -487,14 +487,11 @@ In social networks this kind of selective linking is called assortative mixing o
 
 where ∥ x ∥ means the sum of all the elements of the matrix x. The elements eij measure the fraction of edges that fall between vertices of types i and j. One can also ask about the conditional probability P (j|i) that my network neighbor is of type j given that I am of type i, which is given by P (j|i) = eij/<sup>�</sup> j<sup>eij.Thesequantitiessatisfy</sup> the normalization conditions 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0016-13.png]
-
-<!-- Start of picture text -->
-� eij = 1, � P (j|i) = 1. (15)<br>ij j<br><!-- End of picture text -->
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0016-13.png]
 
 Gupta et al. [186] have suggested that assortative mixing be quantified by the coefficient 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0016-15.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0016-15.png]
 
 <!-- Start of picture text -->
 �i P (i|i) − 1<br>Q = . (16)<br>N − 1<br><!-- End of picture text -->
@@ -505,7 +502,7 @@ which can give rise to misleading figures for Q in cases where community size is
 
 An alternative assortativity coefficient that remedies these problems is defined by [318] 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0017-04.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0017-04.png]
 
 <!-- Start of picture text -->
 r = Tr e −∥ e2 ∥ (17)<br>1 −∥ e 2 ∥ .<br><!-- End of picture text -->
@@ -532,7 +529,7 @@ In Fig. 8 we show a visualization of the friendship network of children in a US 
 
 > 15 This image does not appear in the paper cited, but it and a number of other images from the same study can be found on the Web at http://www.sociology.ohio-state.edu/jwm/. 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0018-02.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0018-02.png]
 
 FIG. 8 Friendship network of children in a US school. Friendships are determined by asking the participants, and hence are directed, since A may say that B is their friend but not vice versa. Vertices are color coded according to race, as marked, and the split from left to right in the figure is clearly primarily along lines of race. The split from top to bottom is between middle school and high school, i.e., between younger and older children. Picture courtesy of James Moody. 
 
@@ -548,7 +545,7 @@ Clustering is possible according to many different definitions of the connection
 
 > 17 For some reason such trees are conventionally depicted with their “root” at the top and their “leaves” at the bottom, which is not the natural order of things for most trees. 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0019-02.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0019-02.png]
 
 FIG. 9 An example of a dendrogram showing the hierarchical clustering of ten vertices. A horizontal cut through the dendrogram, such as that denoted by the dotted line, splits the vertices into a set of communities, five in this case. 
 
@@ -596,10 +593,7 @@ Many properties of the random graph are exactly solvable in the limit of large g
 
 Erd˝os and R´enyi in a series of papers in the 1960s [141, 142, 143]. Typically the limit of large n is taken holding the mean degree z = p(n − 1) constant, in which case the model clearly has a Poisson degree distribution, since the presence or absence of edges is independent, and hence the probability of a vertex having degree k is 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0021-03.png]
-
-<!-- Start of picture text -->
-pk = p k (1 − p) n−k ≃ zke−z , (18)<br>�nk� k!<br><!-- End of picture text -->
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0021-03.png]
 
 with the last approximate equality becoming exact in the limit of large n and fixed k. This is the reason for the name “Poisson random graph.” 
 
@@ -607,28 +601,28 @@ The expected structure of the random graph varies with the value of p. The edges
 
 We can calculate the expected size of the giant component from the following simple heuristic argument. Let u be the fraction of vertices on the graph that do not belong to the giant component, which is also the probability that a vertex chosen uniformly at random from the graph is not in the giant component. The probability of a vertex not belonging to the giant component is also equal to the probability that none of the vertex’s network neighbors belong to the giant component, which is just u<sup>k</sup> if the vertex has degree k. Averaging this expression over the probability distribution of k, Eq. (18), we then find the following self-consistency relation for u in the limit of large graph size: 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0021-07.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0021-07.png]
 
 <!-- Start of picture text -->
 ∞ ∞ (zu) k<br>u = � pku k = e −z � k! = e z(u−1) . (19)<br>k=0 k=0<br><!-- End of picture text -->
 
 The fraction S of the graph occupied by the giant component is S = 1 − u and hence 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0021-09.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0021-09.png]
 
 <!-- Start of picture text -->
 S = 1 − e −zS . (20)<br><!-- End of picture text -->
 
 By an argument only slightly more complex, which we give in the following section, we can show that the mean size ⟨s⟩ of the component to which a randomly chosen vertex belongs (for non-giant components) is 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0021-11.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0021-11.png]
 
 <!-- Start of picture text -->
 1<br>⟨s⟩ = (21)<br>1 − z + zS  .<br><!-- End of picture text -->
 
 The form of these two quantities is shown in Fig. 10. Equation (20) is transcendental and has no closed-form 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0021-13.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0021-13.png]
 
 <!-- Start of picture text -->
 10<br>1<br>8<br>6<br>0.5<br>4<br>2<br>0 0<br>0 1 2 3 4 5<br>mean degree   z<br>giant component size   S<br>mean component size  <> s<br><!-- End of picture text -->
@@ -651,7 +645,7 @@ Since the 1970s the configuration model has been studied by a number of authors 
 
 There are two important points to grasp about the configuration model. First, pk is, in the limit of large graph size, the distribution of degrees of vertices in our graph, but the degree of the vertex we reach by following a randomly chosen edge on the graph is not given by pk. Since there are k edges that arrive at a vertex of degree k, we are k times as likely to arrive at that vertex as we are at some other vertex that has degree 1. Thus the degree distribution of the vertex at the end of a randomly chosen edge is proportional to kpk. In most case, we are interested in how many edges there are leaving such a vertex other than the one we arrived along, i.e., in the so-called excess degree, which is one less than the total degree of the vertex. In the configuration model, the excess degree has a distribution qk given by 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0022-08.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0022-08.png]
 
 <!-- Start of picture text -->
 qk = (k + 1)pk+1 = (k + 1)pk+1 , (22)<br>�k kpk z<br><!-- End of picture text -->
@@ -676,14 +670,14 @@ We now proceed by defining two generating functions
 
 for the distributions pk and qk:<sup>23</sup> 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0023-03.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0023-03.png]
 
 <!-- Start of picture text -->
 ∞ ∞<br>G0(x) = � pkx k , G1(x) = � qkx k . (23)<br>k=0 k=0<br><!-- End of picture text -->
 
 Note that, using Eq. (22), we also find that G1(x) = G<sup>′</sup> 0<sup>(x)/z,whichisoccasionallyconvenient.</sup> Then the generating function H1(x) for the total number of vertices reachable by following an edge satisfies the selfconsistency condition 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0023-05.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0023-05.png]
 
 <!-- Start of picture text -->
 H1(x) = xG1(H1(x)). (24)<br><!-- End of picture text -->
@@ -692,28 +686,28 @@ This equation says that when we follow an edge, we find at least one vertex at t
 
 The total number of vertices reachable from a randomly chosen vertex, i.e., the size of the component to which such a vertex belongs, is generated by H0(x) where 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0023-08.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0023-08.png]
 
 <!-- Start of picture text -->
 H0(x) = xG0(H1(x)). (25)<br><!-- End of picture text -->
 
 The solution of Eqs. (24) and (25) gives us the entire distribution of component sizes. Mean component size below the phase transition in the region where there is no giant component is given by 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0023-10.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0023-10.png]
 
 <!-- Start of picture text -->
 G ′ 0 (1) z1 2<br>⟨s⟩ = H0 ′ (1) = 1 + , (26)<br>1 − G ′ 1 (1) = 1 + z1 − z2<br><!-- End of picture text -->
 
 where z1 = z = ⟨k⟩ = G<sup>′</sup> 0<sup>(1)istheaveragenumberof</sup> neighbors of a vertex and z2 = ⟨k<sup>2</sup> ⟩−⟨k⟩ = G<sup>′</sup> 0<sup>(1)G</sup> 1<sup>′(1)</sup> is the average number of second neighbors. We see that this diverges when z1 = z2, or equivalently when 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0023-12.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0023-12.png]
 
 <!-- Start of picture text -->
 G ′ 1 (1) = 1. (27)<br><!-- End of picture text -->
 
 This point marks the phase transition at which a giant component first appears. Substituting Eq. (23) into Eq. (27), we can also write the condition for the phase transition as 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0023-14.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0023-14.png]
 
 <!-- Start of picture text -->
 � k(k − 2)pk = 0. (28)<br>k<br><!-- End of picture text -->
@@ -726,14 +720,14 @@ rigorous derivation of this result has been given by Molloy and Reed [287].
 
 Above the transition there is a giant component which occupies a fraction S of the graph. If we define u to be the probability that a randomly chosen edge leads to a vertex that is not a part of this giant component, then, by an argument precisely analogous to the one preceding Eq. (20), this probability must satisfy the self-consistency condition u = G1(u) and S is given by the solution of 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0023-19.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0023-19.png]
 
 <!-- Start of picture text -->
 S = 1 − G0(u), u = G1(u). (29)<br><!-- End of picture text -->
 
 An equivalent result is derived in Ref. 288. Normally the equation for u cannot be solved in closed form, but once the generating functions are known a solution can be found to any desired level of accuracy by numerical iteration. And once the value of S is known, the mean size of small components above the transition can be found by subtracting off the giant component and applying the arguments that led to Eq. (26) again, giving 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0023-21.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0023-21.png]
 
 <!-- Start of picture text -->
 zu 2<br>⟨s⟩ = 1 + (30)<br>[1 − S][1 − G ′ 1 (u)] .<br><!-- End of picture text -->
@@ -744,10 +738,7 @@ The result is a behavior qualitatively similar to that of the Poisson random gra
 
 We can also find an expression for the clustering coefficient, Eq. (3), of the configuration model. A simple calculation shows that [136, 319] 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0023-25.png]
-
-<!-- Start of picture text -->
-C = 1 = z , (31)<br>nz1 � zz21 �2 n � ⟨k2⟨⟩−⟨k⟩ 2 k⟩ �2<br><!-- End of picture text -->
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0023-25.png]
 
 which is the value C = z/n for the Poisson random graph times an extra factor that depends on z and on the ratio ⟨k<sup>2</sup> ⟩/⟨k⟩<sup>2</sup> . Thus C will normally go to zero as n<sup>−1</sup> for large graphs, but for highly skewed degree distributions, like some of those in Fig. 6, the factor of ⟨k<sup>2</sup> ⟩/⟨k⟩<sup>2</sup> can be quite large, so that C is not necessarily negligible for the graph sizes seen in empirical studies of networks (see below). 
 
@@ -755,28 +746,28 @@ which is the value C = z/n for the Poisson random graph times an extra factor th
 
 As an example of the application of these results, consider the much studied case of a network with a power-law degree distribution: 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0023-29.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0023-29.png]
 
 <!-- Start of picture text -->
 0 for k = 0<br>pk = (32)<br>� k −α /ζ(α) for k ≥ 1,<br><!-- End of picture text -->
 
 for given constant α. Here ζ(α) is the Riemann ζ- function, which functions as a normalizing constant. Substituting into Eq. (23) we find that 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0024-03.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0024-03.png]
 
 <!-- Start of picture text -->
 G0(x) = Liα(x) G1(x) = Liα−1(x) (33)<br>ζ(α) , xζ(α − 1) ,<br><!-- End of picture text -->
 
 where Lin(x) is the nth polylogarithm of x. Then Eq. (27) tells us that the phase transition occurs at the point 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0024-05.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0024-05.png]
 
 <!-- Start of picture text -->
 ζ(α − 2) = 2ζ(α − 1), (34)<br><!-- End of picture text -->
 
 which gives a critical value for α of αc = 3.4788 . . . Below this value a giant component exists; above it there is no giant component. For α < αc, the value of the variable u of Eq. (29) is 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0024-07.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0024-07.png]
 
 <!-- Start of picture text -->
 u = Liα−1(u) (35)<br>uζ(α − 1) ,<br><!-- End of picture text -->
@@ -785,7 +776,7 @@ which gives u = 0 below α = 2 and hence S = 1. Thus the giant component occupie
 
 We can also calculate the clustering coefficient for the power-law case using Eq. (31). For α < 3 we have ⟨k<sup>2</sup> ⟩∼ kmax<sup>3−α, where kmaxis the maximum degree in the network.</sup> Using Eq. (13) for kmax, Eq. (31) then gives 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0024-10.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0024-10.png]
 
 <!-- Start of picture text -->
 C ∼ n −β , β = 3α − 7 (36)<br>α − 1 .<br><!-- End of picture text -->
@@ -800,33 +791,30 @@ Substantially more sophisticated extensions of random graph models are possible 
 
 Each vertex in a directed graph has both an in-degree j and an out-degree k, and the degree distribution therefore becomes, in general, a double distribution pjk over both degrees, as discussed in Sec. III.C. The generating function for such a distribution is a function of two variables 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0024-16.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0024-16.png]
 
 <!-- Start of picture text -->
 G(x, y) = � pjkx j y k . (37)<br>jk<br><!-- End of picture text -->
 
 Each vertex A also belongs to an in-component and an out-component, which are, respectively, the set of vertices from which A can be reached, and the set that can be reached from A, by following directed edges only in their forward direction. There is also the strongly connected component, which is the set of vertices which can both reach and be reached from A. In a random directed graph with a given degree distribution, the giant in, out, and strongly connected components can all be shown [323] to form at a single transition that takes place when 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0024-18.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0024-18.png]
 
 <!-- Start of picture text -->
 �(2jk − j − k)pjk = 0. (38)<br>jk<br><!-- End of picture text -->
 
 Defining generating functions for in- and out-degree separately and their excess-degree counterparts, 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0024-20.png]
-
-<!-- Start of picture text -->
-∂G<br>F0(x) = G(x, 1), F1(x) = 1 , (39a)<br>z ∂y ����y=1<br>∂G<br>G0(y) = G(1, y), G1(y) = 1 , (39b)<br>z ∂x ����x=1<br><!-- End of picture text -->
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0024-20.png]
 
 the sizes of the giant out-, in-, and strongly connected components are given by [125, 323] 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0024-22.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0024-22.png]
 
 <!-- Start of picture text -->
 Sout = 1 − F0(u), (40a)<br><!-- End of picture text -->
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0024-23.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0024-23.png]
 
 <!-- Start of picture text -->
 Sin = 1 − G0(v), (40b)<br><!-- End of picture text -->
@@ -835,14 +823,14 @@ Sin = 1 − G0(v), (40b)<br><!-- End of picture text -->
 
 > 25 This means in fact that the generating function formalism breaks down for α <<sup>7</sup> 3<sup>, invalidating some of the preceding results for the</sup> power-law graph, since a fundamental assumption of the method is that there are no short loops in the network. Aiello et al. [8] get around this problem by assuming that the degree distribution is cut off at kmax ∼ n<sup>1/α</sup> (see Sec. III.C.2), which gives C → 0 as n →∞ for all α > 2. This however is somewhat artificial; in real power-law networks there is normally no such cutoff. 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0024-26.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0024-26.png]
 
 <!-- Start of picture text -->
 Sstr = 1 −G(u, 1) −G(1, v) + G(u, v), (40c)<br><!-- End of picture text -->
 
 where 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0024-28.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0024-28.png]
 
 <!-- Start of picture text -->
 u = F1(u), v = G1(v). (41)<br><!-- End of picture text -->
@@ -857,7 +845,7 @@ Bipartite graphs have two degree distributions, one each for the two types of ve
 
 In many cases, graphs that are fundamentally bipartite are actually studied by projecting them down onto one set of vertices or the other—so called “one-mode” projections. For example, in the study of boards of directors of companies, it has become standard to look at board “interlocks.” Two boards are said to be interlocked if they share one or more common members, and the graph of board interlocks is the one-mode projection of the full board graph onto the vertices representing just the boards. Many results for these one-mode projections can also be extracted from the generating function formalism. To give one example, the projected networks do not have a vanishing clustering coefficient C in the limit of large system size, but instead can be shown to obey [323] 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0025-05.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0025-05.png]
 
 <!-- Start of picture text -->
 1<br>(42)<br>C − 1 = µ ( 1 µ ν 2 1  − (2ν µ 1 1  − )(ν 3 2 ν  − 2 + ν1  ν ) 3 2 ) ,<br><!-- End of picture text -->
@@ -870,17 +858,11 @@ More complicated types of network structure can be introduced by increasing the 
 
 The type of degree correlations discussed in Sec. III.F can also be introduced into a random graph model [314]. Extending the formalism of Sec. III.E, we can define the probability distribution ejk to be the probability that a randomly chosen edge on a graph connects vertices of excess degrees j and k. On an undirected graph, this quantity is symmetric and satisfies 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0025-10.png]
-
-<!-- Start of picture text -->
-� ejk = 1, � ejk = qk. (43)<br>jk j<br><!-- End of picture text -->
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0025-10.png]
 
 Then the equivalent of Eq. (29) is 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0025-12.png]
-
-<!-- Start of picture text -->
-∞ �k ejku k k<br>S = 1 − p0 − � pku k k−1 , uj = , (44)<br>k=1 �k ejk<br><!-- End of picture text -->
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0025-12.png]
 
 which must be solved self-consistently for the entire set {uk} of quantities, one for each possible value of the excess degree. The phase transition at which a giant component appears takes place when det(I − m) = 0, where m is the matrix with elements mjk = kejk/qj. Matrix conditions of this form appear to be the typical generalization of the criterion for the appearance of a giant component to graphs with non-trivial mixing patterns [58, 318, 400]. 
 
@@ -896,17 +878,11 @@ The main hope for progress in understanding the effects of transitivity, which a
 
 Strauss [385] considers exponential random graphs, also (in a slightly generalized form) called p<sup>∗</sup> models [22, 410], which are a class of graph ensembles of fixed vertex number n defined by analogy with the Boltzmann ensemble of statistical mechanics.<sup>26</sup> Let {ǫi} be a set of measurable properties of a single graph, such as the number of edges, the number of vertices of given degree, or the number of triangles of edges in the graph. These quantities play a role similar to energy in statistical mechanics. And let {βi} be a set of inverse-temperature or field parameters, whose values we are free to choose. We then define the exponential random graph model to be the set of all possible graphs (undirected in the simplest case) of n vertices in which each graph G appears with probability 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0026-06.png]
-
-<!-- Start of picture text -->
-P (G) = Z 1 exp �−�i βiǫi�, (45)<br><!-- End of picture text -->
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0026-06.png]
 
 where the partition function Z is 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0026-08.png]
-
-<!-- Start of picture text -->
-Z = � exp −� βiǫi . (46)<br>G � i �<br><!-- End of picture text -->
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0026-08.png]
 
 > 26 Indeed, in a development typical of this highly interdisciplinary field, exponential random graphs have recently been rediscovered, apparently quite independently, by physicists [48, 77]. 
 
@@ -914,10 +890,7 @@ For a sufficiently large set of temperature parameters {βi}, this definition ca
 
 The calculation of the ensemble average of a graph observable ǫi is then found by taking a suitable derivative of the (reduced) free energy f = − log Z: 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0026-12.png]
-
-<!-- Start of picture text -->
-−<br>⟨ǫi⟩ = �G ǫi(G)P (G) = Z 1 �G ǫi exp� �i βiǫi�<br>= ∂f . (47)<br>∂βi<br><!-- End of picture text -->
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0026-12.png]
 
 Thus, the free energy is a generating function for the expectation values of the observables, in a manner familiar from statistical field theory. If a particular observable of interest does not appear in the exponent of (45) (the “graph Hamiltonian”), then one can simply introduce it, with a corresponding temperature βi which is set to zero. 
 
@@ -925,7 +898,7 @@ While these preliminary developments appear elegant in principle, little real pr
 
 In the absence of analytic progress on the model, therefore, researchers have turned to Monte Carlo simulation, a technique to which the exponential random graph lends itself admirably. Once the values of the parameters {βi} are specified, the form (45) of P (G) makes generation of graphs correctly sampled from the ensemble straightforward using a Metropolis–Hastings type Markov chain method. One defines an ergodic move-set in the space of graphs with given n, and then repeatedly generates moves from this set, accepting them with probability 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0026-16.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0026-16.png]
 
 <!-- Start of picture text -->
 1 if P (G ′ ) > P (G)<br>p = (48)<br>� P (G ′ )/P (G) otherwise,<br><!-- End of picture text -->
@@ -950,7 +923,7 @@ The original model proposed by Watts and Strogatz is somewhat baroque. The fact 
 
 > 27 An equivalent model was proposed by Ball et al. [28] some years earlier, as a model of the spread of disease between households, but appears not to have been widely adopted. 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0028-02.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0028-02.png]
 
 <!-- Start of picture text -->
 (a) (b) (c)<br><!-- End of picture text -->
@@ -959,7 +932,7 @@ FIG. 11 (a) A one-dimensional lattice with connections between all vertex pairs 
 
 of graphs. For the purposes of mathematical treatment, the model can be simplified considerably by rewiring both ends of each chosen edge, and by allowing both double and self edges. This results in a system that genuinely interpolates between a regular lattice and a random graph. Another variant of the model that has become popular was proposed independently by Monasson [289] and by Newman and Watts [324]. In this variant, no edges are rewired. Instead “shortcuts” joining randomly chosen vertex pairs are added to the low-dimensional lattice— see Fig. 11c. The parameter p governing the density of these shortcuts is defined so as to make it as similar as possible to the parameter p in the first version of the model: p is defined as the probability per edge on the underlying lattice, of there being a shortcut anywhere in the graph. Thus the mean total number of shortcuts is Lkp and the mean degree is 2Lk(1 + p). This version 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0028-05.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0028-05.png]
 
 <!-- Start of picture text -->
 1<br>mean vertex-vertex distance<br>clustering coefficient<br>0.5<br>0<br>0.001 0.01 0.1 1<br>rewiring probability   p<br>l/lC/C   or  max<br><!-- End of picture text -->
@@ -972,14 +945,14 @@ of the model has the desirable property that no vertices ever become disconnecte
 
 The clustering coefficient for both versions of the smallworld model can be calculated relatively easily. For the original version, Barrat and Weigt [40] showed that 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0028-10.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0028-10.png]
 
 <!-- Start of picture text -->
 C = 2(2 3(k k  −  − 1) 1) (1 − p)3, (50)<br><!-- End of picture text -->
 
 while for the version without rewiring, Newman [316] showed that 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0028-12.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0028-12.png]
 
 <!-- Start of picture text -->
 3(k − 1)<br>C = (51)<br>2(2k − 1) + 4kp(p + 2) .<br><!-- End of picture text -->
@@ -988,16 +961,13 @@ B. Degree distribution
 
 The degree distribution of the small-world model does not match most real-world networks very well, although this is not surprising, since this was not a goal of the model in the first place. For the version without rewiring, each vertex has degree at least 2k, for the edges of the underlying regular lattice, plus a binomially distributed number of shortcuts. Hence the probability pj of having degree j is 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0028-15.png]
-
-<!-- Start of picture text -->
-pj = L 1 − 2kp (52)<br>�j − 2k�� 2Lkp �j−2k� L �L−j+2k<br><!-- End of picture text -->
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0028-15.png]
 
 for k ≥ 2k, and pj = 0 for j < 2k. For the rewired version of the model, the distribution has a lower cutoff at k rather than 2k, and is rather more complicated. The 
 
 full expression is [40] 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0029-03.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0029-03.png]
 
 <!-- Start of picture text -->
 min(j−k,k)<br>pj = n�=0 �nk�(1 − p) n p k−n ( ( j pk  − ) k j−  − k− n n )!  e−pk (53)<br><!-- End of picture text -->
@@ -1010,14 +980,14 @@ By far the most attention has been focused on the average geodesic path length o
 
 In the limit p → 0, the model is a “large world”— the typical path length tends to ℓ = L/4k, as discussed above. Small-world behavior, by contrast, is typically characterized by logarithmic scaling ℓ ∼ log L (see Sec. III.A), which we see for large p, where the model becomes like a random graph. In between these two limits there is presumably some sort of crossover from largeto small-world behavior. Barth´el´emy and Amaral [42] conjectured that ℓ satisfies a scaling relation of the form 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0029-08.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0029-08.png]
 
 <!-- Start of picture text -->
 ℓ = ξg(L/ξ), (54)<br><!-- End of picture text -->
 
 where ξ is a correlation length that depends on p, and g(x) an unknown but universal scaling function that depends only on system dimension and lattice geometry, but not on L, ξ or p. The variation of ξ defines the crossover from large- to small-world behavior; the known behavior of ℓ for small and large L, can be reproduced by having ξ diverge as p → 0 and 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0029-10.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0029-10.png]
 
 <!-- Start of picture text -->
 x for x ≫ 1<br>g(x) ∼ (55)<br>� log x for x ≪ 1.<br><!-- End of picture text -->
@@ -1026,7 +996,7 @@ Barth´el´emy and Amaral conjectured that ξ diverges as ξ ∼ p<sup>−τ</su
 
 Equation (54) has been shown to be correct by a renormalization group treatment of the model [324]. From this treatment one can derive a scaling form for ℓ of 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0029-13.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0029-13.png]
 
 <!-- Start of picture text -->
 ℓ = L k  f (Lkp), (56)<br><!-- End of picture text -->
@@ -1037,7 +1007,7 @@ The scaling form (56) shows that we can go from the large-world regime to the sm
 
 Making any further progress has proved difficult. We would like to be able to calculate the scaling function f (x), but this turns out not to be easy. The calculation is possible, though complicated, for a variant model in which there are no short cuts but random sites are connected to a single central “hub” vertex [115]. But for the normal small-world model no exact solution is known, although some additional exact scaling forms have been found [19, 253]. Accurate numerical measurements have been carried out for system sizes up to about L = 10<sup>7</sup> [39, 42, 109, 306, 324, 325] and quite good results can be derived using series expansions [325]. A mean-field treatment of the model has been given by Newman et al. [322], which shows that f (x) is approximately 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0029-17.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0029-17.png]
 
 <!-- Start of picture text -->
 f (x) = 1 tanh −1 x (57)<br>2√x 2 + 2x � x + 2 ,<br><!-- End of picture text -->
@@ -1074,21 +1044,21 @@ In the simplest form of cumulative advantage process the probability of attachme
 
 The probability that a new edge attaches to any of the vertices with degree k is thus 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0031-05.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0031-05.png]
 
 <!-- Start of picture text -->
 (k + 1)pk<br>= (k + 1)pk . (58)<br>�k (k + 1)pk m + 1<br><!-- End of picture text -->
 
 The mean number of new citations per vertex added is simply m, and hence the mean number of new citations to vertices with current in-degree k is (k + 1)pkm/(m + 1). The number npk of vertices with in-degree k decreases by this amount, since the vertices that get new citations become vertices of degree k + 1. However, the number of vertices of in-degree k increases because of influx from the vertices previously of degree k − 1 that have also just acquired a new citation, except for vertices of degree zero, which have an influx of exactly 1. If we denote by pk,n the value of pk when the graph has n vertices, then the net change in npk per vertex added is 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0031-07.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0031-07.png]
 
 <!-- Start of picture text -->
 m<br>(n + 1)pk,n+1 − npk,n = �kpk−1,n − (k + 1)pk,n�<br>m + 1 ,<br>(59)<br><!-- End of picture text -->
 
 for k ≥ 1, or 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0031-09.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0031-09.png]
 
 <!-- Start of picture text -->
 m<br>(n + 1)p0,n+1 − np0,n = 1 − p0,n (60)<br>m + 1 ,<br><!-- End of picture text -->
@@ -1099,21 +1069,21 @@ for k = 0. Looking for stationary solutions pk,n+1 =
 
 pk,n = pk, we then find 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0031-13.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0031-13.png]
 
 <!-- Start of picture text -->
 kpk−1 − (k + 1)pk�m/(m + 1) for k ≥ 1,<br>pk =<br>��1 − p0m/(m + 1) for k = 0.<br>(61)<br><!-- End of picture text -->
 
 Rearranging, we find p0 = (m + 1)/(2m + 1) and pk = pk−1k/(k + 2 + 1/m) or 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0031-15.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0031-15.png]
 
 <!-- Start of picture text -->
 k(k − 1) . . . 1<br>pk = (k + 2 + 1/m) . . . (3 + 1/m) p0<br>= (1 + 1/m)B(k + 1, 2 + 1/m), (62)<br><!-- End of picture text -->
 
 where B(a, b) = Γ(a)Γ(b)/Γ(a + b) is Legendre’s betafunction, which goes asymptotically as a<sup>−b</sup> for large a and fixed b, and hence 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0031-17.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0031-17.png]
 
 <!-- Start of picture text -->
 pk ∼ k −(2+1/m) . (63)<br><!-- End of picture text -->
@@ -1122,7 +1092,7 @@ In other words, in the limit of large n, the degree distribution has a power-law
 
 Note that Price’s assumption that the offset parameter k0 = 1 can be justified a posteriori because the value of the exponent does not depend on k0. (This contrasts with the behavior of the model of Barab´asi and Albert [32], which is discussed in Sec. VII.C.) The argument above is easily generalized to the case k0̸ = 1, and we find that 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0031-20.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0031-20.png]
 
 <!-- Start of picture text -->
 m + 1 B(k + k0, 2 + 1/m)<br>pk = , (64)<br>m(k0 + 1) + 1 B(k0, 2 + 1/m)<br><!-- End of picture text -->
@@ -1147,19 +1117,19 @@ actly in the limit of large graph size<sup>31</sup> using the masterequation met
 
 The probability that a new edge attaches to a vertex of degree k—the equivalent of Eq. (58)—is 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0032-08.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0032-08.png]
 
 <!-- Start of picture text -->
 kpk = kpk (65)<br>�k kpk 2m  .<br><!-- End of picture text -->
 
 The sum in the denominator is equal to the mean degree of the network, which is 2m, since there are m edges for each vertex added, and each edge, being now undirected, contributes two ends to the degrees of network vertices. Now the mean number of vertices of degree k that gain an edge when a single new vertex with m edges is added is m × kpk/2m = 2<sup>1kpk,independentofm.Thenum-</sup> ber npk of vertices with degree k thus decreases by this same amount, since the vertices that get new edges become vertices of degree k + 1. The number of vertices of degree k also increases because of influx from vertices previously of degree k − 1 that have also just acquired a new edge, except for vertices of degree m, which have an influx of exactly 1. If we denote by pk,n the value of pk when the graph has n vertices, then the net change in npk per vertex added is 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0032-10.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0032-10.png]
 
 <!-- Start of picture text -->
 (n + 1)pk,n+1 − npk,n = 1 2 (k − 1)pk−1,n − 2 1 kpk,n, (66)<br>for k > m, or<br><!-- End of picture text -->
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0032-11.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0032-11.png]
 
 <!-- Start of picture text -->
 (n + 1)pm,n+1 − npm,n = 1 − 1 2 mpm,n, (67)<br><!-- End of picture text -->
@@ -1168,14 +1138,14 @@ for k = m, and there are no vertices with k < m.
 
 Looking for stationary solutions pk,n+1 = pk,n = pk as before, the equations equivalent to Eq. (61) for the model are 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0032-14.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0032-14.png]
 
 <!-- Start of picture text -->
 2 (k − 1)pk−1 − 1 2 kpk for k > m,<br>pk = (68)<br>� 11 − 1 2 mpm for k = m.<br><!-- End of picture text -->
 
 Rearranging for pk once again, we find pm = 2/(m + 2) and pk = pk−1(k − 1)/(k + 2), or [123, 249] 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0032-16.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0032-16.png]
 
 <!-- Start of picture text -->
 (k − 1)(k − 2) . . . m 2m(m + 1)<br>pk = (k + 2)(k + 1) . . . (m + 3) pm = (k + 2)(k + 1)k  .<br>(69)<br><!-- End of picture text -->
@@ -1186,10 +1156,7 @@ In the limit of large k this gives a power law degree distribution pk ∼ k<sup>
 
 In addition to the basic solution of the model for its degree distribution, many other results are now known about the model of Barab´asi and Albert. Krapivsky and Redner [245] have conducted a thorough analytic study of the model, showing among other things that the model has two important types of correlations. First, there is a correlation between the age of vertices and their degrees, with older vertices having higher mean degree. For the case m = 1, for instance, they find that the probability distribution of the degree of a vertex i with age a, measured as the number of vertices added after vertex i, is 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0033-03.png]
-
-<!-- Start of picture text -->
-pk(a) = 1 − a 1 − 1 − a . (70)<br>� n � � n �k<br><!-- End of picture text -->
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0033-03.png]
 
 Thus for specified age a the distribution is exponential, with a characteristic degree scale that diverges as (1 − a/n)<sup>−1/2</sup> as a → n; the earliest vertices added have substantially higher expected degree than those added later, and the overall power-law degree distribution of the whole graph is a result primarily of the influence of these earliest vertices. 
 
@@ -1197,7 +1164,7 @@ This correlation between degree and age has been used by Adamic and Huberman [4]
 
 Second, Krapivsky and Redner [245] show that there are correlations between the degrees of adjacent vertices in the model, of the type discussed in Sec. III.F. Looking again at the special case m = 1, they show that the quantity ejk defined in Sec. IV.B.5, which is the number of edges that connect vertex pairs with (excess) degrees j and k, is 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0033-07.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0033-07.png]
 
 <!-- Start of picture text -->
 4j<br>ejk =<br>(k + 1)(k + 2)(j + k + 2)(j + k + 3)(j + k + 4)<br>12j<br>+<br>(k + 1)(j + k + 1)(j + k + 2)(j + k + 3)(j + k + 4) .<br>(71)<br><!-- End of picture text -->
@@ -1228,14 +1195,14 @@ Dorogovtsev et al. [123] and Krapivsky and Redner [245] have examined the model 
 
 to Eq. (68), are 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0034-09.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0034-09.png]
 
 <!-- Start of picture text -->
 (k − 1)pk−1 − kpk�m/(2m + k0) for k > m,<br>pk =<br>��1 − pmm 2 /(2m + k0) for k = m,<br>(72)<br><!-- End of picture text -->
 
 which gives pm = (2m + k0)/(m<sup>2</sup> + 2m + k0) and 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0034-11.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0034-11.png]
 
 <!-- Start of picture text -->
 (k − 1) . . . m<br>pk = (k + 2 + k0/m) . . . (m + 3 + k0/m) pm<br>= B(k, 3 + k0/m) (73)<br>B(m, 2 + k0/m) ,<br><!-- End of picture text -->
@@ -1286,21 +1253,21 @@ Initially, one might imagine that the model of Callaway et al. generated an ordi
 
 of s vertices, and writes difference equations that give the change in ps when a single vertex and m edges are added to the graph. Looking for stationary solutions, one then finds in the limit of large graph size that 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0036-07.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0036-07.png]
 
 <!-- Start of picture text -->
 j=1 pjps−j − 2msps for s > 1<br>ps = (74)<br>� 1ms − �2mps−11 for s = 1.<br><!-- End of picture text -->
 
 Being nonlinear in ps, these equations are harder to solve than those for the degree distributions in previous sections, and indeed no exact solution has been found. Nonetheless, we can see that a giant component must form by defining a generating function for the component size distribution similar to that of Eq. (25): H(x) =<sup>�∞</sup> s=0<sup>psxs.Then(74)impliesthat</sup> 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0036-09.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0036-09.png]
 
 <!-- Start of picture text -->
 dH 1<br>. (75)<br>dx = 2m � 1 −1 −HH(x(x)/x) �<br><!-- End of picture text -->
 
 If there is no giant component, then H(1) = 1 and the average component size is ⟨s⟩ = H<sup>′</sup> (1). Taking the limit x → 1 in Eq. (75), we find that ⟨s⟩ is a solution of the quadratic equation 2m⟨s⟩<sup>2</sup> −⟨s⟩ + 1 = 0, or 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0036-11.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0036-11.png]
 
 <!-- Start of picture text -->
 1 − 8m<br>⟨s⟩ = 1 −√ . (76)<br>4m<br><!-- End of picture text -->
@@ -1331,7 +1298,7 @@ A variation on the idea of vertex copying appears in the autocatalytic network m
 
 As discussed in the introduction, the ultimate goal of the study of the structure of networks is to understand and explain the workings of systems built upon those networks. We would like, for instance, to understand how the topology of the World Wide Web affects Web surfing and search engines, how the structure of social networks affects the spread of information, how the structure of a food web affects population dynamics, and so forth. Thus, the next logical step after developing models of network structure, such as those described in the previous sections of this review, is to look at the behavior of models of physical (or biological or social) processes going on on those networks. Progress on this front has been slower than progress on understanding network structure, perhaps because without a thorough understanding of structure an understanding of the effects of that structure is 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0038-02.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0038-02.png]
 
 <!-- Start of picture text -->
 site percolation bond percolation<br><!-- End of picture text -->
@@ -1350,10 +1317,7 @@ few others at most. Following the numerical studies of Broder et al. [74] and Al
 
 A number of analytic results have been derived for percolation on networks with the structure of the configuration model of Sec. IV.B.1, i.e., a random graph with a given degree sequence. Cohen et al. [93] made the following simple argument. Suppose we have a configuration model with degree distribution pk. That is, a randomly chosen vertex has degree k with probability pk in the limit of large number n of vertices. Now suppose that only a fraction q of the vertices are “occupied,” or functional, that fraction chosen uniformly at random from the entire graph. For a vertex with degree k, the number k<sup>′</sup> of occupied vertices to which it is connected is distributed binomially so that the probability of having a particular value of k<sup>′</sup> is �kk<sup>′</sup> �q<sup>k′</sup> (1 − q)<sup>k−k′</sup> , and hence the total probability that a randomly chosen vertex is connected to k<sup>′</sup> other occupied vertices is 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0038-10.png]
-
-<!-- Start of picture text -->
-∞<br>pk′ = k�=k ′ pk�kk ′ �q k′ (1 − q) k−k′ . (77)<br><!-- End of picture text -->
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0038-10.png]
 
 Since vertex failure is random and uncorrelated, the subset of all vertices that are occupied forms another another configuration model with this degree distribution. Cohen et al. then applied the criterion of Molloy and Reed, Eq. (28), to determine whether this network has a giant component. (One could also apply Eqs. (29) and (30) to determine the size of the giant and non-giant components, although this is not done in Ref. 93.) 
 
@@ -1363,40 +1327,37 @@ An alternative and more general approach to the percolation problem on the confi
 
 vertex having degree k is occupied. One defines generating functions 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0039-03.png]
-
-<!-- Start of picture text -->
-∞ �k kpkqkxk−1<br>F0(x) = � pkqkx k , F1(x) = , (78)<br>k=0 �k kpk<br><!-- End of picture text -->
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0039-03.png]
 
 and it can then be shown that the probability distribution of the size of the component of occupied vertices to which a randomly chosen vertex belongs is generated by H0(x) where 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0039-05.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0039-05.png]
 
 <!-- Start of picture text -->
 H0(x) = 1 − F0(1) + xF0(H1(x)), (79a)<br><!-- End of picture text -->
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0039-06.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0039-06.png]
 
 <!-- Start of picture text -->
 H1(x) = 1 − F1(1) + xF1(H1(x)). (79b)<br><!-- End of picture text -->
 
 (Note that F0 is not a properly normalized generating function in the sense that F0(1)̸ = 1.) From this one can derive an expression for the mean component size: 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0039-08.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0039-08.png]
 
 <!-- Start of picture text -->
 0 (1)F1(1)<br>⟨s⟩ = F0(1) + F ′ (80)<br>1 − F1 ′(1) ,<br><!-- End of picture text -->
 
 which immediately tells us that the phase transition at which a giant component forms takes place at F1<sup>′(1) = 1.</sup> The size of the giant component is given by 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0039-10.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0039-10.png]
 
 <!-- Start of picture text -->
 S = F0(1) − F0(u), u = 1 − F1(1) + F1(u). (81)<br><!-- End of picture text -->
 
 For instance, in the case studied by Cohen et al. [93] of uniform occupation probability qk = q, this gives a critical occupation probability of qc = 1/G<sup>′</sup> 1<sup>(1),where</sup> G1(x) is the generating function for the degree distribution itself, as defined in Eq. (23). Taking the example of a power-law degree distribution pk = k<sup>−α</sup> /ζ(α), Eq. (32), we find 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0039-12.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0039-12.png]
 
 <!-- Start of picture text -->
 ζ(α − 1)<br>qc = (82)<br>ζ(α − 2) − ζ(α − 1) .<br><!-- End of picture text -->
@@ -1405,7 +1366,7 @@ This is negative (and hence unphysical) for α < 3, confirming the finding that 
 
 The main advantage of the approach of Callaway et al. is that it allows us to remove vertices from the network in an order that depends on their degree. If, for instance, we set qk = θ(k − kmax), where θ(x) is the Heaviside step function, then we remove all vertices with degrees greater than kmax. This corresponds precisely to the experiment of Broder et al. [74] who looked at the behavior of the World Wide Web graph as vertices were removed in order of decreasing degree. (Similar but not identical calculations were also performed by Albert et al. [15].) In agreement with the numerical calculations (see Sec. III.D), Callaway et al. find that networks with power-law degree distributions are highly susceptible to this type of 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0039-15.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0039-15.png]
 
 <!-- Start of picture text -->
 0.03<br>0.02<br>0.01<br>0<br>2 2.5 3 3.5<br>exponent    α<br>critical fraction<br><!-- End of picture text -->
@@ -1436,7 +1397,7 @@ The simplest model of the spread of a disease over a network is the SIR model of
 
 In traditional mathematical epidemiology [23, 26, 192], one then assumes that any susceptible individual has a uniform probability β per unit time of catching the disease from any infective one and that infective individuals recover and become immune at some stochastically constant rate γ. The fractions s, i and r of individuals in the states S, I and R are then governed by the differential equations 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0040-11.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0040-11.png]
 
 <!-- Start of picture text -->
 ds di dr<br>dt = −βis, dt = βis − γi, dt = γi. (83)<br><!-- End of picture text -->
@@ -1451,7 +1412,7 @@ Models of this type are called fully mixed, and although they have taught us muc
 
 The SIR model can be generalized in a straightforward manner to an epidemic taking place on a network, although the resulting dynamical system is substantially more complicated than its fully mixed counterpart. The important observation that allows us to make progress, first made by Grassberger [179], is that the model can be mapped exactly onto bond percolation on the same network. Indeed, as pointed out by Sander et al. [360], significantly more general models can also be mapped to percolation, in which transmission probability between pairs of individuals and the times for which individuals remain infective both vary, but are chosen in iid fashion from some appropriate distributions. Let us suppose that the distribution of infection rates β, defined as the probability per unit time that an infective individual will pass the disease onto a particular susceptible network neighbor, is drawn from a distribution Pi(β). And suppose that the recovery rate γ is drawn from another distribution Pr(γ). Then the resulting model can be shown [315] to be equivalent to uniform bond percolation on the same network with edge occupation probability 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0041-04.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0041-04.png]
 
 <!-- Start of picture text -->
 T = 1 − Pi(β)Pr(γ) e −β/γ dβ dγ. (84)<br>�0∞<br><!-- End of picture text -->
@@ -1460,21 +1421,21 @@ The extraction of predictions about epidemics from the percolation model is simp
 
 The solution of bond percolation for the configuration model was given by Callaway et al. [81], who showed that, for uniform edge occupation probability T , the distribution of the sizes of clusters (i.e., disease outbreaks in epidemiological language) is generated by the function H0(x) where 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0041-07.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0041-07.png]
 
 <!-- Start of picture text -->
 H0(x) = xG0(H1(x)), (85a)<br>H1(x) = 1 − T + T xG1(H1(x)), (85b)<br><!-- End of picture text -->
 
 where G0(x) and G1(x) are defined in Eqs. (23). This gives an epidemic transition that takes place at Tc = 1/G<sup>′</sup> 1<sup>(1),ameanoutbreaksize⟨s⟩givenby</sup> 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0041-09.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0041-09.png]
 
 <!-- Start of picture text -->
 T G ′ 0 (1)<br>⟨s⟩ = H0 ′ (1) = T 1 + , (86)<br>� 1 − T G ′ 1 (1) �<br><!-- End of picture text -->
 
 and an epidemic outbreak that affects a fraction S of the network, where 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0041-11.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0041-11.png]
 
 <!-- Start of picture text -->
 S = 1 − G0(u), u = 1 − T + T G1(u). (87)<br><!-- End of picture text -->
@@ -1497,7 +1458,7 @@ Not all diseases confer immunity on their survivors. Diseases that, for instance
 
 With diseases of this kind carriers that are cured move from the infective pool not to a recovered pool, but back into the susceptible one. A model with this type of dynamics is called an SIS model, for obvious reasons. In the simplest, fully mixed, single-population case, its dynamics are described by the differential equations 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0042-07.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0042-07.png]
 
 <!-- Start of picture text -->
 ds di<br>dt = −βis + γi, dt = βis − γi, (88)<br><!-- End of picture text -->
@@ -1510,14 +1471,14 @@ The SIS model cannot be solved exactly on a network as the SIR model can, but a 
 
 The quantity βi appearing in (88) represents the average rate at which susceptible individuals become infected by their neighbors. For a vertex of degree k, Pastor-Satorras and Vespignani make the replacement βi → kλΘ(λ), where λ is the rate of infection via contact with a single infective individual and Θ(λ) is the probability that the neighbor at the other end of an edge will in fact be infective. Note that Θ is a function of λ since presumably the probability of being infective will increase as the probability of passing on the disease increases. The remaining occurrences of the variables s and i Pastor-Satorras and Vespignani replace by sk and ik, which are degree-dependent generalizations representing the fraction of vertices of degree k that are susceptible or infective. Then, noticing that ik and sk obey ik + sk = 1, we can rewrite (88) as the single differential equation 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0042-12.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0042-12.png]
 
 <!-- Start of picture text -->
 dik<br>dt = kλΘ(λ)(1 − ik) − ik, (89)<br><!-- End of picture text -->
 
 where we have, without loss of generality, set the recovery rate γ equal to 1. There is an approximation inherent in this formulation, since we have assumed that Θ(λ) is the same for all vertices, when in general it too will be dependent on vertex degree. This is in the nature of a mean-field approximation, and can be expected to give a reasonable guide to the qualitative behavior of the system, although certain properties (particularly close to the phase transition) may be quantitatively mispredicted. Looking for stationary solutions, we find 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0042-14.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0042-14.png]
 
 <!-- Start of picture text -->
 kλΘ(λ)<br>ik = (90)<br>1 + kλΘ(λ) .<br><!-- End of picture text -->
@@ -1526,14 +1487,14 @@ To calculate the value of Θ(λ), one averages the probability ik of being infec
 
 distribution kpk/z of the degrees of such vertices (see Sec. IV.B.1), where z =<sup>�</sup> k<sup>kpkis,asusual,themean</sup> degree. Thus 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0043-03.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0043-03.png]
 
 <!-- Start of picture text -->
 Θ(λ) = z 1 � kpkik. (91)<br>k<br><!-- End of picture text -->
 
 Eliminating ik from Eqs. (89) and (91) we then obtain an implicit expression for Θ(λ): 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0043-05.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0043-05.png]
 
 <!-- Start of picture text -->
 λ k 2 pk<br>z �k 1 + kλΘ(λ) = 1. (92)<br><!-- End of picture text -->
@@ -1550,7 +1511,7 @@ Another example of a process taking place on a network that has important practi
 
 One of the triumphs of recent work on networks has been the development of effective algorithms for mining network crawl data for information of interest, particularly in the context of the World Wide Web. The important trick here turns out to be to use the information contained in the edges of the network as well as in the vertices. Since the edges, or hyperlinks, in the World Wide Web are created by people in order to highlight connections between the contents of pairs of pages, their structure contains information about page content and relevance which can help us to improve search performance. The good search engines therefore make a local catalog not only of the contents of web pages, but also of which ones link to which others. Then when a query is made of the database, usually in the form of a textual string of interest, the typical strategy would be to select a subset of pages from the database by searching for that string, and then to rank the results using the edge information. The classic algorithm, due to Brin and Page [72, 328], is essentially identical in its simplest form to the eigenvector centrality long used in social network analysis [66, 67, 363, 409]. Each vertex i is assigned a weight xi > 0, which is defined to be proportional to the sum of the weights of all vertices that point to i: xi = λ<sup>−1 �</sup> j<sup>Aijxjforsomeλ > 0,orinmatrixform</sup> 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0043-12.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0043-12.png]
 
 <!-- Start of picture text -->
 Ax = λx, (93)<br><!-- End of picture text -->
@@ -1561,7 +1522,7 @@ eigenvector with all weights non-negative, which is the unique eigenvector corre
 
 This algorithm, which is implemented (along with many additional tricks) in the widely used search engine Google, appears to be highly effective. In essence the algorithm makes the assumption that a page is important if it is pointed to by other important pages. A more sophisticated version of the same idea has been put forward by Kleinberg [236, 237], who notes that, since the Web is a directed network, one can ask not only about which vertices point to a vertex of interest, but also about which vertices are pointed to by that vertex. This then leads to two different weights xi and yi for each vertex. Kleinberg refers to a vertex that is pointed to by highly ranked vertices as an authority—it is likely to contain relevant information. Such a vertex gets a weight xi that is large. A vertex that points to highly ranked vertices is referred to as a hub; while it may not contain directly relevant information, it can tell you where to find such information. It gets a weight yi that is large. (Certainly it is possible for a vertex to have both weights large; there is no reason why the same page cannot be both a hub and an authority.) The appropriate generalization of Eq. (93) for the two weights is then 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0044-04.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0044-04.png]
 
 <!-- Start of picture text -->
 Ay = λx, A T x = µy, (94)<br><!-- End of picture text -->
@@ -1598,14 +1559,14 @@ The work of Adamic et al. [5, 6] discussed in the preceding section considers ho
 
 Kleinberg suggested a simple model that illustrates this behavior. His model is a variant of the small-world model of Watts and Strogatz [412, 416] (Sec. VI) in which shortcuts are added between pairs of sites on a regular lattice (a square lattice in Kleinberg’s studies). Rather than adding these shortcuts uniformly at random as Watts and Strogatz proposed, Kleinberg adds them in a biased fashion, with shortcuts more likely to fall between lattice sites that are close together in the Euclidean space defined by the lattice. The probability of a shortcut falling between two sites goes as r<sup>−α</sup> , where r is the distance between the sites and α is a constant. Kleinberg proves a lower bound on the mean time t (i.e., number of steps) taken by the greedy algorithm to find a randomly chosen target on such a network. His bound is t ≥ cn<sup>β</sup> where c is independent of n and 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0045-10.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0045-10.png]
 
 <!-- Start of picture text -->
 (2 − α)/3 for 0 ≤ α < 2<br>β = (95)<br>� (α − 2)/(α − 1) for α > 2.<br><!-- End of picture text -->
 
 Thus the best performance of the algorithm is when α is close to 2, and precisely at α = 2 the greedy algorithm should be capable of finding the target in O(log n) steps. Kleinberg also gave computer simulation results confirming this result. More generally, for networks built on an underlying lattice in d dimensions, the optimal performance of the greedy algorithm occurs at α = d [238, 239]. (See also Ref. 193 for some rigorous results on the performance of greedy algorithms on Watts–Strogatz type networks.) 
 
-[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/The_Structure_and_Function_of_Complex_Networks.pdf-0046-02.png]
+[Gambar: paper/images/The_Structure_and_Function_of_Complex_Networks/hal-0046-02.png]
 
 <!-- Start of picture text -->
 groups of individuals<br><!-- End of picture text -->

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 410" width="780" height="410" role="img" aria-label="Satu jaringan interaksi dipakai untuk menjawab rumusan masalah 1 dan 3, sedangkan rumusan masalah 2 dijawab setelah label framing dan sentimen digabung dengan hasil deteksi komunitas" font-family="Times New Roman, Liberation Serif, serif" font-size="13" fill="#1F2328">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1F2328"/></marker></defs>
+  <rect width="780" height="410" fill="#FFFFFF"/>
+  <!-- grid: kolom A=140 (RM3), B=390 (RM1), C=640 (RM2); baris y=40,110,185,265,345; kotak 200x40 -->
+  <g stroke="#3D4652" stroke-width="1.1" fill="#FFFFFF">
+    <rect x="290" y="20" width="200" height="40" rx="20"/>
+    <rect x="290" y="90" width="200" height="40" rx="4"/>
+    <rect x="165" y="165" width="200" height="40" rx="4"/>
+    <rect x="540" y="165" width="200" height="40" rx="4"/>
+    <rect x="40" y="245" width="200" height="40" rx="4"/>
+    <rect x="290" y="245" width="200" height="40" rx="4"/>
+    <rect x="540" y="245" width="200" height="40" rx="4"/>
+    <rect x="40" y="325" width="200" height="40" rx="4"/>
+    <rect x="290" y="325" width="200" height="40" rx="4"/>
+    <rect x="540" y="325" width="200" height="40" rx="4" fill="#E8EEF8" stroke="#2F5DA8" stroke-width="1.8"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="390" y="40" dy="0.35em">Kumpulkan tweet dari X</text>
+    <text x="390" y="110" dy="0.35em">Saring topik, anonimkan akun</text>
+    <text x="265" y="185" dy="0.35em">Bentuk jaringan interaksi</text>
+    <text x="640" y="185" dy="0.35em">Labeli framing dan sentimen</text>
+    <text x="140" y="265" dy="0.35em">Hitung ukuran global</text>
+    <text x="390" y="265" dy="0.35em">Deteksi komunitas (Leiden)</text>
+    <text x="640" y="265" dy="0.35em">Validasi dengan label manusia</text>
+    <text x="140" y="345" dy="0.35em">Ukur pengaruh akun</text>
+    <text x="390" y="345" dy="0.35em">Cari akun penghubung</text>
+    <text x="640" y="345" dy="0.35em" font-weight="700">Bandingkan antarkomunitas</text>
+  </g>
+  <g text-anchor="middle" font-style="italic" font-size="12" fill="#4B5058">
+    <text x="140" y="390">Rumusan masalah 3</text>
+    <text x="390" y="390">Rumusan masalah 1</text>
+    <text x="640" y="390">Rumusan masalah 2</text>
+  </g>
+  <g stroke="#1F2328" stroke-width="1.2" fill="none" marker-end="url(#a)">
+    <path d="M390,60 V88"/>
+    <path d="M390,130 V148 H265 V163"/>
+    <path d="M390,148 H640 V163"/>
+    <path d="M265,205 V225 H140 V243"/>
+    <path d="M265,225 H390 V243"/>
+    <path d="M640,205 V243"/>
+    <path d="M140,285 V323"/>
+    <path d="M390,285 V323"/>
+    <path d="M640,285 V323"/>
+    <path d="M490,265 H515 V345 H538"/>
+  </g>
+  <text x="522" y="305" font-size="11" font-style="italic" fill="#4B5058">label komunitas</text>
+</svg>

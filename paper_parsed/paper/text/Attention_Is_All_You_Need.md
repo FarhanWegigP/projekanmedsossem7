@@ -1,5 +1,5 @@
 ---
-sumber: paper/Attention Is All You Need.pdf
+sumber: paper\Attention Is All You Need.pdf
 doi: -
 ---
 
@@ -56,7 +56,7 @@ The Transformer follows this overall architecture using stacked self-attention a
 
 **Encoder:** The encoder is composed of a stack of _N_ = 6 identical layers. Each layer has two sub-layers. The first is a multi-head self-attention mechanism, and the second is a simple, position- 
 
-[Gambar: paper/images/Attention_Is_All_You_Need/Attention_Is_All_You_Need.pdf-0003-00.png]
+[Gambar: paper/images/Attention_Is_All_You_Need/hal-0003-00.png]
 
 Figure 1: The Transformer - model architecture. 
 
@@ -74,11 +74,11 @@ We call our particular attention "Scaled Dot-Product Attention" (Figure 2). The 
 
 ### Scaled Dot-Product Attention 
 
-[Gambar: paper/images/Attention_Is_All_You_Need/Attention_Is_All_You_Need.pdf-0004-01.png]
+[Gambar: paper/images/Attention_Is_All_You_Need/hal-0004-01.png]
 
 Multi-Head Attention 
 
-[Gambar: paper/images/Attention_Is_All_You_Need/Attention_Is_All_You_Need.pdf-0004-03.png]
+[Gambar: paper/images/Attention_Is_All_You_Need/hal-0004-03.png]
 
 Figure 2: (left) Scaled Dot-Product Attention. (right) Multi-Head Attention consists of several attention layers running in parallel. 
 
@@ -86,7 +86,7 @@ query with all keys, divide each by<sup>_~~√~~_</sup> _dk_ , and apply a softm
 
 In practice, we compute the attention function on a set of queries simultaneously, packed together into a matrix _Q_ . The keys and values are also packed together into matrices _K_ and _V_ . We compute the matrix of outputs as: 
 
-[Gambar: paper/images/Attention_Is_All_You_Need/Attention_Is_All_You_Need.pdf-0004-07.png]
+[Gambar: paper/images/Attention_Is_All_You_Need/hal-0004-07.png]
 
 <!-- Start of picture text -->
 Attention( Q, K, V  ) = softmax( QK T ) V (1)<br>√ dk<br><!-- End of picture text -->
@@ -123,7 +123,7 @@ The Transformer uses multi-head attention in three different ways:
 
 In addition to attention sub-layers, each of the layers in our encoder and decoder contains a fully connected feed-forward network, which is applied to each position separately and identically. This consists of two linear transformations with a ReLU activation in between. 
 
-[Gambar: paper/images/Attention_Is_All_You_Need/Attention_Is_All_You_Need.pdf-0005-10.png]
+[Gambar: paper/images/Attention_Is_All_You_Need/hal-0005-10.png]
 
 <!-- Start of picture text -->
 FFN( x ) = max(0 , xW 1 +  b 1) W 2 +  b 2 (2)<br><!-- End of picture text -->
@@ -151,7 +151,7 @@ bottoms of the encoder and decoder stacks. The positional encodings have the sam
 
 In this work, we use sine and cosine functions of different frequencies: 
 
-[Gambar: paper/images/Attention_Is_All_You_Need/Attention_Is_All_You_Need.pdf-0006-04.png]
+[Gambar: paper/images/Attention_Is_All_You_Need/hal-0006-04.png]
 
 <!-- Start of picture text -->
 PE ( pos, 2 i ) =  sin ( pos/ 10000 2 i/d model )<br>PE ( pos, 2 i +1) =  cos ( pos/ 10000 2 i/d model )<br><!-- End of picture text -->
@@ -192,7 +192,7 @@ We trained our models on one machine with 8 NVIDIA P100 GPUs. For our base model
 
 We used the Adam optimizer [17] with _β_ 1 = 0 _._ 9, _β_ 2 = 0 _._ 98 and _ϵ_ = 10<sup>_−_9</sup> . We varied the learning rate over the course of training, according to the formula: 
 
-[Gambar: paper/images/Attention_Is_All_You_Need/Attention_Is_All_You_Need.pdf-0007-11.png]
+[Gambar: paper/images/Attention_Is_All_You_Need/hal-0007-11.png]
 
 <!-- Start of picture text -->
 lrate  =  d − model 0 . 5 ·  min( step _ num− 0 . 5 , step _ num · warmup _ steps− 1 . 5) (3)<br><!-- End of picture text -->

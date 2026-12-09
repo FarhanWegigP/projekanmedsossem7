@@ -1,5 +1,5 @@
 ---
-sumber: paper/A Survey of Computational Framing Analysis Approaches.pdf
+sumber: paper\A Survey of Computational Framing Analysis Approaches.pdf
 doi: -
 ---
 
@@ -35,7 +35,7 @@ The primary contributions of this article are: a) it provides a comprehensive un
 
 This section provides a conceptual understanding of framing. A classic example of framing concerns a debate over whether to permit _Ku Klux Klan_ to hold a public rally. One news story with the headline “Ku Klux Klan Tests OSU’s Commitment to Free Speech” reported the rally as a free speech issue, while another one with the headline “Possible Ku Klux Klan Rally Raises Safety Concerns” reported it as a disruption of public order. As reflected in the headlines, the two stories used different frames. People who read the free speech news story expressed higher tolerance toward KKK’s 
 
-[Gambar: paper/images/A_Survey_of_Computational_Framing_Analysis_Approaches/A_Survey_of_Computational_Framing_Analysis_Approaches.pdf-0002-00.png]
+[Gambar: paper/images/A_Survey_of_Computational_Framing_Analysis_Approaches/hal-0002-00.png]
 
 Figure 1: Framing devices deployed in the headlines of two news reports published by _The New York Times_ and _The Guardian_ on the 2022 Buffalo mass shooting. 
 
@@ -57,7 +57,7 @@ To describe a frame’s aspect highlighting some selected facets of an issue or 
 
 meaningful, or memorable to audiences" (Entman, 1993, p. 53). While conceptualizing a frame, we accumulated framing devices (see Table 1). To make the list concise and convenient, we combined similar devices and put them into four groups: a) content, b) action, c) context, and d) communicator. The devices or tools can be used to provide either higher or lower salience to selected aspects of reality. In some cases, multiple devices can be applied together as a new device. For example, jargon, metaphors, and contrast can together be used to develop a "story" (Fairhurst and Sarr, 1996). 
 
-[Gambar: paper/images/A_Survey_of_Computational_Framing_Analysis_Approaches/A_Survey_of_Computational_Framing_Analysis_Approaches.pdf-0003-01.png]
+[Gambar: paper/images/A_Survey_of_Computational_Framing_Analysis_Approaches/hal-0003-01.png]
 
 Figure 2: Summary of the Paper Selection Method 
 
@@ -231,4 +231,81 @@ A crucial part of framing analysis is to capture "how" a text is presented. Entm
 
 **Limitations** . Selecting articles for this survey was a challenging task as the words “frame” and "framing" are used in studies of other disciplines (e.g., engineering). This prompted us to exploit multiple ways (e.g., Google Scholar and Scopus) to collect relevant articles as comprehensively as possible. Articles not matching the keyword searches might have been left out. So, the list might have some articles missing due to the search constraints. We excluded non-English articles. 
 
-Regarding analysis, we mainly focused on methodological design and quality in terms of capturing and examining frames and framing devices. We did not focus and report on the accuracy of the models’ performance. For example, we emphasized the quality of the training dataset (e.g., MFC) to explore frames, instead of the models’ accuracies. As this survey article is conducted from a qualitative perspective, our results are constrained by quantitative insights (e.g., the frequency or percentage of applying particular methods in prior studies).
+Regarding analysis, we mainly focused on methodological design and quality in terms of capturing and examining frames and framing devices. We did not focus and report on the accuracy of the models’ performance. For example, we emphasized the quality of the training dataset (e.g., MFC) to explore frames, instead of the models’ accuracies. As this survey article is conducted from a qualitative perspective, our results are constrained by quantitative insights (e.g., the frequency or percentage of applying particular methods in prior studies). 
+
+## **A Appendix** 
+
+|**Devices**|**Sources**|**Devices**|**Sources**|
+|---|---|---|---|
+|**Co**|**ntent(Texts)**|**C**|**ontent(Visual)**|
+||||Fairhurst and Sarr(1996);|
+|1. Words|Entman(1993)|25. Metaphors|Gamson and Modigliani(1989);<br>Tankard Jr(2001)|
+|2. Stock phrases|Entman(1993)|26. Visual images<br>(e.g., picture, icon)|Tankard Jr(2001);<br>Gamson and Modigliani(1989)|
+|3. Stereotyped image|Entman(1993)|27. Chart &graph|Tankard Jr (2001)|
+|4. Sources of info|Entman(1993)|||
+|5. Sentences|Entman(1993)||**Action**|
+|6. Metaphors|Fairhurst and Sarr(1996);<br>Gamson and Modigliani(1989)<br>|28. Placement<br>(e.g., front page)|Entman(1993);<br>Swenson(1990)|
+|7. Jargon/catchphrase|Fairhurst and Sarr(1996);<br>Gamson and Modigliani(1989),|29. Repetition<br>30. Associating|Entman(1993)|
+|8. Contrast|Fairhurst and Sarr(1996)|with culturally<br>familiar symbols|Entman(1993)|
+|9. Spin|Fairhurst and Sarr(1996)|31. Include|Entman(1993)|
+|10. Stories|Fairhurst and Sarr(1996)|32. Omit or hide|Entman(1993)|
+|11. Headlines|Tankard Jr(2001)|33. Show root|Gamson and Modigliani(1989)|
+|& subheadlines).||causes||
+|12. Subheads|Tankard Jr(2001)|34. Show effects<br>35. Make appeals|Gamson and Modigliani(1989)|
+|13. Photo captions|Tankard Jr(2001)|to principles<br>(moral claims)|Gamson and Modigliani(1989)|
+|14. Leads|Tankard Jr(2001)|||
+|15. Selection of<br>sources|Tankard Jr(2001)||**Context**|
+|16. Selection of quote|Tankard Jr(2001)|36. Contextual<br>information|Baden and D’Angelo(2018)|
+|17. Blown up quotes|Tankard Jr(2001)|37. Culture|Entman (1993)|
+|18. Series’ logos|Tankard Jr(2001)|||
+|19. Statistics|Tankard Jr(2001)|**C**|**ommunicator**|
+|20. Concluding<br>statements|Tankard Jr(2001)|38. Thought|Fairhurst and Sarr(1996)|
+|21. Exemplars|Gamson and Modigliani(1989)|39. Forethought|Fairhurst and Sarr(1996)|
+|22. Depictions|Gamson and Modigliani(1989)|40. Beingbias|Fairhurst and Sarr (1996)|
+|23. Emotion|Aarøe(2011)|||
+|24. Hashtag|Borah (2008)|||
+
+Table 1: Framing Devices Used to Construct Frame(s) 
+
+|**Citation**|**Type**|**Domain**|**Method/ Annotated**<br>**corpora used**|**Resource**|
+|---|---|---|---|---|
+|1. Boydstun et al.(2013)|Corpus, method|Tobacco, immigrant,<br>same sex-marriage|Regression, Policy frames<br>codebook (PFC)|N/A|
+|2. DiMaggio et al.(2013)|Application|<br>Artists & arts|Topic Modeling|N/A|
+|3. Boydstun et al.(2014)|[1]|[1]|[1]<br>|N/A|
+|4. Card et al.(2015)|Method|[1]|Media frames<br>corpus (MFC)|GitHub|
+|5. Nguyen(2015)|Method|Congressional<br>debates, reviews|Hierarchical<br>topic modeling|GitHub|
+|6. Nguyen et al.(2015)|Method|<br>Congress speech|<br>[5]|[5]|
+|<br>7. Burscher et al.(2016)|Application|<br>Nuclear power|Cluster analysis<br>|N/A|
+|8. Ji and Smith(2017)|Application|Immigration|Neural network,<br>semantic Relations|GitHub|
+|9. Johnson et al.(2017)|Application|Abortion, affordable care act|[8]|GitHub|
+|10. Naderi and Hirst(2017)|Application|Immigration, smoking<br>|[8]|N/A|
+|11. Field et al.(2018)|Application|U.S. coverage in<br>Russian newspaper|[4]|N/A|
+|12. Sturdza et al.(2018)|Method|N/A|Operationalization of<br>semantic relations|N/A|
+|13. Khanehzar et al.(2019)|Application|Immigration, same-sex marriage|[8]<br>|N/A|
+|14. Liu et al.(2019)|Method,<br>annotated corpus|Gun violence|Gun violence frame<br>corpus (GVFC),<br>Neural network|GitHub|
+|15. Walter and Ophir(2019)|Method|Senate coverage, epidemics|Topic modeling,<br>Network analysis|GitHub|
+|16. Akyürek et al.(2020)|Application &<br>extension|[14]|[14]|GitHub1,GitHub2|
+|17. Cabot et al.(2020)|Application|Immigration, smoking|[8]|GitHub|
+|18. Kwak et al.(2020)|Application|Fake news|[4]<br>Frequency and|GitHub|
+|19. Sanderink(2020)|Application|Renewable energy|<br>co-occurance<br>|Programs|
+||||model||
+|20. Yang and Kang(2020)|Application|Telecom|[19]|N/A|
+|21. Bednarek and Carr(2021)|Method<br>Application &|Lifestyle|[19]|WordsSmith|
+|22 Bhatia et al.(2021)|<br>extension of<br>open-source tool|Gun violence|[14]<br>|[14]|
+|23. Gilardi et al.(2021)|Application|Govt policy|Structured<br>topic modeling|Appendix|
+|24. Jing and Ahn(2021)|Application|Political polarization|<br>FrameAxis|N/A|
+|25. Kwak et al.(2021)|Method|Reviews|[24]|N/A|
+|26. Li et al.(2021)|Application|#MeToo movement|[2]|N/A|
+|27. Mendelsohn et al.(2021)|Application|Immigration|[8]|GitHub|
+|28. Nicholls and Culpepper(2021)|Comparative|Banking|N/A|N/A|
+|<br>29. Ophir et al.(2021)|Application|COVID-19|[15]|N/A|
+|<br>30. Supran and Oreskes(2021)|Application|gun violence, oil and gas|[2]|N/A|
+|31. Tourni et al.(2021)|Application &<br>extension|Gun violence|[14]|[14]|
+|32. Walter and Ophir(2021)|Application|[15]|[15]|[15]|
+|33. Ylä-Anttila et al.(2021)|Application|Climate change|[2]|N/A|
+|<br>34. Ziems and Yang(2021)|Method|<br>Police violence|Semantic relations|GitHub|
+|<br>35. Guo et al.(2022)|[22]|Gun violence|[14]|[14]|
+|36. Yu(2022)|Method|Refugee crisis|[34]|GitHub|
+|37. Kangand Yang (2022)|Application|Racism,Xenophobia|[19]|[19]|
+
+Table 2: Summary of the Methods and Resources

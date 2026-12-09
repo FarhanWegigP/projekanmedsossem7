@@ -1,5 +1,5 @@
 ---
-sumber: paper/A faster algorithm for betweenness centrality.pdf
+sumber: paper\A faster algorithm for betweenness centrality.pdf
 doi: -
 ---
 
@@ -45,7 +45,7 @@ Define a path from s ∈ V to t ∈ V as an alternating sequence of vertices and
 
 Several measures capture variations on the notion of a vertex’s importance in a graph. Let σst = σts denote the number of shortest paths from s ∈ V to t ∈ V , where σss = 1 by convention. Let σst(v) denote the number of shortest paths from s to t that some v ∈ V lies on. The following are standard measures of centrality: 
 
-[Gambar: paper/images/A_faster_algorithm_for_betweenness_centrality/A_faster_algorithm_for_betweenness_centrality.pdf-0003-04.png]
+[Gambar: paper/images/A_faster_algorithm_for_betweenness_centrality/hal-0003-04.png]
 
 <!-- Start of picture text -->
 1<br>CC(v) = closeness centrality (Sabidussi, 1966)<br>�t∈V dG(v, t)<br>1<br>CG(v) = graph centrality (Hage and Harary, 1995)<br>maxt∈V dG(v, t)<br>CS(v) = � σst(v) stress centrality (Shimbel, 1953)<br>s≠ v̸=t∈V<br>σst(v) betweenness centrality<br>CB(v) = �<br>σst (Freeman, 1977; Anthonisse, 1971)<br>s≠ v̸=t∈V<br><!-- End of picture text -->
@@ -60,14 +60,14 @@ Lemma 1 (Bellman criterion) A vertex v ∈ V lies on a shortest path between ver
 
 Given pairwise distances and shortest paths counts, the pair-dependency<sup>1</sup> δst(v) =<sup>σst</sup> σst<sup><u>(v)</u></sup> of a pair s, t ∈ V on an intermediary v ∈ V , i.e. the ratio of shortest paths between s and t that v lies on, is given by 
 
-[Gambar: paper/images/A_faster_algorithm_for_betweenness_centrality/A_faster_algorithm_for_betweenness_centrality.pdf-0004-04.png]
+[Gambar: paper/images/A_faster_algorithm_for_betweenness_centrality/hal-0004-04.png]
 
 <!-- Start of picture text -->
 if dG(s, t) < dG(s, v) + dG(v, t)<br>σst(v) = .<br>� 0σsv · σvt otherwise<br><!-- End of picture text -->
 
 To obtain the betweenness centrality index of a vertex v, we simply have to sum the pair-dependencies of all pairs on that vertex, 
 
-[Gambar: paper/images/A_faster_algorithm_for_betweenness_centrality/A_faster_algorithm_for_betweenness_centrality.pdf-0004-06.png]
+[Gambar: paper/images/A_faster_algorithm_for_betweenness_centrality/hal-0004-06.png]
 
 <!-- Start of picture text -->
 CB(v) = � δst(v).<br>s≠ v̸=t∈V<br><!-- End of picture text -->
@@ -102,7 +102,7 @@ Ps(v) = {u ∈ V : {u, v} ∈ E, dG(s, v) = dG(s, u) + ω(u, v)} .
 
 Lemma 3 (Combinatorial shortest-path counting) For s̸ = v ∈ V 
 
-[Gambar: paper/images/A_faster_algorithm_for_betweenness_centrality/A_faster_algorithm_for_betweenness_centrality.pdf-0006-01.png]
+[Gambar: paper/images/A_faster_algorithm_for_betweenness_centrality/hal-0006-01.png]
 
 <!-- Start of picture text -->
 σsv = σsu.<br>�<br>u∈Ps(v)<br><!-- End of picture text -->
@@ -121,14 +121,14 @@ Corollary 4 implies that running time is dominated by the Θ(n<sup>3</sup> ) tim
 
 To eliminate the need for explicit summation of all pair-dependencies, we introduce first the notion of the dependency of a vertex s ∈ V on a single vertex v ∈ V , defined as 
 
-[Gambar: paper/images/A_faster_algorithm_for_betweenness_centrality/A_faster_algorithm_for_betweenness_centrality.pdf-0006-09.png]
+[Gambar: paper/images/A_faster_algorithm_for_betweenness_centrality/hal-0006-09.png]
 
 <!-- Start of picture text -->
 δs•(v) = � δst(v).<br>t∈V<br><!-- End of picture text -->
 
 The crucial observation is that these partial sums obey a recursive relation. In the following special case, this relation is particularly easy to recognize. 
 
-[Gambar: paper/images/A_faster_algorithm_for_betweenness_centrality/A_faster_algorithm_for_betweenness_centrality.pdf-0007-00.png]
+[Gambar: paper/images/A_faster_algorithm_for_betweenness_centrality/hal-0007-00.png]
 
 <!-- Start of picture text -->
 δs•(w3)<br>w3<br>δs•(w2)<br>s v w2<br>w1<br>δs•(w1)<br><!-- End of picture text -->
@@ -137,7 +137,7 @@ Figure 1: With the assumption of Lemma 5, a vertex lies on all shortest paths to
 
 Lemma 5 If there is exactly one shortest path from s ∈ V to each t ∈ V , the dependency of s on any v ∈ V obeys 
 
-[Gambar: paper/images/A_faster_algorithm_for_betweenness_centrality/A_faster_algorithm_for_betweenness_centrality.pdf-0007-03.png]
+[Gambar: paper/images/A_faster_algorithm_for_betweenness_centrality/hal-0007-03.png]
 
 <!-- Start of picture text -->
 δs•(v) = � (1 + δs•(w)) .<br>w : v∈Ps(w)<br>implies that the vertices and edges of all shortest<br>tree. Therefore, v lies on either all or none of the paths<br>∈ V , , i.e. δst(v)st(v)(v)v)) equals either 1 or 0. Moreover, v lies<br>to those vertices for which it is a predecessor, and on<br>these lie on (see also Figure 1). □<br><!-- End of picture text -->
@@ -148,7 +148,7 @@ In the general case, a very similar relation holds.
 
 Theorem 6 The dependency of s ∈ V on any v ∈ V obeys 
 
-[Gambar: paper/images/A_faster_algorithm_for_betweenness_centrality/A_faster_algorithm_for_betweenness_centrality.pdf-0007-07.png]
+[Gambar: paper/images/A_faster_algorithm_for_betweenness_centrality/hal-0007-07.png]
 
 <!-- Start of picture text -->
 σsv<br>δs•(v) = � · (1 + δs•(w)) .<br>σsw<br>w : v∈Ps(w)<br><!-- End of picture text -->
@@ -157,7 +157,7 @@ Proof Recall that δst(v) > 0 only for those t ∈ V \{s} for which v lies on at
 
 We extend pair-dependency to include an edge e ∈ E by defining δst(v, e) = σst(v,e) σst where σst(v, e) is the number of shortest paths from s to t that con- 
 
-[Gambar: paper/images/A_faster_algorithm_for_betweenness_centrality/A_faster_algorithm_for_betweenness_centrality.pdf-0008-00.png]
+[Gambar: paper/images/A_faster_algorithm_for_betweenness_centrality/hal-0008-00.png]
 
 <!-- Start of picture text -->
 w3 δs•(w3)<br>δs•(w2)<br>w2<br>s v<br>w1<br>δs•(w1)<br><!-- End of picture text -->
@@ -166,26 +166,20 @@ Figure 2: In the general case of Theorem 6, fractions of the dependencies on suc
 
 tain both v and e. Then, 
 
-[Gambar: paper/images/A_faster_algorithm_for_betweenness_centrality/A_faster_algorithm_for_betweenness_centrality.pdf-0008-03.png]
-
-<!-- Start of picture text -->
-δs•(v) = � δst(v) = � � δst(v, {v, w}) = � � δst(v, {v, w}).<br>t∈V t∈V w : v∈Ps(w) w : v∈Ps(w) t∈V<br><!-- End of picture text -->
+[Gambar: paper/images/A_faster_algorithm_for_betweenness_centrality/hal-0008-03.png]
 
 Let w be any vertex with v ∈ Ps(w). Of the σsw shortest paths from s to w, σsv many first go from s to v and then use {v, w}. Consequently, σ<sup><u>σ</u></sup> sw<sup><u>sv</u>·σst(w)</sup> shortest paths from s to some t̸ = w contain v and {v, w}. It follows that the pair-dependency of s and t on v and {v, w} is 
 
-[Gambar: paper/images/A_faster_algorithm_for_betweenness_centrality/A_faster_algorithm_for_betweenness_centrality.pdf-0008-05.png]
+[Gambar: paper/images/A_faster_algorithm_for_betweenness_centrality/hal-0008-05.png]
 
 <!-- Start of picture text -->
 σsv if t = w<br>δst(v, {v, w}) = � σσσswswsv · σst σst (w) if t̸ = w<br><!-- End of picture text -->
 
 Inserting this into the above yields 
 
-[Gambar: paper/images/A_faster_algorithm_for_betweenness_centrality/A_faster_algorithm_for_betweenness_centrality.pdf-0008-07.png]
+[Gambar: paper/images/A_faster_algorithm_for_betweenness_centrality/hal-0008-07.png]
 
-<!-- Start of picture text -->
-σsv<br>� � δst(v, {v, w}) = �  + � · σst(w) <br>σsw σsw σst<br>w : v∈Ps(w) t∈V w : v∈Ps(w)  σsv t∈V \{w} <br>σsv<br>=<br>� · (1 + δs•(w)) .<br>σsw<br>w : v∈Ps(w)<br><!-- End of picture text -->
-
-[Gambar: paper/images/A_faster_algorithm_for_betweenness_centrality/A_faster_algorithm_for_betweenness_centrality.pdf-0008-08.png]
+[Gambar: paper/images/A_faster_algorithm_for_betweenness_centrality/hal-0008-08.png]
 
 <!-- Start of picture text -->
 □<br><!-- End of picture text -->
@@ -200,7 +194,7 @@ Theorem 8 Betweenness centrality can be computed in O(nm + n<sup>2</sup> log n) 
 
 The other shortest-path based centrality measures defined in Section 2 are easily computed during the execution of single-source shortest-paths traversals. The same holds for a recently introduced index called radiality (Valente and Foreman, 1998) 
 
-[Gambar: paper/images/A_faster_algorithm_for_betweenness_centrality/A_faster_algorithm_for_betweenness_centrality.pdf-0009-05.png]
+[Gambar: paper/images/A_faster_algorithm_for_betweenness_centrality/hal-0009-05.png]
 
 <!-- Start of picture text -->
 �t∈V (D(G) + 1 − dG(v, t))<br>CR(v) = ,<br>(n − 1) · D(G)<br><!-- End of picture text -->
@@ -221,7 +215,7 @@ In this section, we evaluate the practical relevance of the asymptotic complexit
 
 and undirected graphs using the Library of Efficient Data Structures and Algorithms (LEDA, see Mehlhorn and N¨aher 1999). Performance is compared with an implementation that uses the same code to determine the length and number of shortest paths between all pairs of vertices, but sums all pairdependencies explicitly. Note that this is at most faster than implementations currently in use. The experiment was performed on a Sun Ultra 10 SparcStation with 440 MHz clock speed and 256 MBytes main memory. 
 
-[Gambar: paper/images/A_faster_algorithm_for_betweenness_centrality/A_faster_algorithm_for_betweenness_centrality.pdf-0011-01.png]
+[Gambar: paper/images/A_faster_algorithm_for_betweenness_centrality/hal-0011-01.png]
 
 <!-- Start of picture text -->
 1000<br>standard algorithm<br>our algorithm<br>800<br>600<br>400<br>200<br>0<br>0 500 1000 1500 2000<br>number of vertices<br>seconds<br><!-- End of picture text -->
@@ -236,7 +230,7 @@ Since large instances arising in social network analysis are typically rather sp
 
 The speed-up was also validated in practice, by analysis of an instance of 4,259 intravenous drug users with 61,693 directed weighted links, originating from 197,216 unique contacts.<sup>3</sup> Not only because of running time, but also because of the memory required to store the distance and shortest-paths count matrices, betweenness centrality could not be evaluated for this network to date. The largest subnetwork previously analyzed had 494 actors with 1,774 links (taking 25 minutes on a 200 MHz Pentium Pro PC). Our implementation determined the betweenness centrality index of the whole network in 448 seconds, using less than 8 MBytes of memory. 
 
-[Gambar: paper/images/A_faster_algorithm_for_betweenness_centrality/A_faster_algorithm_for_betweenness_centrality.pdf-0012-03.png]
+[Gambar: paper/images/A_faster_algorithm_for_betweenness_centrality/hal-0012-03.png]
 
 <!-- Start of picture text -->
 1000<br>800<br>600<br>400<br>200<br>standard algorithm<br>our algorithm<br>shortest paths only<br>0<br>0 1000 2000 3000 4000 5000 6000<br>number of vertices<br>seconds<br><!-- End of picture text -->
